@@ -346,6 +346,22 @@ export const makkah: MakkahContent = {
 
   related: [
     {
+      routeKey: "makkahHotelTransfers",
+      label: { en: "Makkah hotel transfers", ar: "النقل إلى فنادق مكة" },
+      note: {
+        en: "Where a car may stop for your hotel, what that means with luggage, and how a mid-stay move is arranged.",
+        ar: "أين تقف السيارة عند فندقك، وما يعنيه ذلك مع الأمتعة، وكيف يُرتَّب الانتقال أثناء الإقامة.",
+      },
+    },
+    {
+      routeKey: "makkahStation",
+      label: { en: "Makkah Haramain station", ar: "محطة قطار الحرمين بمكة" },
+      note: {
+        en: "The 3 km road leg from al-Rusaifa, in both directions, and what it hands over to.",
+        ar: "المرحلة البرية 3 كم من الرصيفة في الاتجاهين، وما تُسلّم إليه.",
+      },
+    },
+    {
       routeKey: "makkahZiyarat",
       label: { en: "Makkah Ziyarat transfers", ar: "النقل للزيارة في مكة" },
       note: {

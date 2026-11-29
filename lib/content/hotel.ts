@@ -262,8 +262,8 @@ export const hotel = {
   coverage: {
     heading: { en: "Where we already have the local detail", ar: "أين لدينا التفاصيل المحلية أصلًا" },
     lead: {
-      en: "Two cities have a hotel page of their own, each written around the thing that actually goes wrong there.",
-      ar: "لمدينتين صفحة فنادق خاصة بكل منهما، كُتبت كلٌّ منهما حول ما يخطئ فيه الناس هناك فعلًا.",
+      en: "Four cities have a hotel page of their own, each written around the thing that actually goes wrong there.",
+      ar: "لأربع مدن صفحة فنادق خاصة بكل منها، كُتبت كلٌّ منها حول ما يخطئ فيه الناس هناك فعلًا.",
     },
     items: [
       {
@@ -282,12 +282,28 @@ export const hotel = {
           ar: "في جدة يكون الفندق محطة توقف غالبًا لا وجهة — بين الرحلة التي أقلّتك والطريق إلى مكة أو المدينة. وتلك الصفحة تتبع ذلك التسلسل.",
         },
       },
+      {
+        routeKey: "makkahHotelTransfers" as RouteKey,
+        city: { en: "Makkah", ar: "مكة المكرمة" },
+        note: {
+          en: "The only city where a car may not be able to reach your hotel at all. Vehicle access around the Grand Mosque is controlled and differs hotel by hotel, so that page is about where the car actually stops.",
+          ar: "المدينة الوحيدة التي قد لا تبلغ فيها السيارة فندقك أصلًا. فحركة المركبات حول المسجد الحرام منظَّمة وتختلف من فندق لآخر، ولهذا تدور تلك الصفحة حول أين تقف السيارة فعلًا.",
+        },
+      },
+      {
+        routeKey: "madinahHotelTransfers" as RouteKey,
+        city: { en: "Madinah", ar: "المدينة المنورة" },
+        note: {
+          en: "Short distances, but the central area fills and empties with the prayer times. That page is about the hour you travel rather than the distance you cover.",
+          ar: "مسافات قصيرة، لكن المنطقة المركزية تمتلئ وتخلو مع أوقات الصلاة. وتلك الصفحة عن الساعة التي تسافر فيها لا عن المسافة التي تقطعها.",
+        },
+      },
     ],
     hubs: {
-      heading: { en: "And in the holy cities", ar: "وفي المدينتين المقدستين" },
+      heading: { en: "The city hubs behind them", ar: "مراكز المدن خلفها" },
       body: {
-        en: "Makkah and Madinah hotel journeys are covered on each city's own page, where the access rules around the Haram and the central area are set out properly — those are not details to summarise in a paragraph.",
-        ar: "رحلات فنادق مكة المكرمة والمدينة المنورة مشمولة في صفحة كل مدينة، حيث تُبيَّن قواعد الدخول حول الحرم والمنطقة المركزية كما ينبغي — فهذه تفاصيل لا تُختصر في فقرة.",
+        en: "Each hotel page sits under a city hub that covers the rest of the picture — arrivals, the roads out, and what else a stay there involves.",
+        ar: "تقع كل صفحة فنادق تحت مركز مدينة يغطي بقية الصورة — الوصول، والطرق إلى خارجها، وما تتطلبه الإقامة هناك.",
       },
       links: [
         { routeKey: "makkah" as RouteKey, label: { en: "Makkah", ar: "مكة المكرمة" } },

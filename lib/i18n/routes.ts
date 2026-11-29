@@ -50,6 +50,10 @@ export const route = {
   saudiToOman: "saudi-arabia-to-oman",
   saudiToJordan: "saudi-arabia-to-jordan",
   madinahAirport: "madinah-airport-transfers",
+  makkahHotelTransfers: "makkah-hotel-transfers",
+  madinahHotelTransfers: "madinah-hotel-transfers",
+  makkahStation: "makkah-haramain-station-transfers",
+  madinahStation: "madinah-haramain-station-transfers",
   alKharj: "al-kharj",
   diriyah: "diriyah",
   shaqra: "shaqra",
@@ -177,6 +181,16 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   // An airport service page, ranked with the other two rather than with the
   // destination hubs it sits under.
   madinahAirport: { priority: 0.8, changeFrequency: "monthly" },
+  // The two cities where hotel transfer demand is largest in the country, and
+  // the only ones whose hotel access is genuinely complicated. Level with the
+  // airport pages rather than below them: for a pilgrim the hotel leg is the
+  // journey, not an afterthought.
+  makkahHotelTransfers: { priority: 0.8, changeFrequency: "monthly" },
+  madinahHotelTransfers: { priority: 0.8, changeFrequency: "monthly" },
+  // The other two ends of the Haramain line. Jeddah's station page already
+  // sits at this weight.
+  makkahStation: { priority: 0.8, changeFrequency: "monthly" },
+  madinahStation: { priority: 0.8, changeFrequency: "monthly" },
   // Riyadh Region destination hubs. Below the city hubs and the main routes:
   // smaller markets, and operational coverage is still to be confirmed.
   alKharj: { priority: 0.7, changeFrequency: "monthly" },

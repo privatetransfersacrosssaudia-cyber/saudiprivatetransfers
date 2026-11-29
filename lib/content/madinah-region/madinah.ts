@@ -317,6 +317,22 @@ export const madinah: MadinahContent = {
 
   related: [
     {
+      routeKey: "madinahHotelTransfers",
+      label: { en: "Madinah hotel transfers", ar: "النقل إلى فنادق المدينة" },
+      note: {
+        en: "The central area and its timetable: where the car can collect you, and the hour that makes it easy or hard.",
+        ar: "المنطقة المركزية وجدولها: من أين تستقبلك السيارة، والساعة التي تجعل ذلك يسيرًا أو عسيرًا.",
+      },
+    },
+    {
+      routeKey: "madinahStation",
+      label: { en: "Madinah Haramain station", ar: "محطة قطار الحرمين بالمدينة" },
+      note: {
+        en: "The 7 km run out to Knowledge Economic City, and how a departure is planned backwards from the train.",
+        ar: "الطريق 7 كم إلى مدينة المعرفة الاقتصادية، وكيف تُخطَّط المغادرة رجوعًا من القطار.",
+      },
+    },
+    {
       routeKey: "madinahZiyarat",
       label: { en: "Madinah Ziyarat transfers", ar: "النقل للزيارة في المدينة" },
       note: {
