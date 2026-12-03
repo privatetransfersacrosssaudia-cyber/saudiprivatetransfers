@@ -99,6 +99,33 @@ export const ui = {
     en: "Bookings",
     ar: "للحجوزات",
   },
+  /** The one number in the bar, reachable two ways. */
+  contactBarCall: {
+    en: "Call or WhatsApp",
+    ar: "اتصال أو واتساب",
+  },
+  /** Accessible names for the two links on that number. */
+  contactBarCallLink: {
+    en: "Call us",
+    ar: "اتصل بنا",
+  },
+  contactBarWhatsappLink: {
+    en: "Message us on WhatsApp",
+    ar: "راسلنا على واتساب",
+  },
+  /** The site-wide journey starter above the footer. */
+  quoteBandHeading: {
+    en: "Start a journey from here",
+    ar: "ابدأ رحلتك من هنا",
+  },
+  quoteBandLead: {
+    en: "Tell us where you are going and roughly when. You will get a written quotation — the form sends an enquiry, not a booking.",
+    ar: "أخبرنا إلى أين تقصد ومتى تقريبًا. وسيصلك عرض سعر مكتوب — فالنموذج يرسل طلبًا لا حجزًا.",
+  },
+  footerPhoneLabel: {
+    en: "Phone",
+    ar: "الهاتف",
+  },
   footerWhatsappLabel: {
     en: "WhatsApp",
     ar: "واتساب",

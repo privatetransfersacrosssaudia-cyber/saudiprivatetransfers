@@ -1,9 +1,9 @@
-import { MailIcon } from "lucide-react";
+import { MailIcon, MessageCircleIcon, PhoneIcon } from "lucide-react";
 
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { ui } from "@/lib/i18n/dictionary";
 import type { Locale } from "@/lib/i18n/config";
-import { site } from "@/lib/site";
+import { site, whatsappUrl } from "@/lib/site";
 
 /**
  * The utility strip above the header: published email addresses at the
@@ -44,6 +44,9 @@ export function ContactBar({ locale }: { locale: Locale }) {
       Boolean(entry.address)
   );
 
+  const phone = site.contact.phone;
+  const whatsapp = whatsappUrl(ui.whatsappPrefill[locale]);
+
   return (
     <div className="border-b border-white/10 bg-ink text-white">
       <div className="site-container flex min-h-10 flex-wrap items-center justify-center gap-x-6 gap-y-1 py-2 sm:justify-between sm:gap-x-8">
@@ -65,6 +68,39 @@ export function ContactBar({ locale }: { locale: Locale }) {
               </a>
             </span>
           ))}
+
+          {/*
+            One number, two ways to reach it. The number itself dials; the
+            WhatsApp icon beside it opens a chat with the same prefill the
+            floating button uses. Printing it once and linking it twice is
+            shorter than a second row and leaves no doubt that both channels
+            are the same line.
+          */}
+          {phone ? (
+            <span className="flex items-center gap-2 text-xs leading-relaxed">
+              <PhoneIcon aria-hidden className="size-3.5 shrink-0 text-brass" />
+              <span className="text-white/65">{ui.contactBarCall[locale]}</span>
+              <a
+                href={`tel:${phone.replace(/\s+/g, "")}`}
+                dir="ltr"
+                aria-label={`${ui.contactBarCallLink[locale]}: ${phone}`}
+                className="numeric text-white/85 underline-offset-4 transition-colors hover:text-brass hover:underline"
+              >
+                {phone}
+              </a>
+              {whatsapp ? (
+                <a
+                  href={whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={ui.contactBarWhatsappLink[locale]}
+                  className="inline-flex items-center text-white/70 transition-colors hover:text-brass"
+                >
+                  <MessageCircleIcon aria-hidden className="size-3.5" />
+                </a>
+              ) : null}
+            </span>
+          ) : null}
         </div>
 
         <LanguageSwitcher

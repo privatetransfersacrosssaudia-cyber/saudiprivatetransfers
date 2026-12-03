@@ -332,3 +332,17 @@ details[name="mobile-nav"]::details-content {
 details[name="mobile-nav"][open]::details-content {
   block-size: auto;
 }
+
+/*
+  The site-wide journey starter is rendered by the locale layout on every
+  page. Two pages already carry the full enquiry form and mark themselves
+  with `data-full-enquiry-form`; inside those documents the short band is
+  redundant and is hidden here.
+
+  Done in CSS rather than by a client component reading the path, because
+  these pages are statically prerendered: a path-based gate could not decide
+  until hydration, so the band shipped in the HTML and then disappeared.
+*/
+body:has([data-full-enquiry-form]) [data-quote-band] {
+  display: none;
+}

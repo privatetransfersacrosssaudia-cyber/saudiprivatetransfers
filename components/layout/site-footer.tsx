@@ -1,12 +1,12 @@
 import Link from "next/link";
-import { ArrowUpRightIcon } from "lucide-react";
+import { ArrowUpRightIcon, MessageCircleIcon } from "lucide-react";
 
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { SiteLogo } from "@/components/layout/site-logo";
 import { footerNav, quoteCta } from "@/lib/content/navigation";
 import { ui } from "@/lib/i18n/dictionary";
 import { href } from "@/lib/i18n/routes";
-import { site } from "@/lib/site";
+import { site, whatsappUrl } from "@/lib/site";
 import type { Locale } from "@/lib/i18n/config";
 
 /**
@@ -16,6 +16,7 @@ import type { Locale } from "@/lib/i18n/config";
 export function SiteFooter({ locale }: { locale: Locale }) {
   const columns = footerNav(locale);
   const cta = quoteCta(locale);
+  const footerWhatsapp = whatsappUrl(ui.whatsappPrefill[locale]);
 
   return (
     <footer className="mt-auto border-t bg-ink text-white/70">
@@ -82,24 +83,61 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           than only a link.
         */}
         {/*
-          Email only. The phone number used to sit beside it and is no longer
-          printed here; WhatsApp is still reachable from the floating button
-          on every page, which carries the number in its link rather than on
-          the page. `site.contact.phone` stays set in lib/site.ts because that
-          button and the prefilled messages read from it.
+          Email, phone and WhatsApp, each rendered only when it is configured
+          in lib/site.ts so the footer never publishes a dead channel. The
+          number is printed as real, selectable text and linked twice — `tel:`
+          on the number itself, WhatsApp on its own line — because the same
+          line serves both and a reader should not have to guess that.
         */}
-        {site.contact.email ? (
-          <div className="mt-10 border-t border-white/10 pt-7">
-            <p className="text-xs tracking-[0.18em] text-white/45 uppercase">
-              {ui.footerEmailLabel[locale]}
-            </p>
-            <a
-              href={`mailto:${site.contact.email}`}
-              className="numeric mt-1 inline-block text-sm text-white/85 underline-offset-4 hover:text-brass hover:underline"
-              dir="ltr"
-            >
-              {site.contact.email}
-            </a>
+        {site.contact.email || site.contact.phone ? (
+          <div className="mt-10 grid gap-7 border-t border-white/10 pt-7 sm:grid-cols-3">
+            {site.contact.email ? (
+              <div>
+                <p className="text-xs tracking-[0.18em] text-white/45 uppercase">
+                  {ui.footerEmailLabel[locale]}
+                </p>
+                <a
+                  href={`mailto:${site.contact.email}`}
+                  className="numeric mt-1 inline-block text-sm text-white/85 underline-offset-4 hover:text-brass hover:underline"
+                  dir="ltr"
+                >
+                  {site.contact.email}
+                </a>
+              </div>
+            ) : null}
+
+            {site.contact.phone ? (
+              <div>
+                <p className="text-xs tracking-[0.18em] text-white/45 uppercase">
+                  {ui.footerPhoneLabel[locale]}
+                </p>
+                <a
+                  href={`tel:${site.contact.phone.replace(/\s+/g, "")}`}
+                  className="numeric mt-1 inline-block text-sm text-white/85 underline-offset-4 hover:text-brass hover:underline"
+                  dir="ltr"
+                >
+                  {site.contact.phone}
+                </a>
+              </div>
+            ) : null}
+
+            {footerWhatsapp && site.contact.phone ? (
+              <div>
+                <p className="text-xs tracking-[0.18em] text-white/45 uppercase">
+                  {ui.footerWhatsappLabel[locale]}
+                </p>
+                <a
+                  href={footerWhatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="numeric mt-1 inline-flex items-center gap-2 text-sm text-white/85 underline-offset-4 hover:text-brass hover:underline"
+                  dir="ltr"
+                >
+                  <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+                  {site.contact.phone}
+                </a>
+              </div>
+            ) : null}
           </div>
         ) : null}
 

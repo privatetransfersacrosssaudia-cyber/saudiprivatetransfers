@@ -227,7 +227,10 @@ export default async function ContactPage({
               {contact.formIntro[locale]}
             </p>
 
-            <div className="mt-8">
+            {/* `data-full-enquiry-form` marks this document as already
+                carrying the full enquiry form, which hides the site-wide
+                short band. See globals.css. */}
+            <div className="mt-8" data-full-enquiry-form>
               <BookingForm
                 locale={locale}
                 showIntro={false}

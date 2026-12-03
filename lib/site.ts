@@ -52,8 +52,13 @@ export const site = {
      * `CRM_EMAIL_FROM` in the environment and must match this address.
      */
     bookingEmail: "booking@privatetransfersacrosssaudia.com" as string | null,
-    phone: "+923148932631" as string | null,
-    whatsapp: "923148932631" as string | null,
+    /**
+     * The Saudi number, published in full in the contact bar and the footer
+     * and used for both `tel:` and WhatsApp. One number, two channels — the
+     * bar links it both ways rather than printing it twice.
+     */
+    phone: "+966539013457" as string | null,
+    whatsapp: "966539013457" as string | null,
   },
   /** Areas the service is positioned around, nationwide rather than one city. */
   serviceArea: "Saudi Arabia",

@@ -1,5 +1,6 @@
 import { ArrowRightIcon, CalendarIcon, MapPinIcon, NavigationIcon } from "lucide-react";
 
+import { cn } from "cn";
 import { locationOptions } from "@/lib/content/destinations";
 import { homeCopy } from "@/lib/content/home-copy";
 import { href } from "@/lib/i18n/routes";
@@ -17,24 +18,42 @@ import type { Locale } from "@/lib/i18n/config";
  * client JavaScript at all and the values arrive on the next page as ordinary
  * query parameters. Nothing is submitted or confirmed here.
  */
-export function QuoteStartForm({ locale }: { locale: Locale }) {
+export function QuoteStartForm({
+  locale,
+  idPrefix = "",
+  className,
+}: {
+  locale: Locale;
+  /**
+   * Namespaces the field ids. The hero and the site-wide band both render
+   * this form, so on the home page there are two of them in one document —
+   * without a prefix the second set of `id`/`htmlFor` pairs would collide and
+   * every label would point at the first form's inputs.
+   */
+  idPrefix?: string;
+  className?: string;
+}) {
   const copy = homeCopy.starter;
-  const listId = `quote-start-locations-${locale}`;
+  const p = idPrefix ? `${idPrefix}-` : "";
+  const listId = `quote-start-locations-${idPrefix || "hero"}-${locale}`;
 
   return (
     <form
       action={href(locale, "getQuote")}
       method="get"
-      className="rounded-2xl bg-card p-4 text-start shadow-2xl ring-1 ring-ink/10 sm:p-5"
+      className={cn(
+        "rounded-2xl bg-card p-4 text-start shadow-2xl ring-1 ring-ink/10 sm:p-5",
+        className
+      )}
     >
       <div className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_11rem_auto] lg:items-end">
         <StartField
-          name="pickup"
+          htmlFor={`${p}pickup`}
           label={copy.pickup[locale]}
           icon={<MapPinIcon aria-hidden className="size-3.5 text-palm" />}
         >
           <input
-            id="pickup"
+            id={`${p}pickup`}
             name="pickup"
             required
             list={listId}
@@ -45,12 +64,12 @@ export function QuoteStartForm({ locale }: { locale: Locale }) {
         </StartField>
 
         <StartField
-          name="dropoff"
+          htmlFor={`${p}dropoff`}
           label={copy.dropoff[locale]}
           icon={<NavigationIcon aria-hidden className="size-3.5 text-palm" />}
         >
           <input
-            id="dropoff"
+            id={`${p}dropoff`}
             name="dropoff"
             required
             list={listId}
@@ -61,11 +80,16 @@ export function QuoteStartForm({ locale }: { locale: Locale }) {
         </StartField>
 
         <StartField
-          name="date"
+          htmlFor={`${p}date`}
           label={copy.date[locale]}
           icon={<CalendarIcon aria-hidden className="size-3.5 text-palm" />}
         >
-          <input id="date" name="date" type="date" className={controlClass} />
+          <input
+            id={`${p}date`}
+            name="date"
+            type="date"
+            className={controlClass}
+          />
         </StartField>
 
         {/* Suggestions, not a closed list — any Saudi address is valid. */}
@@ -98,12 +122,12 @@ const controlClass =
   "h-12 w-full rounded-lg border border-input bg-transparent px-3 text-sm text-ink transition-colors outline-none placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/40";
 
 function StartField({
-  name,
+  htmlFor,
   label,
   icon,
   children,
 }: {
-  name: string;
+  htmlFor: string;
   label: string;
   icon: React.ReactNode;
   children: React.ReactNode;
@@ -111,7 +135,7 @@ function StartField({
   return (
     <div className="flex flex-col gap-1.5">
       <label
-        htmlFor={name}
+        htmlFor={htmlFor}
         className="flex items-center gap-1.5 text-xs font-semibold tracking-[0.08em] text-muted-foreground uppercase"
       >
         {icon}

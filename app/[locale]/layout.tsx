@@ -9,7 +9,11 @@ import {
 
 import { FirstTouchRecorder } from "@/components/attribution/first-touch";
 import { FloatingActions } from "@/components/layout/floating-actions";
+import Script from "next/script";
+
 import { ContactBar } from "@/components/layout/contact-bar";
+import { LanguageGate } from "@/components/layout/language-gate";
+import { QuoteBandSection } from "@/components/layout/quote-band-section";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { ui } from "@/lib/i18n/dictionary";
@@ -135,6 +139,13 @@ export default async function LocaleLayout({
         <main id="main" className="flex-1">
           {children}
         </main>
+        {/*
+          The journey starter, on every page. Sits between the content and the
+          footer: the one position that works for seventy bespoke heroes
+          without editing any of them. Hidden by its own gate on /get-quote/
+          and /contact/, which already carry the full enquiry form.
+        */}
+        <QuoteBandSection locale={active} />
         <SiteFooter locale={active} />
         {/*
           Clearance for the sticky quote bar, which is fixed and so takes no
@@ -148,6 +159,31 @@ export default async function LocaleLayout({
         />
         <FloatingActions locale={active} />
         <FirstTouchRecorder />
+        {/*
+          Asked once, on a first visit, and never again. Renders nothing until
+          it has read the browser's stored answer, so the page a crawler sees
+          is the page itself with no overlay.
+        */}
+        <LanguageGate locale={active} />
+        {/*
+          Microsoft Clarity. Mounted in this layout and not in a shared root,
+          so it covers the public site only: `app/admin` and `app/(documents)`
+          render their own <html> and stay untracked. That is deliberate —
+          Clarity records session replays, and the CRM and the quotation and
+          invoice documents both show customer names, addresses and journey
+          details that should not be replayed anywhere.
+
+          `afterInteractive` rather than a raw tag in <head>: the snippet only
+          injects another script, so nothing is gained by blocking the first
+          paint on it, and next/script keeps it out of the critical path.
+        */}
+        <Script id="ms-clarity" strategy="afterInteractive">
+          {`(function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+})(window, document, "clarity", "script", "zmulg64oi6");`}
+        </Script>
       </body>
     </html>
   );

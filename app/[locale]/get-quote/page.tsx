@@ -119,14 +119,18 @@ async function PrefilledBookingForm({
 } & Pick<PageProps<"/[locale]/get-quote">, "searchParams">) {
   const params = await searchParams;
 
+  // `data-full-enquiry-form` marks this document as already carrying the full
+  // enquiry form, which hides the site-wide short band. See globals.css.
   return (
-    <BookingForm
-      locale={locale}
-      showIntro={false}
-      // Same lead context as the original site's Get a Quote page.
-      serviceType="Get Quote page"
-      defaults={readDefaults(params)}
-    />
+    <div data-full-enquiry-form>
+      <BookingForm
+        locale={locale}
+        showIntro={false}
+        // Same lead context as the original site's Get a Quote page.
+        serviceType="Get Quote page"
+        defaults={readDefaults(params)}
+      />
+    </div>
   );
 }
 
