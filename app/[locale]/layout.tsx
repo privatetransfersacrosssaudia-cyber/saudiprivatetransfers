@@ -12,7 +12,6 @@ import { FloatingActions } from "@/components/layout/floating-actions";
 import Script from "next/script";
 
 import { ContactBar } from "@/components/layout/contact-bar";
-import { LanguageGate } from "@/components/layout/language-gate";
 import { QuoteBandSection } from "@/components/layout/quote-band-section";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -159,12 +158,6 @@ export default async function LocaleLayout({
         />
         <FloatingActions locale={active} />
         <FirstTouchRecorder />
-        {/*
-          Asked once, on a first visit, and never again. Renders nothing until
-          it has read the browser's stored answer, so the page a crawler sees
-          is the page itself with no overlay.
-        */}
-        <LanguageGate locale={active} />
         {/*
           Microsoft Clarity. Mounted in this layout and not in a shared root,
           so it covers the public site only: `app/admin` and `app/(documents)`

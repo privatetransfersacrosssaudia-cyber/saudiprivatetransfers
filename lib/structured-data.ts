@@ -9,9 +9,16 @@ import { absoluteUrl, site } from "@/lib/site";
  * Structured data.
  *
  * Only facts that are true of the service appear here. There is deliberately
- * no aggregateRating, review, priceRange, telephone, opening hours or postal
- * address: none of those are established, and inventing them to win a rich
- * result is exactly the kind of thing that gets a site penalised.
+ * no aggregateRating, review, priceRange, opening hours or postal address:
+ * none of those are established, and inventing them to win a rich result is
+ * exactly the kind of thing that gets a site penalised.
+ *
+ * The telephone and the two addresses were on that list until the owner
+ * published them. They are now printed on every page, in the bar above the
+ * header and in the footer, so stating them here repeats a visible fact
+ * rather than asserting a new one — which is the test every entry in this
+ * file has to pass. Opening hours and a postal address stay out: still not
+ * established.
  *
  * Organization and WebSite are shared; each page adds its own WebPage,
  * BreadcrumbList and — where it has questions — FAQPage.
@@ -21,6 +28,10 @@ const organizationId = `${site.url}/#organization`;
 const websiteId = (locale: Locale) => `${site.url}/#website-${locale}`;
 
 function organization(locale: Locale) {
+  const { phone, email, bookingEmail } = site.contact;
+
+  // Each channel is spread in only when it is configured, so an unset value
+  // in lib/site.ts removes it from the graph rather than emitting null.
   return {
     "@type": "Organization",
     "@id": organizationId,
@@ -28,6 +39,32 @@ function organization(locale: Locale) {
     url: absoluteUrl(href(locale, "home")),
     description: site.description[locale],
     areaServed: { "@type": "Country", name: "Saudi Arabia" },
+    ...(phone ? { telephone: phone } : {}),
+    ...(email ? { email } : {}),
+    contactPoint: [
+      ...(phone
+        ? [
+            {
+              "@type": "ContactPoint",
+              telephone: phone,
+              contactType: "customer service",
+              areaServed: "SA",
+              availableLanguage: ["en", "ar"],
+            },
+          ]
+        : []),
+      ...(bookingEmail
+        ? [
+            {
+              "@type": "ContactPoint",
+              email: bookingEmail,
+              contactType: "reservations",
+              areaServed: "SA",
+              availableLanguage: ["en", "ar"],
+            },
+          ]
+        : []),
+    ],
     knowsAbout: destinations.map((d) => `Private transfers in ${d.name.en}`),
   };
 }
