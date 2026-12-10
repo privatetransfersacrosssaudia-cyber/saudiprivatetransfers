@@ -348,6 +348,22 @@ export const uae: CountryPage = {
   },
   related: [
     {
+      routeKey: "riyadhToDubai",
+      label: { en: "Riyadh to Dubai", ar: "من الرياض إلى دبي" },
+      note: {
+        en: "The capital-to-Dubai run in detail, with published starting prices by vehicle.",
+        ar: "رحلة العاصمة إلى دبي بالتفصيل، بأسعار ابتدائية منشورة لكل مركبة.",
+      },
+    },
+    {
+      routeKey: "dubaiToRiyadh",
+      label: { en: "Dubai to Riyadh", ar: "من دبي إلى الرياض" },
+      note: {
+        en: "The same road westbound, including the onward legs to Makkah and Madinah.",
+        ar: "الطريق نفسه غربًا، ومعه المراحل التالية إلى مكة والمدينة.",
+      },
+    },
+    {
       routeKey: "crossBorderTransfers",
       label: { en: "Cross-border transfers", ar: "النقل عبر الحدود" },
       note: {

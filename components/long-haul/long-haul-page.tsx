@@ -7,6 +7,7 @@ import {
   MessageCircleIcon,
   PlaneIcon,
   RouteIcon,
+  ShieldAlertIcon,
 } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
@@ -438,6 +439,68 @@ export function LongHaulPageBody({
           ) : null}
         </div>
       </section>
+
+      {/* ---- The crossing, where there is one ---------------------------- */}
+      {content.border ? (
+        <section className="section-y border-t border-border bg-ink">
+          <div className="site-container">
+            <div className="grid gap-10 lg:grid-cols-12 lg:gap-14">
+              <div className="lg:col-span-7">
+                <h2 className="text-h2 text-balance text-white">
+                  {content.border.heading[locale]}
+                </h2>
+                <p className="mt-5 text-lg leading-relaxed text-white/80">
+                  {content.border.lead[locale]}
+                </p>
+                {content.border.paragraphs.map((p) => (
+                  <p key={p.en} className="mt-5 leading-relaxed text-white/70">
+                    {p[locale]}
+                  </p>
+                ))}
+              </div>
+
+              {/* The crossing as a two-sided gate. */}
+              <div className="lg:col-span-5">
+                <div className="rounded-2xl bg-white/5 p-6 ring-1 ring-white/15 backdrop-blur-sm sm:p-7">
+                  <p className="text-eyebrow text-brass">
+                    {ar ? "المعبر" : "The crossing"}
+                  </p>
+                  <div className="mt-4 flex items-center gap-4">
+                    <div className="flex-1">
+                      <p className="text-xs tracking-[0.14em] text-white/50 uppercase">
+                        {ar ? "الجانب السعودي" : "Saudi side"}
+                      </p>
+                      <p className="mt-1 text-xl font-semibold text-white">
+                        {content.border.crossing.saudiSide[locale]}
+                      </p>
+                    </div>
+                    <ArrowRightIcon
+                      aria-hidden
+                      className="size-5 shrink-0 text-brass rtl:-scale-x-100"
+                    />
+                    <div className="flex-1">
+                      <p className="text-xs tracking-[0.14em] text-white/50 uppercase">
+                        {ar ? "الجانب الآخر" : "Other side"}
+                      </p>
+                      <p className="mt-1 text-xl font-semibold text-white">
+                        {content.border.crossing.otherSide[locale]}
+                      </p>
+                    </div>
+                  </div>
+
+                  <p className="mt-6 flex gap-3 border-t border-white/10 pt-5 text-sm leading-relaxed text-white/70">
+                    <ShieldAlertIcon
+                      aria-hidden
+                      className="mt-0.5 size-5 shrink-0 text-brass"
+                    />
+                    <span>{content.border.note[locale]}</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       {/* ---- Pickup / drop-off / practical ------------------------------- */}
       <section className="section-y border-t border-border bg-sand">

@@ -77,6 +77,21 @@ export type LongHaulPage = {
     items: JourneyStage[];
   };
 
+  /**
+   * Cross-border routes only. The site's standing rule holds here: we publish
+   * the crossing's name and the road either side of it, and never its opening
+   * hours, waiting times or procedures — those are the authorities' to state
+   * and ours to plan around. There is no field for a crossing duration.
+   */
+  border?: {
+    heading: Bilingual<string>;
+    lead: Bilingual<string>;
+    crossing: { saudiSide: Bilingual<string>; otherSide: Bilingual<string> };
+    paragraphs: Bilingual<string>[];
+    /** What we decline to promise, stated plainly rather than omitted. */
+    note: Bilingual<string>;
+  };
+
   pickup: { heading: Bilingual<string>; paragraphs: Bilingual<string>[] };
   dropoff: { heading: Bilingual<string>; paragraphs: Bilingual<string>[] };
   practical: {
