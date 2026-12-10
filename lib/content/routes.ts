@@ -39,7 +39,7 @@ export const routes: Route[] = [
     from: { en: "Riyadh", ar: "الرياض" },
     to: { en: "Jeddah", ar: "جدة" },
     km: 950,
-    duration: { en: "9–10 hrs", ar: "9–10 ساعات" },
+    duration: { en: "9.5–10.5 hrs", ar: "9.5–10.5 ساعة" },
     note: {
       en: "The long crossing of the Kingdom, west over the Najd plateau.",
       ar: "العبور الطويل للمملكة غربًا فوق هضبة نجد.",

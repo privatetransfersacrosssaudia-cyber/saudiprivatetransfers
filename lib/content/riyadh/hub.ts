@@ -95,7 +95,7 @@ export const riyadhHub = {
         {
           routeKey: "riyadhToJeddah",
           label: { en: "Riyadh to Jeddah", ar: "الرياض إلى جدة" },
-          meta: { en: "~950 km · 9–10 hrs", ar: "~950 كم · 9–10 ساعات" },
+          meta: { en: "950 km · 9.5–10.5 hrs", ar: "950 كم · 9.5–10.5 ساعة" },
         },
         {
           routeKey: "riyadhToDammam",

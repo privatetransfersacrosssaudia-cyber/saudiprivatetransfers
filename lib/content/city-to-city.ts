@@ -31,7 +31,7 @@ import type { SiteImageKey } from "@/lib/site-images";
  * `pairs` deliberately covers only those twelve. The picker matches a pair in
  * either direction, because a page written Riyadh → Jeddah is the right
  * reading for someone travelling the other way, and several of those pages
- * say so themselves — `riyadh/jeddah.ts` and `riyadh/dammam.ts` both describe
+ * say so themselves — `long-haul/riyadh-jeddah.ts` and `riyadh/dammam.ts` describe
  * the return as its own quoted journey, and `makkah-region/madinah.ts` is
  * written for both directions outright. For any other pair the picker says
  * the journey has to be checked. It never says it is available.
@@ -136,6 +136,7 @@ export const cityToCity = {
     /** Only pairs with a published page. Verified against the route registry. */
     pairs: [
       { cities: ["riyadh", "jeddah"], routeKey: "riyadhToJeddah" },
+      { cities: ["jeddah", "riyadh"], routeKey: "jeddahToRiyadh" },
       { cities: ["riyadh", "makkah"], routeKey: "riyadhToMakkah" },
       { cities: ["riyadh", "madinah"], routeKey: "riyadhToMadinah" },
       { cities: ["riyadh", "dammam"], routeKey: "riyadhToDammam" },
@@ -200,12 +201,13 @@ export const cityToCity = {
       {
         city: { en: "From Jeddah", ar: "من جدة" },
         note: {
-          en: "The doorway for most arrivals into the west, and the start of the two journeys almost everyone landing there is making.",
-          ar: "بوابة معظم القادمين إلى الغرب، وبداية الرحلتين اللتين يقوم بهما كل واصل إليها تقريبًا.",
+          en: "The doorway for most arrivals into the west: the two short legs almost everyone landing there is making, and the long road back east to the capital.",
+          ar: "بوابة معظم القادمين إلى الغرب: المرحلتان القصيرتان اللتان يقوم بهما كل واصل إليها تقريبًا، والطريق الطويل عائدًا شرقًا إلى العاصمة.",
         },
         journeys: [
           { to: { en: "Makkah", ar: "مكة المكرمة" }, routeKey: "jeddahToMakkah" },
           { to: { en: "Madinah", ar: "المدينة المنورة" }, routeKey: "jeddahToMadinah" },
+          { to: { en: "Riyadh", ar: "الرياض" }, routeKey: "jeddahToRiyadh" },
         ],
       },
       {

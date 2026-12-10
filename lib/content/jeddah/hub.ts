@@ -167,12 +167,12 @@ export const jeddahHub: JeddahHubContent = {
       {
         name: { en: "Riyadh", ar: "الرياض" },
         reason: {
-          en: "The long crossing east to the capital — a full day on the road, and the one journey here we already have a complete page for.",
-          ar: "العبور الطويل شرقًا إلى العاصمة — يوم كامل على الطريق، وهي الرحلة الوحيدة هنا التي لدينا لها صفحة كاملة بالفعل.",
+          en: "The long crossing east to the capital — a full day on the road, with starting prices published by vehicle and a Makkah pickup available at the same rate.",
+          ar: "العبور الطويل شرقًا إلى العاصمة — يوم كامل على الطريق، بأسعار ابتدائية منشورة لكل مركبة وإمكان الانطلاق من مكة بالسعر نفسه.",
         },
-        distance: { en: "~950 km", ar: "~950 كم" },
-        duration: { en: "9–10 hrs", ar: "9–10 ساعات" },
-        routeKey: "riyadhToJeddah",
+        distance: { en: "950 km", ar: "950 كم" },
+        duration: { en: "9.5–10.5 hrs", ar: "9.5–10.5 ساعة" },
+        routeKey: "jeddahToRiyadh",
       },
     ],
     footnote: {
