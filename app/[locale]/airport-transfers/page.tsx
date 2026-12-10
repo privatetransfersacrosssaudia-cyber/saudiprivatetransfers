@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { HeroSentinel } from "@/components/layout/site-header";
@@ -215,6 +216,7 @@ export default async function AirportTransfersPage({
             </ul>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* ---- Signature: the two pathways ---------------------------------- */}
@@ -464,6 +466,40 @@ export default async function AirportTransfersPage({
                 </span>
               </Link>
             ))}
+          </div>
+
+          {/* The nine regional airports, as a departure-board strip. */}
+          <div className="mt-14 border-t border-ink/10 pt-10">
+            <div className="max-w-3xl">
+              <h3 className="text-h3 text-balance text-ink">
+                {content.coverage.regionalHeading[locale]}
+              </h3>
+              <p className="mt-4 leading-relaxed text-ink/75">
+                {content.coverage.regionalLead[locale]}
+              </p>
+            </div>
+
+            <ul className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {content.coverage.regional.map((item) => (
+                <li key={item.routeKey}>
+                  <Link
+                    href={href(locale, item.routeKey)}
+                    className="group flex items-center gap-4 rounded-xl border border-border bg-card px-5 py-4 transition-colors hover:border-brass/60 hover:bg-sand"
+                  >
+                    <span className="numeric text-lg font-semibold tracking-[0.12em] text-brass-deep">
+                      {item.iata}
+                    </span>
+                    <span className="flex-1 font-semibold text-ink">
+                      {item.city[locale]}
+                    </span>
+                    <ArrowRightIcon
+                      aria-hidden
+                      className="size-4 shrink-0 text-ink/40 transition-transform group-hover:translate-x-0.5 group-hover:text-brass-deep rtl:-scale-x-100"
+                    />
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div className="mt-8 max-w-3xl rounded-2xl border border-palm/30 bg-palm/8 p-6 sm:p-7">

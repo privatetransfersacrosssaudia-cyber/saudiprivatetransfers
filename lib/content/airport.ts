@@ -351,8 +351,8 @@ export const airport = {
   coverage: {
     heading: { en: "Which airports", ar: "أي المطارات" },
     lead: {
-      en: "Four have a page of their own, with the terminal detail and the local distances this page deliberately leaves out.",
-      ar: "أربعة منها لها صفحاتها الخاصة، وفيها تفاصيل الصالات والمسافات المحلية التي تتركها هذه الصفحة عمدًا.",
+      en: "Thirteen have a page of their own, with the terminal detail and the local distances this page deliberately leaves out. The four largest come first, then the regional airports.",
+      ar: "ثلاثة عشر منها لها صفحاتها الخاصة، وفيها تفاصيل الصالات والمسافات المحلية التي تتركها هذه الصفحة عمدًا. الأربعة الكبرى أولًا، ثم المطارات الإقليمية.",
     },
     items: [
       {
@@ -392,11 +392,28 @@ export const airport = {
         },
       },
     ],
+    /** The nine regional airports, each with its own page. */
+    regionalHeading: { en: "The regional airports", ar: "المطارات الإقليمية" },
+    regionalLead: {
+      en: "Smaller fields, fewer daily flights, and a pickup that depends far more on the road at the other end than on the terminal. Each has its own page.",
+      ar: "مطارات أصغر، ورحلات يومية أقل، واستقبال يتوقف على الطريق في الطرف الآخر أكثر مما يتوقف على الصالة. ولكل منها صفحته.",
+    },
+    regional: [
+      { routeKey: "taifAirport" as RouteKey, city: { en: "Taif", ar: "الطائف" }, iata: "TIF" },
+      { routeKey: "yanbuAirport" as RouteKey, city: { en: "Yanbu", ar: "ينبع" }, iata: "YNB" },
+      { routeKey: "alulaAirport" as RouteKey, city: { en: "AlUla", ar: "العلا" }, iata: "ULH" },
+      { routeKey: "tabukAirport" as RouteKey, city: { en: "Tabuk", ar: "تبوك" }, iata: "TUU" },
+      { routeKey: "qassimAirport" as RouteKey, city: { en: "Buraydah", ar: "بريدة" }, iata: "ELQ" },
+      { routeKey: "alAhsaAirport" as RouteKey, city: { en: "Al Ahsa", ar: "الأحساء" }, iata: "HOF" },
+      { routeKey: "abhaAirport" as RouteKey, city: { en: "Abha", ar: "أبها" }, iata: "AHB" },
+      { routeKey: "jazanAirport" as RouteKey, city: { en: "Jazan", ar: "جازان" }, iata: "GIZ" },
+      { routeKey: "najranAirport" as RouteKey, city: { en: "Najran", ar: "نجران" }, iata: "EAM" },
+    ],
     elsewhere: {
-      heading: { en: "Travelling through another Saudi airport?", ar: "مسافر عبر مطار سعودي آخر؟" },
+      heading: { en: "Travelling through an airport not listed here?", ar: "مسافر عبر مطار غير مذكور هنا؟" },
       body: {
-        en: "We also meet flights at the regional airports serving Taif, AlUla, Yanbu, Al Ahsa, Tabuk, Buraydah, Unaizah, Abha, Jazan and Najran, and each of those cities has its own page setting out what is covered there. Send your airport, your destination and your travel details and we will check the arrangements and come back with a quotation — or tell you plainly if we cannot cover it.",
-        ar: "ونستقبل الرحلات أيضًا في المطارات الإقليمية التي تخدم الطائف والعُلا وينبع والأحساء وتبوك وبريدة وعنيزة وأبها وجازان ونجران، ولكل من تلك المدن صفحتها التي تبيّن ما تشمله الخدمة هناك. أرسل مطارك ووجهتك وتفاصيل سفرك، فنتحقق من الترتيبات ونعود إليك بعرض سعر — أو نخبرك بصراحة إن كنا لا نستطيع تغطيتها.",
+        en: "Thirteen Saudi airports have a page above. If yours is not one of them, send it anyway with your destination and your travel details — we will check the arrangements and come back with a quotation, or tell you plainly if we cannot cover it.",
+        ar: "ثلاثة عشر مطارًا سعوديًا لها صفحات أعلاه. وإن لم يكن مطارك منها، فأرسله على أي حال مع وجهتك وتفاصيل سفرك — نتحقق من الترتيبات ونعود إليك بعرض سعر، أو نخبرك بصراحة إن كنا لا نستطيع تغطيتها.",
       },
     },
   },

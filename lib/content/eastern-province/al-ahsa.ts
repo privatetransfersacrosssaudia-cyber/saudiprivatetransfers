@@ -252,6 +252,14 @@ export const alAhsa: AlAhsaContent = {
 
   related: [
     {
+      routeKey: "alAhsaAirport",
+      label: { en: "Al Ahsa airport transfers", ar: "النقل من مطار الأحساء" },
+      note: {
+        en: "Meeting flights at Al-Ahsa International (HOF), and the road into Hofuf or on to the coast.",
+        ar: "استقبال الرحلات في مطار الأحساء الدولي (HOF)، والطريق إلى الهفوف أو إلى الساحل.",
+      },
+    },
+    {
       routeKey: "dammam",
       label: { en: "Dammam, Al Khobar and Dhahran", ar: "الدمام والخبر والظهران" },
       note: {

@@ -238,6 +238,14 @@ export const alula: AlUlaContent = {
 
   related: [
     {
+      routeKey: "alulaAirport",
+      label: { en: "AlUla airport transfers", ar: "النقل من مطار العلا" },
+      note: {
+        en: "Meeting flights at AlUla airport (ULH), and the short run to the heritage area.",
+        ar: "استقبال الرحلات في مطار العلا (ULH)، والمسافة القصيرة إلى منطقة التراث.",
+      },
+    },
+    {
       routeKey: "madinah",
       label: { en: "Private transfers in Madinah", ar: "توصيل خاص في المدينة المنورة" },
       note: {

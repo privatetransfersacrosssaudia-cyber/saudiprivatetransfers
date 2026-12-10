@@ -255,6 +255,14 @@ export const taif: TaifContent = {
 
   related: [
     {
+      routeKey: "taifAirport",
+      label: { en: "Taif airport transfers", ar: "النقل من مطار الطائف" },
+      note: {
+        en: "Meeting flights at Taif International (TIF), and the escarpment road down to Makkah or Jeddah.",
+        ar: "استقبال الرحلات في مطار الطائف الدولي (TIF)، وطريق الهبوط إلى مكة أو جدة.",
+      },
+    },
+    {
       routeKey: "makkah",
       label: { en: "Private transfers in Makkah", ar: "توصيل خاص في مكة المكرمة" },
       note: {

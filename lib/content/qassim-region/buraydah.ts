@@ -353,6 +353,14 @@ export const buraydah: BuraydahContent = {
 
   related: [
     {
+      routeKey: "qassimAirport",
+      label: { en: "Qassim airport transfers", ar: "النقل من مطار القصيم" },
+      note: {
+        en: "Meeting flights at Prince Naif bin Abdulaziz International (ELQ), which sits between Buraydah and Unaizah.",
+        ar: "استقبال الرحلات في مطار الأمير نايف بن عبدالعزيز الدولي (ELQ)، الواقع بين بريدة وعنيزة.",
+      },
+    },
+    {
       routeKey: "riyadhToBuraydah",
       label: { en: "Riyadh to Buraydah", ar: "الرياض إلى بريدة" },
       note: { en: "The private transfer north from the capital into Al-Qassim.", ar: "النقل الخاص شمالًا من العاصمة إلى القصيم." },

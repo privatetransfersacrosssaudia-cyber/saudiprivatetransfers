@@ -280,6 +280,14 @@ export const jazan: JazanContent = {
 
   related: [
     {
+      routeKey: "jazanAirport",
+      label: { en: "Jazan airport transfers", ar: "النقل من مطار جازان" },
+      note: {
+        en: "Meeting flights at King Abdullah bin Abdulaziz International (GIZ), including the Farasan ferry connection.",
+        ar: "استقبال الرحلات في مطار الملك عبدالله بن عبدالعزيز الدولي (GIZ)، بما في ذلك الربط بمعدية فرسان.",
+      },
+    },
+    {
       routeKey: "abha",
       label: { en: "Abha & Khamis Mushait", ar: "أبها وخميس مشيط" },
       note: {

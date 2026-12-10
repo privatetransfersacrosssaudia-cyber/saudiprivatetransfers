@@ -241,6 +241,14 @@ export const yanbu: YanbuContent = {
 
   related: [
     {
+      routeKey: "yanbuAirport",
+      label: { en: "Yanbu airport transfers", ar: "النقل من مطار ينبع" },
+      note: {
+        en: "Meeting flights at Yanbu (YNB), and the question of which Yanbu you are going to.",
+        ar: "استقبال الرحلات في مطار ينبع (YNB)، وسؤال: إلى أي ينبع أنت ذاهب.",
+      },
+    },
+    {
       routeKey: "madinah",
       label: { en: "Private transfers in Madinah", ar: "توصيل خاص في المدينة المنورة" },
       note: {

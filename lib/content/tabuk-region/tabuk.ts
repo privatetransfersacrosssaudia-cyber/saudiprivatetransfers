@@ -392,6 +392,14 @@ export const tabuk: TabukContent = {
 
   related: [
     {
+      routeKey: "tabukAirport",
+      label: { en: "Tabuk airport transfers", ar: "النقل من مطار تبوك" },
+      note: {
+        en: "Meeting flights at Prince Sultan bin Abdulaziz International (TUU), and the routes north and west from there.",
+        ar: "استقبال الرحلات في مطار الأمير سلطان بن عبدالعزيز الدولي (TUU)، والمسارات شمالًا وغربًا منه.",
+      },
+    },
+    {
       routeKey: "madinah",
       label: { en: "Madinah", ar: "المدينة المنورة" },
       note: {

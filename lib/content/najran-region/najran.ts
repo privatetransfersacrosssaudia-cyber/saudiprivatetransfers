@@ -261,6 +261,14 @@ export const najran: NajranContent = {
 
   related: [
     {
+      routeKey: "najranAirport",
+      label: { en: "Najran airport transfers", ar: "النقل من مطار نجران" },
+      note: {
+        en: "Meeting flights at Najran airport (EAM), the practical way in and out of the region.",
+        ar: "استقبال الرحلات في مطار نجران (EAM)، وهو الطريق العملي للدخول إلى المنطقة والخروج منها.",
+      },
+    },
+    {
       routeKey: "abha",
       label: { en: "Abha & Khamis Mushait", ar: "أبها وخميس مشيط" },
       note: {

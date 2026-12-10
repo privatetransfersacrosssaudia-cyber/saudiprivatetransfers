@@ -50,6 +50,15 @@ export const route = {
   saudiToOman: "saudi-arabia-to-oman",
   saudiToJordan: "saudi-arabia-to-jordan",
   madinahAirport: "madinah-airport-transfers",
+  alulaAirport: "alula-airport-transfers",
+  abhaAirport: "abha-airport-transfers",
+  taifAirport: "taif-airport-transfers",
+  alAhsaAirport: "al-ahsa-airport-transfers",
+  tabukAirport: "tabuk-airport-transfers",
+  yanbuAirport: "yanbu-airport-transfers",
+  qassimAirport: "qassim-airport-transfers",
+  jazanAirport: "jazan-airport-transfers",
+  najranAirport: "najran-airport-transfers",
   makkahHotelTransfers: "makkah-hotel-transfers",
   madinahHotelTransfers: "madinah-hotel-transfers",
   makkahStation: "makkah-haramain-station-transfers",
@@ -181,6 +190,18 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   // An airport service page, ranked with the other two rather than with the
   // destination hubs it sits under.
   madinahAirport: { priority: 0.8, changeFrequency: "monthly" },
+  // The regional airports. A step below the big four, which serve far more
+  // traffic, but level with each other: a search naming one of these cities
+  // should land on its own page rather than on the national hub.
+  alulaAirport: { priority: 0.7, changeFrequency: "monthly" },
+  abhaAirport: { priority: 0.7, changeFrequency: "monthly" },
+  taifAirport: { priority: 0.7, changeFrequency: "monthly" },
+  alAhsaAirport: { priority: 0.7, changeFrequency: "monthly" },
+  tabukAirport: { priority: 0.7, changeFrequency: "monthly" },
+  yanbuAirport: { priority: 0.7, changeFrequency: "monthly" },
+  qassimAirport: { priority: 0.7, changeFrequency: "monthly" },
+  jazanAirport: { priority: 0.7, changeFrequency: "monthly" },
+  najranAirport: { priority: 0.7, changeFrequency: "monthly" },
   // The two cities where hotel transfer demand is largest in the country, and
   // the only ones whose hotel access is genuinely complicated. Level with the
   // airport pages rather than below them: for a pilgrim the hotel leg is the

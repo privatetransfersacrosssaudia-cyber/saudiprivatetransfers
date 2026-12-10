@@ -311,6 +311,14 @@ export const abha: AbhaContent = {
 
   related: [
     {
+      routeKey: "abhaAirport",
+      label: { en: "Abha airport transfers", ar: "النقل من مطار أبها" },
+      note: {
+        en: "Meeting flights at Abha International (AHB), and the climb or descent that follows.",
+        ar: "استقبال الرحلات في مطار أبها الدولي (AHB)، والصعود أو النزول الذي يليه.",
+      },
+    },
+    {
       routeKey: "taif",
       label: { en: "Taif", ar: "الطائف" },
       note: {

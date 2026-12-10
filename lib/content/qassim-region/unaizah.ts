@@ -313,6 +313,14 @@ export const unaizah: UnaizahContent = {
 
   related: [
     {
+      routeKey: "qassimAirport",
+      label: { en: "Qassim airport transfers", ar: "النقل من مطار القصيم" },
+      note: {
+        en: "Prince Naif bin Abdulaziz International (ELQ) is the nearest airport, and it is closer to Unaizah than the name suggests.",
+        ar: "مطار الأمير نايف بن عبدالعزيز الدولي (ELQ) هو الأقرب، وهو إلى عنيزة أقرب مما يوحي الاسم.",
+      },
+    },
+    {
       routeKey: "buraydah",
       label: { en: "Transfers in Buraydah", ar: "التوصيل في بريدة" },
       note: { en: "The regional capital, about 28 km away: city, airport and hotels.", ar: "مقر الإمارة على بعد نحو 28 كم: المدينة والمطار والفنادق." },
