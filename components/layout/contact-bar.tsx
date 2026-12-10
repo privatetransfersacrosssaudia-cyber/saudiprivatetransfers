@@ -1,4 +1,4 @@
-import { MailIcon, MessageCircleIcon, PhoneIcon } from "lucide-react";
+import { MailIcon, MessageCircleIcon } from "lucide-react";
 
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { ui } from "@/lib/i18n/dictionary";
@@ -76,29 +76,29 @@ export function ContactBar({ locale }: { locale: Locale }) {
             shorter than a second row and leaves no doubt that both channels
             are the same line.
           */}
-          {phone ? (
+          {/*
+            WhatsApp only. The business does not take voice calls, so the
+            number is printed as a WhatsApp contact and there is no `tel:`
+            link here or anywhere else on the site — offering a call nobody
+            answers loses the enquiry and looks worse than not offering one.
+          */}
+          {phone && whatsapp ? (
             <span className="flex items-center gap-2 text-xs leading-relaxed">
-              <PhoneIcon aria-hidden className="size-3.5 shrink-0 text-brass" />
+              <MessageCircleIcon
+                aria-hidden
+                className="size-3.5 shrink-0 text-brass"
+              />
               <span className="text-white/65">{ui.contactBarCall[locale]}</span>
               <a
-                href={`tel:${phone.replace(/\s+/g, "")}`}
+                href={whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
                 dir="ltr"
-                aria-label={`${ui.contactBarCallLink[locale]}: ${phone}`}
+                aria-label={`${ui.contactBarWhatsappLink[locale]}: ${phone}`}
                 className="numeric text-white/85 underline-offset-4 transition-colors hover:text-brass hover:underline"
               >
                 {phone}
               </a>
-              {whatsapp ? (
-                <a
-                  href={whatsapp}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={ui.contactBarWhatsappLink[locale]}
-                  className="inline-flex items-center text-white/70 transition-colors hover:text-brass"
-                >
-                  <MessageCircleIcon aria-hidden className="size-3.5" />
-                </a>
-              ) : null}
             </span>
           ) : null}
         </div>

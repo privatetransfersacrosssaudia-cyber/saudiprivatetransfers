@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowDownIcon, ArrowRightIcon, HotelIcon, PlaneLandingIcon, ShieldAlertIcon, TrainFrontIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { dammam as content } from "@/lib/content/eastern-province/dammam";
@@ -165,6 +166,7 @@ export default async function DammamPage({ params }: PageProps<"/[locale]/dammam
             <p className="mt-6 text-xs text-muted-foreground">{content.coastline.footnote[locale]}</p>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Airport band */}

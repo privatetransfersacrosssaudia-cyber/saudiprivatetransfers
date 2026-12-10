@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { tabuk as content } from "@/lib/content/tabuk-region/tabuk";
@@ -140,6 +141,7 @@ export default async function TabukPage({ params }: PageProps<"/[locale]/tabuk">
             </Link>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Strata band: four facts */}

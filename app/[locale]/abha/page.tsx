@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowDownIcon, ArrowRightIcon, CheckIcon, MinusIcon, MountainIcon, ShieldAlertIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { abha as content, type AsirPlace } from "@/lib/content/asir-region/abha";
@@ -172,6 +173,7 @@ export default async function AbhaPage({ params }: PageProps<"/[locale]/abha">) 
             </figure>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Signature: two equal panels */}

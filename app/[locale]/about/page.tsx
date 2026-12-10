@@ -7,6 +7,7 @@ import { ArrowRightIcon, CompassIcon } from "lucide-react";
 import { BookingSteps, GuideQuoteCta } from "@/components/border/conversion";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { HeroSentinel } from "@/components/layout/site-header";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { about } from "@/lib/content/about";
 import { altText } from "@/lib/images";
 import { href } from "@/lib/i18n/routes";
@@ -106,6 +107,7 @@ export default async function AboutPage({
             </div>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Who we are */}

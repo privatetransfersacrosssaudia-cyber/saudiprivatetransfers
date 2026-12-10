@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, CircleAlertIcon, CircleCheckIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhToAlKhobar as content } from "@/lib/content/riyadh/al-khobar";
@@ -127,6 +128,7 @@ export default async function RiyadhToAlKhobarPage({
             {content.hero.lead[locale]}
           </p>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Stats as bordered cards rather than a band */}

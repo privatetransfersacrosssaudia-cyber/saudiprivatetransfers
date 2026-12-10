@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, PlaneLandingIcon, TicketIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { alula as content } from "@/lib/content/madinah-region/alula";
@@ -128,6 +129,7 @@ export default async function AlUlaPage({ params }: PageProps<"/[locale]/alula">
             </div>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Signature: governorate → town → sites */}

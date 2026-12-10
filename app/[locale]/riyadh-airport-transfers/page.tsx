@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhAirport as content } from "@/lib/content/riyadh/airport";
@@ -150,6 +151,7 @@ export default async function RiyadhAirportTransfersPage({
             />
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Figures, with the sources' disagreements in the notes */}

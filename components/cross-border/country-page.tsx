@@ -10,6 +10,7 @@ import {
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { HeroSentinel } from "@/components/layout/site-header";
 import {
   arrangementNote,
@@ -131,6 +132,9 @@ export function CountryPageBody({
 
           <p className="mt-5 text-xs text-white/50">{altText(photo, locale)}</p>
         </div>
+
+        {/* The journey starter and the WhatsApp button, as on every hero. */}
+        <HeroQuote locale={locale} />
       </section>
 
       {/* ---- Intro ------------------------------------------------------- */}

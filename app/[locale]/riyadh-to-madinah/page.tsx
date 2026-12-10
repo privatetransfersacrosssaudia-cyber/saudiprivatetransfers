@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, CheckIcon, TrainFrontIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { HeroSentinel } from "@/components/layout/site-header";
@@ -191,6 +192,7 @@ export default async function RiyadhToMadinahPage({
             </a>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* ---- A journey with a middle -------------------------------------- */}

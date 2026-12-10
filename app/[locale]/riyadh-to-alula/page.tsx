@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, CheckIcon, PlaneTakeoffIcon, CarFrontIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhToAlUla as content } from "@/lib/content/riyadh/alula";
@@ -147,6 +148,7 @@ export default async function RiyadhToAlUlaPage({
             />
           </Link>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Figures on a light strip */}

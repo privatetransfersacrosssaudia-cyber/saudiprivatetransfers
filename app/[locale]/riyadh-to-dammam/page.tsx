@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, CarFrontIcon, CheckIcon, TrainFrontIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhToDammam as content } from "@/lib/content/riyadh/dammam";
@@ -137,6 +138,7 @@ export default async function RiyadhToDammamPage({
             </div>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Stats as a dark strip rather than a light band */}

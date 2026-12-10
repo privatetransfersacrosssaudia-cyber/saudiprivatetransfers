@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowDownIcon, ArrowRightIcon, CheckIcon, MinusIcon, ShieldAlertIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { jazan as content } from "@/lib/content/jazan-region/jazan";
@@ -148,6 +149,7 @@ export default async function JazanPage({ params }: PageProps<"/[locale]/jazan">
             </div>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Signature: three equal area panels */}

@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhRailway as content } from "@/lib/content/riyadh/railway";
@@ -165,6 +166,7 @@ export default async function RiyadhRailwayStationTransfersPage({
             </div>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       <section aria-label={content.hero.h1[locale]} className="bg-sand">

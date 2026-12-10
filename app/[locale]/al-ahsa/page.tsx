@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, HotelIcon, LandmarkIcon, PlaneLandingIcon, TicketIcon, TrainFrontIcon, TreePalmIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { alAhsa as content } from "@/lib/content/eastern-province/al-ahsa";
@@ -128,6 +129,7 @@ export default async function AlAhsaPage({ params }: PageProps<"/[locale]/al-ahs
             </div>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* What we cover: two cards, the station set apart */}

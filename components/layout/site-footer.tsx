@@ -85,12 +85,12 @@ export function SiteFooter({ locale }: { locale: Locale }) {
         {/*
           Email, phone and WhatsApp, each rendered only when it is configured
           in lib/site.ts so the footer never publishes a dead channel. The
-          number is printed as real, selectable text and linked twice — `tel:`
-          on the number itself, WhatsApp on its own line — because the same
-          line serves both and a reader should not have to guess that.
+          number is printed as real, selectable text and links to WhatsApp.
+          There is no `tel:` link: the business does not take voice calls, so
+          the footer does not offer one.
         */}
         {site.contact.email || site.contact.phone ? (
-          <div className="mt-10 grid gap-7 border-t border-white/10 pt-7 sm:grid-cols-3">
+          <div className="mt-10 grid gap-7 border-t border-white/10 pt-7 sm:grid-cols-2">
             {site.contact.email ? (
               <div>
                 <p className="text-xs tracking-[0.18em] text-white/45 uppercase">
@@ -102,21 +102,6 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                   dir="ltr"
                 >
                   {site.contact.email}
-                </a>
-              </div>
-            ) : null}
-
-            {site.contact.phone ? (
-              <div>
-                <p className="text-xs tracking-[0.18em] text-white/45 uppercase">
-                  {ui.footerPhoneLabel[locale]}
-                </p>
-                <a
-                  href={`tel:${site.contact.phone.replace(/\s+/g, "")}`}
-                  className="numeric mt-1 inline-block text-sm text-white/85 underline-offset-4 hover:text-brass hover:underline"
-                  dir="ltr"
-                >
-                  {site.contact.phone}
                 </a>
               </div>
             ) : null}

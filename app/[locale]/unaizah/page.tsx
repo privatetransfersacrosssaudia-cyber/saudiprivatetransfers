@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { unaizah as content } from "@/lib/content/qassim-region/unaizah";
@@ -156,6 +157,7 @@ export default async function UnaizahPage({ params }: PageProps<"/[locale]/unaiz
           </div>
         </div>
         <Crenellation color="var(--color-sand-deep)" />
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Confirmed services: arch-topped cards */}

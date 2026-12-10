@@ -99,15 +99,18 @@ export const ui = {
     en: "Bookings",
     ar: "للحجوزات",
   },
-  /** The one number in the bar, reachable two ways. */
+  /**
+   * The number in the bar. WhatsApp only: the business does not take voice
+   * calls, so nothing offers one and there is no `tel:` link anywhere.
+   */
   contactBarCall: {
-    en: "Call or WhatsApp",
-    ar: "اتصال أو واتساب",
+    en: "WhatsApp",
+    ar: "واتساب",
   },
-  /** Accessible names for the two links on that number. */
-  contactBarCallLink: {
-    en: "Call us",
-    ar: "اتصل بنا",
+  /** The hero and header call to action. */
+  bookOnWhatsapp: {
+    en: "Book on WhatsApp",
+    ar: "احجز عبر واتساب",
   },
   contactBarWhatsappLink: {
     en: "Message us on WhatsApp",
@@ -121,10 +124,6 @@ export const ui = {
   quoteBandLead: {
     en: "Tell us where you are going and roughly when. You will get a written quotation — the form sends an enquiry, not a booking.",
     ar: "أخبرنا إلى أين تقصد ومتى تقريبًا. وسيصلك عرض سعر مكتوب — فالنموذج يرسل طلبًا لا حجزًا.",
-  },
-  footerPhoneLabel: {
-    en: "Phone",
-    ar: "الهاتف",
   },
   footerWhatsappLabel: {
     en: "WhatsApp",

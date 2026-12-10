@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhToTaif as content } from "@/lib/content/riyadh/taif";
@@ -160,6 +161,7 @@ export default async function RiyadhToTaifPage({
             </Link>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       <section aria-label={content.hero.h1[locale]} className="bg-background">

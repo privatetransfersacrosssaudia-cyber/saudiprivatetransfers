@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, DropletIcon, MapPinIcon, TrainFrontIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { alKharj as content } from "@/lib/content/riyadh-region/al-kharj";
@@ -116,6 +117,7 @@ export default async function AlKharjPage({ params }: PageProps<"/[locale]/al-kh
             </div>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Full-bleed landscape with the answer docked to its lower end corner */}

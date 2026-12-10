@@ -2,13 +2,15 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { ArrowRightIcon } from "lucide-react";
+import { ArrowRightIcon, MessageCircleIcon } from "lucide-react";
 
 import { cn } from "cn";
 import { DesktopNav } from "@/components/layout/desktop-nav";
 import { MobileNav } from "@/components/layout/mobile-nav";
 import { SiteLogo } from "@/components/layout/site-logo";
 import { quoteCta } from "@/lib/content/navigation";
+import { ui } from "@/lib/i18n/dictionary";
+import { whatsappUrl } from "@/lib/site";
 import type { Locale } from "@/lib/i18n/config";
 
 /**
@@ -34,6 +36,7 @@ export const HERO_SENTINEL_ID = "site-hero-sentinel";
 
 export function SiteHeader({ locale }: { locale: Locale }) {
   const cta = quoteCta(locale);
+  const whatsapp = whatsappUrl(ui.whatsappPrefill[locale]);
 
   // Starts solid. A page with a dark hero flips it on mount, which is the
   // right way round: a momentary solid header is readable, a momentary
@@ -86,6 +89,27 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           `sm`.
         */}
         <div className="flex items-center gap-2">
+          {/*
+            Booking by WhatsApp, first in the row and visible at every width.
+            It is the channel the business actually answers on, so it is not
+            hidden behind `md` the way the quote button is: on a phone the
+            icon alone shows, and the label appears once there is room.
+          */}
+          {whatsapp ? (
+            <a
+              href={whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={ui.bookOnWhatsapp[locale]}
+              className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#25D366] px-3 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855] sm:px-4"
+            >
+              <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+              <span className="hidden sm:inline">
+                {ui.bookOnWhatsapp[locale]}
+              </span>
+            </a>
+          ) : null}
+
           <Link
             href={cta.href}
             className={cn(

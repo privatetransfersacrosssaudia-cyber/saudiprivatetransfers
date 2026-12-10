@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhToHail as content } from "@/lib/content/riyadh/hail";
@@ -171,6 +172,7 @@ export default async function RiyadhToHailPage({
             {content.statsChecked[locale]}
           </p>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       <section className="section-y bg-sand" aria-labelledby="route-overview">

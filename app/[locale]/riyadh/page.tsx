@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, ArrowUpRightIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { riyadhHub, type HubBranch } from "@/lib/content/riyadh/hub";
 import { href } from "@/lib/i18n/routes";
@@ -133,6 +134,7 @@ export default async function RiyadhHubPage({
             />
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Orientation prose, kept narrow so it reads as an explanation */}

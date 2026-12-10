@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, ArrowUpRightIcon, FlowerIcon, MountainIcon, PlaneLandingIcon, RouteIcon, UsersIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { taif as content } from "@/lib/content/makkah-region/taif";
@@ -117,6 +118,7 @@ export default async function TaifPage({ params }: PageProps<"/[locale]/taif">) 
             </Link>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
       <div className={`${ridge} relative -mt-10 aspect-16/9 w-full overflow-hidden sm:-mt-14 sm:aspect-[21/8]`}>
         <Image

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowRightIcon, MapPinnedIcon, PlaneLandingIcon } from "lucide-react";
 
-import { QuoteStartForm } from "@/components/home/quote-start-form";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { HeroSentinel } from "@/components/layout/site-header";
 import { homeCopy } from "@/lib/content/home-copy";
 import { altText } from "@/lib/images";
@@ -70,8 +70,14 @@ export function HeroSection({ locale }: { locale: Locale }) {
           </p>
         </div>
 
+        {/*
+          The same panel every other hero carries: the three-field starter
+          plus the WhatsApp button. Negative inset undoes HeroQuote's own
+          container and bottom padding, because this hero already provides
+          both and the facts row below needs its spacing kept.
+        */}
         <div id="quote" className="mt-10 scroll-mt-24 lg:mt-12">
-          <QuoteStartForm locale={locale} />
+          <HeroQuote locale={locale} className="px-0 pb-0" />
         </div>
 
         {/* Three factual orientation points, not invented statistics. */}

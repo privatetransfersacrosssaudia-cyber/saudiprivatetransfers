@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, ArrowUpRightIcon, DoorOpenIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhHotel as content } from "@/lib/content/riyadh/hotel";
@@ -119,6 +120,7 @@ export default async function RiyadhHotelTransfersPage({
             />
           </Link>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* The page's reason to exist, and its only visual accent */}

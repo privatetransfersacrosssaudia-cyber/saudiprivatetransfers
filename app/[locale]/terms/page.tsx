@@ -8,6 +8,7 @@ import { href } from "@/lib/i18n/routes";
 import { isLocale, locales } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { HeroQuote } from "@/components/layout/hero-quote";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -173,6 +174,7 @@ export default async function TermsPage({
           </section>
         </div>
       </div>
+      <HeroQuote locale={locale} />
     </section>
   );
 }

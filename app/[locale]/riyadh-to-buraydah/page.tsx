@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon, CheckIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhToBuraydah as content } from "@/lib/content/riyadh/buraydah";
@@ -143,6 +144,7 @@ export default async function RiyadhToBuraydahPage({
             {content.statsChecked[locale]}
           </p>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* The photograph arrives after the facts, as a wide strip */}

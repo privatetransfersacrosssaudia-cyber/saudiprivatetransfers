@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { riyadhToJeddah as content } from "@/lib/content/riyadh/jeddah";
@@ -131,6 +132,7 @@ export default async function RiyadhToJeddahPage({
             </p>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Stat band, overlapping the hero */}

@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { jeddahMakkah as content } from "@/lib/content/jeddah/makkah";
@@ -364,6 +365,7 @@ export default async function JeddahToMakkahPage({
             </div>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/*

@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { madinah as content } from "@/lib/content/madinah-region/madinah";
@@ -154,6 +155,7 @@ export default async function MadinahPage({ params }: PageProps<"/[locale]/madin
             </div>
           </div>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Visiting Madinah: Visit Saudi's own wording */}

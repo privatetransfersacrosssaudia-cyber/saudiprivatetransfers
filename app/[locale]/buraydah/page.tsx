@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import { ArrowRightIcon } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { buraydah as content } from "@/lib/content/qassim-region/buraydah";
@@ -132,6 +133,7 @@ export default async function BuraydahPage({ params }: PageProps<"/[locale]/bura
             <figcaption className="mt-3 text-xs text-muted-foreground">{content.hero.caption[locale]}</figcaption>
           </figure>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Confirmed services, with links where a page exists */}

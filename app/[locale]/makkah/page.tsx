@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
+import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { makkah as content } from "@/lib/content/makkah-region/makkah";
@@ -168,6 +169,7 @@ export default async function MakkahPage({ params }: PageProps<"/[locale]/makkah
             })}
           </ol>
         </div>
+        <HeroQuote locale={locale} />
       </section>
 
       {/* Entry notice: same facts and policy, localised emphasis */}
