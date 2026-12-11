@@ -91,7 +91,7 @@ export type QassimPage = {
   /** One line per vehicle saying who it actually suits on this route. */
   vehicleNotes: Bilingual<string>[];
 
-  board: {
+  board?: {
     heading: Bilingual<string>;
     lead: Bilingual<string>;
     towns: QassimTown[];
@@ -104,11 +104,42 @@ export type QassimPage = {
     rows: { marker: Bilingual<string>; title: Bilingual<string>; body: Bilingual<string> }[];
   };
 
-  seasons: {
+  seasons?: {
     heading: Bilingual<string>;
     lead: Bilingual<string>;
     entries: QassimSeason[];
     footnote: Bilingual<string>;
+  };
+
+  /**
+   * Return direction only. The inverse of the outbound board: not "which
+   * town are you going to" but "what are you travelling back towards", since
+   * on the way home the deadline is in Riyadh and it is what shapes the day.
+   */
+  arrivals?: {
+    heading: Bilingual<string>;
+    lead: Bilingual<string>;
+    items: {
+      title: Bilingual<string>;
+      /** What this destination changes about the booking. */
+      tag: Bilingual<string>;
+      body: Bilingual<string>;
+      routeKey?: RouteKey;
+    }[];
+    footnote: Bilingual<string>;
+  };
+
+  /**
+   * Return direction only. People leave Qassim carrying more than they
+   * arrived with, and the vehicle that was right going up is often wrong
+   * coming back. No weight or volume limit is stated here: we do not publish
+   * one, and inventing a figure would be worse than asking.
+   */
+  load?: {
+    heading: Bilingual<string>;
+    lead: Bilingual<string>;
+    paragraphs: Bilingual<string>[];
+    note: Bilingual<string>;
   };
 
   guide: {

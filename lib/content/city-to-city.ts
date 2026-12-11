@@ -133,15 +133,22 @@ export const cityToCity = {
       { id: "najran", en: "Najran", ar: "نجران" },
       { id: "al-kharj", en: "Al Kharj", ar: "الخرج" },
     ] as CityOption[],
-    /** Only pairs with a published page. Verified against the route registry. */
+    /**
+     * Only pairs with a published page. Verified against the route registry.
+     *
+     * The picker matches a pair in either order and uses the first hit, so
+     * one entry serves both directions and a reverse-direction entry would
+     * never be reached. Where a pair has two pages, list the outbound one
+     * here and let the page itself link to its return leg.
+     */
     pairs: [
       { cities: ["riyadh", "jeddah"], routeKey: "riyadhToJeddah" },
-      { cities: ["jeddah", "riyadh"], routeKey: "jeddahToRiyadh" },
       { cities: ["riyadh", "makkah"], routeKey: "riyadhToMakkah" },
       { cities: ["riyadh", "madinah"], routeKey: "riyadhToMadinah" },
       { cities: ["riyadh", "dammam"], routeKey: "riyadhToDammam" },
       { cities: ["riyadh", "al-khobar"], routeKey: "riyadhToAlKhobar" },
       { cities: ["riyadh", "buraydah"], routeKey: "riyadhToBuraydah" },
+      { cities: ["riyadh", "unaizah"], routeKey: "riyadhToQassim" },
       { cities: ["riyadh", "taif"], routeKey: "riyadhToTaif" },
       { cities: ["riyadh", "hail"], routeKey: "riyadhToHail" },
       { cities: ["riyadh", "alula"], routeKey: "riyadhToAlUla" },

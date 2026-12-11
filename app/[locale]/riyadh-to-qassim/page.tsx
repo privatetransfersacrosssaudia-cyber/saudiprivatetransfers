@@ -316,10 +316,10 @@ export default async function RiyadhToQassimPage({
           <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-end lg:gap-16">
             <div>
               <h2 id="qassim-board" className="text-h2 text-balance text-ink">
-                {content.board.heading[locale]}
+                {content.board?.heading[locale]}
               </h2>
               <p className="text-lead mt-4 text-pretty text-muted-foreground">
-                {content.board.lead[locale]}
+                {content.board?.lead[locale]}
               </p>
             </div>
             <div className="relative aspect-16/9 overflow-hidden rounded-2xl bg-ink lg:aspect-21/9">
@@ -337,7 +337,7 @@ export default async function RiyadhToQassimPage({
           </div>
 
           <ul role="list" className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {content.board.towns.map((town) => {
+            {(content.board?.towns ?? []).map((town) => {
               const wa = waForTown(town.name[locale]);
 
               return (
@@ -398,7 +398,7 @@ export default async function RiyadhToQassimPage({
           </ul>
 
           <p className="mt-8 max-w-3xl border-t border-ink/10 pt-6 text-sm leading-relaxed text-muted-foreground">
-            {content.board.footnote[locale]}
+            {content.board?.footnote[locale]}
           </p>
         </div>
       </section>
@@ -462,15 +462,15 @@ export default async function RiyadhToQassimPage({
         <div className="site-container py-16 lg:py-20">
           <div className="max-w-2xl">
             <h2 id="qassim-seasons" className="text-h2 text-balance text-white">
-              {content.seasons.heading[locale]}
+              {content.seasons?.heading[locale]}
             </h2>
             <p className="text-lead mt-4 text-pretty text-white/75">
-              {content.seasons.lead[locale]}
+              {content.seasons?.lead[locale]}
             </p>
           </div>
 
           <div className="mt-12 grid gap-10 md:grid-cols-3 md:gap-0">
-            {content.seasons.entries.map((entry, index) => (
+            {(content.seasons?.entries ?? []).map((entry, index) => (
               <div
                 key={entry.title.en}
                 className={
@@ -491,7 +491,7 @@ export default async function RiyadhToQassimPage({
           </div>
 
           <p className="mt-12 max-w-3xl border-t border-white/15 pt-6 text-xs leading-relaxed text-white/60">
-            {content.seasons.footnote[locale]}
+            {content.seasons?.footnote[locale]}
           </p>
         </div>
       </section>

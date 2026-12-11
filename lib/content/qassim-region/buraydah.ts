@@ -366,6 +366,11 @@ export const buraydah: BuraydahContent = {
       note: { en: "The private transfer north from the capital into Al-Qassim.", ar: "النقل الخاص شمالًا من العاصمة إلى القصيم." },
     },
     {
+      routeKey: "qassimToRiyadh",
+      label: { en: "Qassim to Riyadh", ar: "القصيم إلى الرياض" },
+      note: { en: "The drive back south, planned around what time you have to be in the capital.", ar: "رحلة العودة جنوبًا، مخطَّطة حول الوقت الذي يجب أن تكون فيه في العاصمة." },
+    },
+    {
       routeKey: "unaizah",
       label: { en: "Transfers in Unaizah", ar: "التوصيل في عنيزة" },
       note: { en: "The caravan town about 28 km away: local journeys and hotels.", ar: "محطة القوافل على بعد نحو 28 كم: التنقل داخل المدينة والفنادق." },

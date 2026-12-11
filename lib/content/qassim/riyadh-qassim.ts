@@ -26,6 +26,7 @@ import type { QassimPage } from "@/lib/content/qassim/types";
  */
 export const riyadhToQassim: QassimPage = {
   routeKey: "riyadhToQassim",
+  reverseRouteKey: "qassimToRiyadh",
 
   heroImageKey: "buraydah-date-market",
   boardImageKey: "unaizah-al-gadhi-mosque",
@@ -395,6 +396,14 @@ export const riyadhToQassim: QassimPage = {
   ],
 
   related: [
+    {
+      routeKey: "qassimToRiyadh",
+      label: { en: "Qassim to Riyadh", ar: "القصيم إلى الرياض" },
+      note: {
+        en: "The journey home, where the deadline is in Riyadh and the load is bigger than it was.",
+        ar: "رحلة العودة، حيث الموعد النهائي في الرياض والحمولة أكبر مما كانت.",
+      },
+    },
     {
       routeKey: "riyadhToBuraydah",
       label: { en: "Riyadh to Buraydah", ar: "الرياض إلى بريدة" },

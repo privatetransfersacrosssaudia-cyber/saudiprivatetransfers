@@ -24,6 +24,7 @@ export const route = {
   riyadhToDammam: "riyadh-to-dammam",
   riyadhToAlKhobar: "riyadh-to-al-khobar",
   riyadhToQassim: "riyadh-to-qassim",
+  qassimToRiyadh: "qassim-to-riyadh",
   riyadhToBuraydah: "riyadh-to-buraydah",
   riyadhToTaif: "riyadh-to-taif",
   riyadhToHail: "riyadh-to-hail",
@@ -117,6 +118,7 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   // province, so it sits with the other priced long-haul pages; the
   // Buraydah city page below stays a shade lower as the narrower term.
   riyadhToQassim: { priority: 0.8, changeFrequency: "monthly" },
+  qassimToRiyadh: { priority: 0.8, changeFrequency: "monthly" },
   riyadhToBuraydah: { priority: 0.7, changeFrequency: "monthly" },
   riyadhToTaif: { priority: 0.7, changeFrequency: "monthly" },
   riyadhToHail: { priority: 0.7, changeFrequency: "monthly" },
