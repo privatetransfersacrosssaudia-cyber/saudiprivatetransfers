@@ -12,6 +12,7 @@ import {
   UsersIcon,
 } from "lucide-react";
 
+import { FarePanel } from "@/components/fares/fare-panel";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
@@ -238,6 +239,20 @@ export default async function MakkahToMadinahPage({
       </section>
 
       {/* ---- The thesis --------------------------------------------------- */}
+      {/* Published fare, straight from the owner's rate card */}
+      <section className="section-y border-t border-border bg-sand" aria-labelledby="route-fares">
+        <div className="site-container">
+          <FarePanel
+            locale={locale}
+            rateKey="makkahMadinah"
+            headingId="route-fares"
+            from={locale === "ar" ? "مكة المكرمة" : "Makkah"}
+            to={locale === "ar" ? "المدينة المنورة" : "Madinah"}
+            className="rounded-3xl border border-border bg-card p-7 lg:p-10"
+          />
+        </div>
+      </section>
+
       <section className="section-y">
         <div className="site-container">
           <div className="max-w-3xl">

@@ -114,6 +114,55 @@ export const rates = {
     fares: { sedan: 600, midSuv: 700, fullSuv: 1200, van: "ask" },
   },
 
+  /** Sheet row 17, ⇄. Priced separately from Dammam, and not the same. */
+  riyadhAlKhobar: {
+    distance: { en: "405 km", ar: "405 كم" },
+    duration: { en: "4 hours", ar: "4 ساعات" },
+    fares: { sedan: 650, midSuv: 800, fullSuv: 1200, van: 800 },
+  },
+
+  /** Sheet row 27, ⇄. */
+  riyadhTaif: {
+    distance: { en: "740 km", ar: "740 كم" },
+    duration: { en: "7 hours 30 min", ar: "7 ساعات و30 دقيقة" },
+    fares: { sedan: 1200, midSuv: "ask", fullSuv: 1500, van: "ask" },
+  },
+
+  /** Sheet row 20, ⇄. */
+  riyadhHail: {
+    distance: { en: "640 km", ar: "640 كم" },
+    duration: { en: "6 hours 30 min", ar: "6 ساعات و30 دقيقة" },
+    fares: { sedan: 1000, midSuv: "ask", fullSuv: "ask", van: "ask" },
+  },
+
+  /** Sheet row 18, ⇄. */
+  riyadhAlUla: {
+    distance: { en: "1,030–1,040 km", ar: "1,030–1,040 كم" },
+    duration: { en: "10.5–11 hours", ar: "10.5–11 ساعة" },
+    fares: { sedan: 1700, midSuv: "ask", fullSuv: "ask", van: "ask" },
+  },
+
+  /**
+   * Sheet row 3, ⇄. The only row on the card carrying a named surcharge, so
+   * it is published rather than quietly folded into the starting price.
+   */
+  jeddahMadinah: {
+    distance: { en: "400 km", ar: "400 كم" },
+    duration: { en: "4–4.5 hours", ar: "4–4.5 ساعة" },
+    fares: { sedan: 350, midSuv: 600, fullSuv: 1000, van: 450 },
+    note: {
+      en: "The one exception to the note below: a pickup at Jeddah airport adds 90 SAR for airport parking.",
+      ar: "الاستثناء الوحيد من الملاحظة أدناه: الاستقبال من مطار جدة يضيف 90 ريالًا رسوم مواقف المطار.",
+    },
+  },
+
+  /** Sheet row 9, ⇄ — the card prices Makkah as Jeddah here too. */
+  makkahMadinah: {
+    distance: { en: "440 km", ar: "440 كم" },
+    duration: { en: "4.5–5 hours", ar: "4.5–5 ساعة" },
+    fares: { sedan: 350, midSuv: 600, fullSuv: 1000, van: 450 },
+  },
+
   /** Sheet row 37, ⇄. Cross-border: driving time excludes the crossing. */
   riyadhDubai: {
     distance: { en: "1,000–1,060 km", ar: "1,000–1,060 كم" },

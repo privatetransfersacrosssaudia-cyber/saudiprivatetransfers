@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { ArrowRightIcon, CircleAlertIcon, CircleCheckIcon } from "lucide-react";
 
+import { FarePanel } from "@/components/fares/fare-panel";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
@@ -158,6 +159,20 @@ export default async function RiyadhToAlKhobarPage({
           <p className="mt-4 text-xs text-muted-foreground">
             {content.statsChecked[locale]}
           </p>
+        </div>
+      </section>
+
+      {/* Published fare, straight from the owner's rate card */}
+      <section className="section-y bg-sand" aria-labelledby="route-fares">
+        <div className="site-container">
+          <FarePanel
+            locale={locale}
+            rateKey="riyadhAlKhobar"
+            headingId="route-fares"
+            from={locale === "ar" ? "الرياض" : "Riyadh"}
+            to={locale === "ar" ? "الخبر" : "Al Khobar"}
+            className="rounded-3xl border border-border bg-card p-7 lg:p-10"
+          />
         </div>
       </section>
 
