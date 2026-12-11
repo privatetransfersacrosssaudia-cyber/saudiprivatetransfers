@@ -286,15 +286,23 @@ export const dammam: DammamContent = {
       },
     },
     {
-      question: { en: "Can you take us across the King Fahd Causeway to Bahrain?", ar: "هل يمكنكم نقلنا عبر جسر الملك فهد إلى البحرين؟" },
+      question: { en: "What does a car from Dammam to Bahrain cost?", ar: "كم تكلّف سيارة من الدمام إلى البحرين؟" },
       answer: {
-        en: "Yes. The journey can cross the causeway and continue to an address in Bahrain, or end at the crossing if you prefer. Whether the same car makes the whole trip depends on the route and is confirmed in the quotation. Visas and border formalities are yours to arrange.",
-        ar: "نعم. يمكن أن تعبر الرحلة الجسر وتمضي إلى عنوان في البحرين، أو تنتهي عند المعبر إن فضّلت. وبقاء السيارة نفسها طوال الطريق يعتمد على المسار ويُؤكَّد في عرض السعر. والتأشيرات وإجراءات الحدود مسؤوليتك.",
+        en: "From 500 SAR for a sedan and from 600 SAR for a full-size SUV, per vehicle and one way — about eighty kilometres and an hour of driving, plus the border. The journey can continue to an address in Bahrain or end at the crossing, and the two are quoted differently. Our Dammam to Bahrain page sets the route out in full. Visas and border formalities are yours to arrange.",
+        ar: "من 500 ريال للسيدان ومن 600 ريال للدفعة الكبيرة، للمركبة وللاتجاه الواحد — نحو ثمانين كيلومترًا وساعة قيادة، إضافة إلى المعبر. ويمكن أن تمضي الرحلة إلى عنوان في البحرين أو تنتهي عند المعبر، ولكلّ تسعيره. وتبسط صفحة الدمام إلى البحرين المسار كاملًا. والتأشيرات وإجراءات الحدود مسؤوليتك.",
       },
     },
   ],
 
   related: [
+    {
+      routeKey: "dammamToBahrain",
+      label: { en: "Dammam to Bahrain", ar: "من الدمام إلى البحرين" },
+      note: {
+        en: "Across the King Fahd Causeway in about an hour of driving. From 500 SAR per vehicle, one way.",
+        ar: "عبر جسر الملك فهد في نحو ساعة قيادة. من 500 ريال للمركبة ذهابًا.",
+      },
+    },
     {
       routeKey: "dammamAirport",
       label: { en: "Dammam airport transfers", ar: "النقل من مطار الدمام" },

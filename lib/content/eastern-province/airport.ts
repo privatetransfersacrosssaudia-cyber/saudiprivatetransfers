@@ -429,7 +429,7 @@ export const dammamAirport = {
     },
     {
       question: {
-        en: "Can you take us across the King Fahd Causeway to Bahrain?",
+        en: "Can you collect us at the terminal and drive straight on to Bahrain?",
         ar: "هل يمكنكم نقلنا عبر جسر الملك فهد إلى البحرين؟",
       },
       answer: {
