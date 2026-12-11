@@ -50,6 +50,9 @@ next-env.d.ts
 # license attribution for the photographs in public/images.
 /docs/*
 !/docs/image-credits.md
+# The IndexNow note explains a cryptic hex file in public/ and holds no
+# private data, so it travels with the repo like the image credits do.
+!/docs/indexnow.md
 
 # Cloudflare (OpenNext) build output and local Worker state
 /.open-next/
