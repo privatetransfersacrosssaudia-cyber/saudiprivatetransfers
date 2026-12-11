@@ -66,9 +66,16 @@ export const vehicleCatalogue: Record<
 export type Fare = number | "ask";
 
 export type RouteRate = {
-  /** As written on the rate card, so the page and the sheet never drift. */
-  distance: Bilingual<string>;
-  duration: Bilingual<string>;
+  /**
+   * As written on the rate card, so the page and the sheet never drift.
+   *
+   * Optional because the card leaves them blank on a row it prices by
+   * reference to another ("Same price as from Jeddah"). A blank cell on the
+   * sheet is a blank cell here; it is never filled in by estimating from a
+   * neighbouring route.
+   */
+  distance?: Bilingual<string>;
+  duration?: Bilingual<string>;
   fares: Record<VehicleKey, Fare>;
   /** A condition the rate card attaches to this route. */
   note?: Bilingual<string>;
@@ -182,9 +189,186 @@ export const rates = {
     },
     fares: { sedan: "ask", midSuv: 1500, fullSuv: 2500, van: "ask" },
   },
+
+  // ---- Cross-border -------------------------------------------------------
+  //
+  // Sheet rows 33–47, the card's "Cross-border" band. Two of them sit above
+  // this comment because a direction-pair page already reads them:
+  // `riyadhDubai` (row 37) and `riyadhDoha` (row 36).
+  //
+  // Read the arrows on these rows carefully. Dammam–Dubai is the one route on
+  // the whole card priced `→` in both directions at different figures, so it
+  // is two records and must never be collapsed into one.
+
+  /** Sheet row 33, ⇄. No sedan or van figure is published for this distance. */
+  jeddahDubai: {
+    distance: { en: "1,250 km", ar: "1,250 كم" },
+    duration: {
+      en: "13–14 hours driving, plus the border",
+      ar: "13–14 ساعة قيادة، إضافة إلى المعبر",
+    },
+    fares: { sedan: "ask", midSuv: "ask", fullSuv: 8000, van: "ask" },
+  },
+
+  /**
+   * Sheet row 34, ⇄. The card gives no distance or driving time for this
+   * row — it prices it by reference to Jeddah instead — so neither is
+   * published here.
+   */
+  makkahDubai: {
+    fares: { sedan: "ask", midSuv: "ask", fullSuv: 8000, van: "ask" },
+    note: {
+      en: "The card prices this at the same figure as from Jeddah.",
+      ar: "يُسعّر هذا المسار بالرقم نفسه المعتمد من جدة.",
+    },
+  },
+
+  /** Sheet row 41, → Dubai only. The return leg is `dubaiDammam`, and dearer. */
+  dammamDubai: {
+    distance: { en: "850–870 km", ar: "850–870 كم" },
+    duration: {
+      en: "7.5–8 hours driving, plus the border",
+      ar: "7.5–8 ساعة قيادة، إضافة إلى المعبر",
+    },
+    fares: { sedan: "ask", midSuv: "ask", fullSuv: 4000, van: "ask" },
+  },
+
+  /** Sheet row 46, → Dammam only. 500 SAR above the outbound `dammamDubai`. */
+  dubaiDammam: {
+    distance: { en: "850–870 km", ar: "850–870 كم" },
+    duration: {
+      en: "7.5–8 hours driving, plus the border",
+      ar: "7.5–8 ساعة قيادة، إضافة إلى المعبر",
+    },
+    fares: { sedan: "ask", midSuv: "ask", fullSuv: 4500, van: "ask" },
+  },
+
+  /** Sheet row 35, ⇄. */
+  riyadhBahrain: {
+    distance: { en: "458–482 km", ar: "458–482 كم" },
+    duration: {
+      en: "4½–5 hours, plus the border",
+      ar: "4½–5 ساعات، إضافة إلى المعبر",
+    },
+    fares: { sedan: "ask", midSuv: "ask", fullSuv: 2000, van: "ask" },
+  },
+
+  /** Sheet row 39, ⇄. The shortest international route on the card. */
+  dammamBahrain: {
+    distance: { en: "77–81 km", ar: "77–81 كم" },
+    duration: {
+      en: "1–1¼ hours, plus the border",
+      ar: "ساعة إلى ساعة وربع، إضافة إلى المعبر",
+    },
+    fares: { sedan: 500, midSuv: "ask", fullSuv: 600, van: "ask" },
+  },
+
+  /** Sheet row 40, ⇄. */
+  dammamDoha: {
+    distance: { en: "420 km", ar: "420 كم" },
+    duration: {
+      en: "4.5–5 hours driving, plus the border",
+      ar: "4.5–5 ساعة قيادة، إضافة إلى المعبر",
+    },
+    fares: { sedan: "ask", midSuv: 1000, fullSuv: 2000, van: "ask" },
+  },
+
+  /** Sheet row 45, ⇄. Priced separately from Dammam, and slightly above it. */
+  alKhobarDoha: {
+    distance: { en: "400–420 km", ar: "400–420 كم" },
+    duration: {
+      en: "4.5–5.5 hours driving, plus the border",
+      ar: "4.5–5.5 ساعة قيادة، إضافة إلى المعبر",
+    },
+    fares: { sedan: "ask", midSuv: 1100, fullSuv: 2200, van: "ask" },
+  },
+
+  /**
+   * Sheet row 44, ⇄. A run to the Saudi side of the crossing, not into
+   * Qatar — which is why the driving time carries no "plus the border".
+   */
+  dammamSalwaBorder: {
+    distance: { en: "300 km", ar: "300 كم" },
+    duration: { en: "3 hours", ar: "3 ساعات" },
+    fares: { sedan: 500, midSuv: 1000, fullSuv: 2000, van: "ask" },
+  },
+
+  /**
+   * Sheet row 38, ⇄. The card annotates the full-size SUV figure "About
+   * 300 KWD", which is 3,650 SAR at the pegged rate of 12.17 — the sheet is
+   * internally consistent here.
+   */
+  riyadhKuwait: {
+    distance: { en: "680–715 km", ar: "680–715 كم" },
+    duration: {
+      en: "7½ hours driving, plus the border",
+      ar: "7½ ساعة قيادة، إضافة إلى المعبر",
+    },
+    fares: { sedan: "ask", midSuv: "ask", fullSuv: 3650, van: "ask" },
+    note: {
+      en: "The rate card gives the full-size SUV figure as about 300 Kuwaiti dinars.",
+      ar: "تورد قائمة الأسعار رقم الدفعة الكبيرة بنحو 300 دينار كويتي.",
+    },
+  },
+
+  /** Sheet row 42, ⇄. */
+  dammamKuwait: {
+    distance: { en: "470 km", ar: "470 كم" },
+    duration: {
+      en: "5 hours, plus the border",
+      ar: "5 ساعات، إضافة إلى المعبر",
+    },
+    fares: { sedan: 500, midSuv: "ask", fullSuv: 1200, van: "ask" },
+  },
+
+  /**
+   * Sheet row 43, ⇄. A run to the Saudi side of the crossing, not into
+   * Kuwait — hence no "plus the border" in the driving time.
+   */
+  dammamKhafjiBorder: {
+    distance: { en: "185 km", ar: "185 كم" },
+    duration: { en: "2 hours 15 min", ar: "ساعتان وربع" },
+    fares: { sedan: 500, midSuv: "ask", fullSuv: 1000, van: "ask" },
+  },
+
+  /**
+   * Sheet row 47, ⇄. The only row on the card where the two priced
+   * categories buy a materially different journey, so the card's note is
+   * published verbatim beside the figures rather than summarised.
+   */
+  tabukAmman: {
+    distance: { en: "600 km", ar: "600 كم" },
+    duration: {
+      en: "6–7 hours, plus the border",
+      ar: "6–7 ساعات، إضافة إلى المعبر",
+    },
+    fares: { sedan: 1200, midSuv: "ask", fullSuv: 1500, van: "ask" },
+    note: {
+      en: "The sedan price includes a change of car at the border. The full-size SUV goes the whole way in the same car.",
+      ar: "يشمل سعر السيارة السيدان تغيير السيارة عند الحدود. أما الدفعة الكبيرة فتمضي الطريق كله بالسيارة نفسها.",
+    },
+  },
 } satisfies Record<string, RouteRate>;
 
 export type RateKey = keyof typeof rates;
+
+/**
+ * One priced leg on a country page. A country page lists several of these,
+ * because "Saudi Arabia to Bahrain" is a dozen different journeys sharing a
+ * border post, and their prices are nowhere near each other.
+ */
+export type Corridor = {
+  rateKey: RateKey;
+  /** Shown to the reader, and used to prefill the enquiry. */
+  from: Bilingual<string>;
+  to: Bilingual<string>;
+  /**
+   * Set where the rate card marks the row `→` rather than `⇄`. It makes the
+   * page say so, because a reader who assumes the return leg costs the same
+   * has been misled on those routes.
+   */
+  oneWayOnly?: boolean;
+};
 
 /** The lowest published figure on a route, or null if every cell is "Ask us". */
 export function lowestFare(rate: RouteRate): number | null {

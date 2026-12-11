@@ -9,6 +9,7 @@ import {
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
+import { CorridorFareTable } from "@/components/fares/corridor-fare-table";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { HeroQuote } from "@/components/layout/hero-quote";
 import { HeroSentinel } from "@/components/layout/site-header";
@@ -252,6 +253,28 @@ export function CountryPageBody({
           </div>
         </div>
       </section>
+
+      {/* ---- Published fares, straight from the owner's rate card -------- */}
+      {/* Sits directly after the departure cities, because on these routes
+          the departure city is what decides the figure. Absent where the
+          rate card prices no leg of the crossing. */}
+      {content.fares ? (
+        <section
+          className="section-y border-t border-border bg-background"
+          aria-labelledby="country-fares"
+        >
+          <div className="site-container">
+            <CorridorFareTable
+              locale={locale}
+              corridors={content.fares.corridors}
+              heading={content.fares.heading[locale]}
+              headingId="country-fares"
+              lead={content.fares.lead[locale]}
+              footnote={content.fares.footnote[locale]}
+            />
+          </div>
+        </section>
+      ) : null}
 
       {/* ---- Checklist ---------------------------------------------------- */}
       <section className="section-y bg-background">

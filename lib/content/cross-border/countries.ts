@@ -2,6 +2,7 @@ import type { Bilingual } from "@/lib/i18n/config";
 import type { SiteImageKey } from "@/lib/site-images";
 import type { RouteKey } from "@/lib/i18n/routes";
 import type { ClusterFaq, RelatedLink } from "@/lib/content/riyadh/types";
+import type { Corridor } from "@/lib/content/long-haul/fares";
 
 /**
  * The five country pages under the cross-border hub.
@@ -90,6 +91,20 @@ export type CountryPage = {
     items: DestinationCity[];
   };
   departures: { heading: Bilingual<string>; body: Bilingual<string> };
+  /**
+   * The legs of this crossing that the owner's rate card actually prices.
+   *
+   * Optional, and absent on Oman: the card's own scope note lists Bahrain,
+   * Qatar, the UAE, Kuwait and Jordan, and Oman appears nowhere on it. A
+   * country with no priced row keeps its quotation copy rather than being
+   * given an invented starting figure.
+   */
+  fares?: {
+    heading: Bilingual<string>;
+    lead: Bilingual<string>;
+    footnote: Bilingual<string>;
+    corridors: Corridor[];
+  };
   /**
    * What actually decides the vehicle on *this* route. Country-specific on
    * purpose: a 25 km causeway and a 725 km desert corridor ask different
@@ -244,6 +259,46 @@ export const uae: CountryPage = {
       en: "A sedan suits two or three travelling light; a van or minibus keeps a family together with the cases rather than splitting them between cars. Whether a particular category is right for this crossing is confirmed with the quotation, not assumed from this list.",
       ar: "فالسيدان تناسب اثنين أو ثلاثة بأمتعة خفيفة؛ والڤان أو الميني باص يُبقي العائلة مع حقائبها في مركبة واحدة بدل تفريقها بين سيارتين. أما ملاءمة فئة بعينها لهذا المعبر فتُؤكَّد مع عرض السعر لا تُفترض من هذه القائمة.",
     },
+  },
+  fares: {
+    heading: { en: "What the drive to the UAE costs", ar: "كم تكلّف الرحلة إلى الإمارات" },
+    lead: {
+      en: "This is the longest crossing we price, and the figure moves by thousands depending on where you start — Riyadh is about a thousand kilometres from Dubai, Jeddah a thousand two hundred and fifty. Each priced route is listed on its own rather than averaged, because an average would be wrong for every one of them.",
+      ar: "هذا أطول معبر نسعّره، والرقم يتحرك بالآلاف بحسب نقطة الانطلاق — فالرياض نحو ألف كيلومتر من دبي، وجدة ألف ومائتان وخمسون. ويُدرج كل مسار مسعّر منفردًا لا مجموعًا، لأن المتوسط سيكون خاطئًا في كلّ واحد منها.",
+    },
+    footnote: {
+      en: "Dammam is the one route on the whole rate card priced differently in each direction, so both legs are shown. Abu Dhabi, Sharjah and the other emirates are quoted on request, as is a run to the Saudi side of the Al Batha gate.",
+      ar: "والدمام المسار الوحيد في قائمة الأسعار كلها المسعّر برقمين مختلفين لكل اتجاه، فلذا تُعرض الرحلتان. أما أبوظبي والشارقة وبقية الإمارات فتُسعّر عند الطلب، وكذلك التنقل إلى الجانب السعودي من منفذ البطحاء.",
+    },
+    corridors: [
+      {
+        rateKey: "riyadhDubai",
+        from: { en: "Riyadh", ar: "الرياض" },
+        to: { en: "Dubai", ar: "دبي" },
+      },
+      {
+        rateKey: "dammamDubai",
+        from: { en: "Dammam", ar: "الدمام" },
+        to: { en: "Dubai", ar: "دبي" },
+        oneWayOnly: true,
+      },
+      {
+        rateKey: "dubaiDammam",
+        from: { en: "Dubai", ar: "دبي" },
+        to: { en: "Dammam", ar: "الدمام" },
+        oneWayOnly: true,
+      },
+      {
+        rateKey: "jeddahDubai",
+        from: { en: "Jeddah", ar: "جدة" },
+        to: { en: "Dubai", ar: "دبي" },
+      },
+      {
+        rateKey: "makkahDubai",
+        from: { en: "Makkah", ar: "مكة" },
+        to: { en: "Dubai", ar: "دبي" },
+      },
+    ],
   },
   checklist: {
     heading: { en: "What to put in the enquiry", ar: "ما تضعه في الطلب" },
@@ -511,6 +566,29 @@ export const bahrain: CountryPage = {
       ar: "ورحلات اليوم الواحد عبر الجسر مع مشتريات في طريق العودة شائعة، وصندوق كفى في الذهاب قد لا يكفي في الإياب. فاذكر إن كان ذلك هو المراد. وتُؤكَّد ملاءمة الفئة للمعبر مع عرض السعر.",
     },
   },
+  fares: {
+    heading: { en: "What the causeway crossing costs", ar: "كم تكلّف الرحلة عبر الجسر" },
+    lead: {
+      en: "Two routes are priced on the card, and the gap between them is the point: Dammam to Bahrain is eighty kilometres, Riyadh to Bahrain is nearly five hundred. The crossing is identical; the drive to it is not.",
+      ar: "مساران مسعّران في القائمة، والفرق بينهما هو المقصود: فمن الدمام إلى البحرين ثمانون كيلومترًا، ومن الرياض نحو خمسمائة. المعبر واحد؛ أما الطريق إليه فلا.",
+    },
+    footnote: {
+      en: "Al Khobar and Dhahran sit closer to the causeway than Dammam does and are quoted on request. Jubail, Al Ahsa and pickups elsewhere in the Kingdom are reviewed on the distance.",
+      ar: "والخبر والظهران أقرب إلى الجسر من الدمام، وتُسعّران عند الطلب. أما الجبيل والأحساء والاستقبال من مواضع أخرى فتُراجع بحسب المسافة.",
+    },
+    corridors: [
+      {
+        rateKey: "dammamBahrain",
+        from: { en: "Dammam", ar: "الدمام" },
+        to: { en: "Bahrain", ar: "البحرين" },
+      },
+      {
+        rateKey: "riyadhBahrain",
+        from: { en: "Riyadh", ar: "الرياض" },
+        to: { en: "Bahrain", ar: "البحرين" },
+      },
+    ],
+  },
   checklist: {
     heading: { en: "What to put in the enquiry", ar: "ما تضعه في الطلب" },
     lead: {
@@ -599,6 +677,14 @@ export const bahrain: CountryPage = {
     ar: "السلام عليكم، أرغب في عرض سعر لنقل خاص من السعودية إلى البحرين.",
   },
   related: [
+    {
+      routeKey: "dammamToBahrain",
+      label: { en: "Dammam to Bahrain, from 500 SAR", ar: "من الدمام إلى البحرين، من 500 ريال" },
+      note: {
+        en: "The short version of this crossing, with its own page: eighty kilometres, about an hour of driving, and one published figure.",
+        ar: "النسخة القصيرة من هذا المعبر، ولها صفحتها: ثمانون كيلومترًا، ونحو ساعة قيادة، ورقم واحد منشور.",
+      },
+    },
     {
       routeKey: "saudiToBahrain",
       label: { en: "The King Fahd Causeway guide", ar: "دليل جسر الملك فهد" },
@@ -746,6 +832,39 @@ export const qatar: CountryPage = {
       en: "If anyone in the party struggles with long stretches seated, say so in the enquiry and the vehicle is chosen around that rather than around the headcount alone. Suitability for the crossing is confirmed with the quotation.",
       ar: "وإن كان في المجموعة من يشقّ عليه الجلوس مددًا طويلة فاذكر ذلك في الطلب، لتُختار المركبة على هذا الأساس لا على العدد وحده. وتُؤكَّد الملاءمة للمعبر مع عرض السعر.",
     },
+  },
+  fares: {
+    heading: { en: "What the drive to Qatar costs", ar: "كم تكلّف الرحلة إلى قطر" },
+    lead: {
+      en: "Everything to Qatar goes through one gate at Salwa, so the price is decided almost entirely by how far you are from it. The Eastern Province cities are the short runs; Riyadh is a different kind of day.",
+      ar: "كل ما يتجه إلى قطر يمر من منفذ سلوى وحده، فالسعر يتحدد كله تقريبًا ببعدك عنه. فمدن المنطقة الشرقية هي التنقلات القصيرة؛ أما الرياض فيوم من نوع آخر.",
+    },
+    footnote: {
+      en: "The last route on the list stops on the Saudi side of the Salwa gate rather than continuing into Qatar — which is why it is the only one with no border time in its figure. Jubail, Al Ahsa and other pickups are quoted on request.",
+      ar: "والمسار الأخير يتوقف عند الجانب السعودي من منفذ سلوى ولا يواصل إلى داخل قطر — ولهذا هو الوحيد الذي لا يضم رقمه زمن المعبر. أما الجبيل والأحساء وغيرها فتُسعّر عند الطلب.",
+    },
+    corridors: [
+      {
+        rateKey: "dammamDoha",
+        from: { en: "Dammam", ar: "الدمام" },
+        to: { en: "Doha", ar: "الدوحة" },
+      },
+      {
+        rateKey: "alKhobarDoha",
+        from: { en: "Al Khobar", ar: "الخبر" },
+        to: { en: "Doha", ar: "الدوحة" },
+      },
+      {
+        rateKey: "riyadhDoha",
+        from: { en: "Riyadh", ar: "الرياض" },
+        to: { en: "Doha", ar: "الدوحة" },
+      },
+      {
+        rateKey: "dammamSalwaBorder",
+        from: { en: "Dammam", ar: "الدمام" },
+        to: { en: "the Salwa border", ar: "منفذ سلوى" },
+      },
+    ],
   },
   checklist: {
     heading: { en: "What to put in the enquiry", ar: "ما تضعه في الطلب" },
@@ -1003,6 +1122,34 @@ export const kuwait: CountryPage = {
       en: "Give the real passenger count rather than the one that fits the car you have in mind — if the number needs a second vehicle, it is better to find that out in the quotation than at the border. Category suitability is confirmed there too.",
       ar: "واذكر عدد الركاب الحقيقي لا العدد الذي يناسب السيارة التي تتصوّرها — فإن كان العدد يستلزم مركبة ثانية، فاكتشاف ذلك في عرض السعر خير من اكتشافه عند الحدود. وتُؤكَّد ملاءمة الفئة هناك كذلك.",
     },
+  },
+  fares: {
+    heading: { en: "What the drive to Kuwait costs", ar: "كم تكلّف الرحلة إلى الكويت" },
+    lead: {
+      en: "Kuwait is the one destination where we also price a run that stops at the border itself, because the two Saudi crossings are a long way apart and some journeys genuinely end at the gate.",
+      ar: "الكويت الوجهة الوحيدة التي نسعّر إليها كذلك تنقلًا يتوقف عند الحدود نفسها، لأن المنفذين السعوديين متباعدان، وبعض الرحلات تنتهي عند البوابة فعلًا.",
+    },
+    footnote: {
+      en: "The Khafji route stops on the Saudi side of the crossing rather than continuing into Kuwait, which is why its figure carries no border time. Kuwait City and other Kuwaiti addresses are quoted to the door.",
+      ar: "ومسار الخفجي يتوقف عند الجانب السعودي ولا يواصل إلى داخل الكويت، ولهذا لا يحمل رقمه زمن المعبر. أما مدينة الكويت والعناوين الكويتية الأخرى فتُسعّر حتى الباب.",
+    },
+    corridors: [
+      {
+        rateKey: "dammamKuwait",
+        from: { en: "Dammam", ar: "الدمام" },
+        to: { en: "Kuwait", ar: "الكويت" },
+      },
+      {
+        rateKey: "dammamKhafjiBorder",
+        from: { en: "Dammam", ar: "الدمام" },
+        to: { en: "the Khafji border", ar: "منفذ الخفجي" },
+      },
+      {
+        rateKey: "riyadhKuwait",
+        from: { en: "Riyadh", ar: "الرياض" },
+        to: { en: "Kuwait", ar: "الكويت" },
+      },
+    ],
   },
   checklist: {
     heading: { en: "What to put in the enquiry", ar: "ما تضعه في الطلب" },
@@ -1532,6 +1679,24 @@ export const jordan: CountryPage = {
       en: "If the journey is a long one and you are travelling with children or anyone who finds long stretches hard, say so and the choice is made around that. Nothing listed here is a statement that a category is authorised for a particular crossing — that is checked for your route and confirmed with the quotation.",
       ar: "وإن كانت الرحلة طويلة وكنت مسافرًا مع أطفال أو مع من يشقّ عليه طول الطريق، فاذكر ذلك ليُبنى الاختيار عليه. ولا شيء مذكور هنا إقرار بأن فئة مأذون بها لمعبر بعينه — فذلك يُتحقَّق منه لمسارك ويُؤكَّد مع عرض السعر.",
     },
+  },
+  fares: {
+    heading: { en: "What the drive to Jordan costs", ar: "كم تكلّف الرحلة إلى الأردن" },
+    lead: {
+      en: "One route on the card carries a published price, and it is the one most people want: Tabuk to Amman. Read the note under the figures before choosing a category — on this route the two priced vehicles buy genuinely different journeys.",
+      ar: "مسار واحد في القائمة يحمل سعرًا منشورًا، وهو ما يريده أكرم الناس: تبوك إلى عمّان. واقرأ الملاحظة تحت الأرقام قبل اختيار الفئة — فعلى هذا المسار تشتري المركبتان المسعّرتان رحلتين مختلفتين حقًا.",
+    },
+    footnote: {
+      en: "Madinah and AlUla to Amman are both routes we run, and both are quoted on request rather than carrying a published figure — at thirteen to fifteen hours from Madinah, the price depends too much on how the day is arranged to print one number for it.",
+      ar: "والمدينة والعُلا إلى عمّان مساران نشغّلهما كلاهما، ويُسعّران عند الطلب لا برقم منشور — فعند ثلاث عشرة إلى خمس عشرة ساعة من المدينة، يعتمد السعر على ترتيب اليوم أكثر من أن يُطبع له رقم واحد.",
+    },
+    corridors: [
+      {
+        rateKey: "tabukAmman",
+        from: { en: "Tabuk", ar: "تبوك" },
+        to: { en: "Amman", ar: "عمّان" },
+      },
+    ],
   },
   checklist: {
     heading: { en: "What to put in the enquiry", ar: "ما تضعه في الطلب" },
