@@ -19,6 +19,8 @@ export const route = {
   jeddahToRiyadh: "jeddah-to-riyadh",
   riyadhToDubai: "riyadh-to-dubai",
   dubaiToRiyadh: "dubai-to-riyadh",
+  riyadhToDoha: "riyadh-to-doha",
+  dohaToRiyadh: "doha-to-riyadh",
   riyadhToDammam: "riyadh-to-dammam",
   riyadhToAlKhobar: "riyadh-to-al-khobar",
   riyadhToBuraydah: "riyadh-to-buraydah",
@@ -104,6 +106,8 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   jeddahToRiyadh: { priority: 0.8, changeFrequency: "monthly" },
   riyadhToDubai: { priority: 0.8, changeFrequency: "monthly" },
   dubaiToRiyadh: { priority: 0.8, changeFrequency: "monthly" },
+  riyadhToDoha: { priority: 0.8, changeFrequency: "monthly" },
+  dohaToRiyadh: { priority: 0.8, changeFrequency: "monthly" },
   riyadhToDammam: { priority: 0.8, changeFrequency: "monthly" },
   riyadhToAlKhobar: { priority: 0.8, changeFrequency: "monthly" },
   // Batch 2. A shade below batch 1: the same page type, but serving smaller

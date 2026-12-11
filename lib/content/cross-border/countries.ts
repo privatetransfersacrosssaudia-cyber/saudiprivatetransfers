@@ -836,6 +836,22 @@ export const qatar: CountryPage = {
   },
   related: [
     {
+      routeKey: "riyadhToDoha",
+      label: { en: "Riyadh to Doha", ar: "من الرياض إلى الدوحة" },
+      note: {
+        en: "The capital-to-Doha run in detail, with published starting prices and a before-you-travel checklist.",
+        ar: "رحلة العاصمة إلى الدوحة بالتفصيل، بأسعار ابتدائية منشورة وقائمة تحقق قبل السفر.",
+      },
+    },
+    {
+      routeKey: "dohaToRiyadh",
+      label: { en: "Doha to Riyadh", ar: "من الدوحة إلى الرياض" },
+      note: {
+        en: "The same road back, where the border falls in the first hour rather than the last.",
+        ar: "الطريق نفسه عودةً، حيث يقع المعبر في الساعة الأولى لا الأخيرة.",
+      },
+    },
+    {
       routeKey: "crossBorderTransfers",
       label: { en: "Cross-border transfers", ar: "النقل عبر الحدود" },
       note: {

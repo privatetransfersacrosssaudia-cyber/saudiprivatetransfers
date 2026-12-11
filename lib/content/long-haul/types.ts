@@ -98,6 +98,28 @@ export type LongHaulPage = {
     items: { heading: Bilingual<string>; paragraphs: Bilingual<string>[] }[];
   };
 
+  /**
+   * A before-you-travel checklist. Optional, and worth most on the
+   * cross-border routes where the cost of turning up without something is a
+   * cancelled day rather than an inconvenience.
+   *
+   * Items say what the traveller should do or confirm. None of them may state
+   * a requirement we are not in a position to state — on documents the
+   * checklist points at the authorities rather than listing what to carry,
+   * because the list differs by nationality and changes.
+   */
+  checklist?: {
+    heading: Bilingual<string>;
+    lead: Bilingual<string>;
+    groups: {
+      title: Bilingual<string>;
+      /** Who or what this group is for, in a few words. */
+      caption: Bilingual<string>;
+      items: Bilingual<string>[];
+    }[];
+    footnote: Bilingual<string>;
+  };
+
   faqHeading: Bilingual<string>;
   faqs: ClusterFaq[];
   related: RelatedLink[];

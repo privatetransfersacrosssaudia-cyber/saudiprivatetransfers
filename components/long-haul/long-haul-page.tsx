@@ -8,6 +8,7 @@ import {
   PlaneIcon,
   RouteIcon,
   ShieldAlertIcon,
+  SquareCheckBigIcon,
 } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
@@ -537,6 +538,62 @@ export function LongHaulPageBody({
           </div>
         </div>
       </section>
+
+      {/* ---- Before you travel: the checklist ---------------------------- */}
+      {content.checklist ? (
+        <section className="section-y border-t border-border bg-background">
+          <div className="site-container">
+            <div className="max-w-3xl">
+              <p className="text-eyebrow text-brass-deep">
+                {ar ? "قائمة تحقق" : "Checklist"}
+              </p>
+              <h2 className="text-h2 mt-3 text-balance text-ink">
+                {content.checklist.heading[locale]}
+              </h2>
+              <p className="mt-5 text-lg leading-relaxed text-ink/80">
+                {content.checklist.lead[locale]}
+              </p>
+            </div>
+
+            <div className="mt-10 grid gap-5 lg:grid-cols-3">
+              {content.checklist.groups.map((group, gi) => (
+                <div
+                  key={group.title.en}
+                  className="flex flex-col rounded-2xl border border-border bg-card p-6 sm:p-7"
+                >
+                  <p className="numeric text-sm font-semibold text-brass-deep">
+                    {String(gi + 1).padStart(2, "0")}
+                  </p>
+                  <h3 className="text-h4 mt-2 text-balance text-ink">
+                    {group.title[locale]}
+                  </h3>
+                  <p className="mt-1.5 text-sm text-ink/60">
+                    {group.caption[locale]}
+                  </p>
+                  <ul className="mt-5 space-y-3 border-t border-ink/8 pt-5">
+                    {group.items.map((item) => (
+                      <li key={item.en} className="flex gap-3">
+                        <SquareCheckBigIcon
+                          aria-hidden
+                          className="mt-0.5 size-4 shrink-0 text-palm"
+                        />
+                        <span className="leading-relaxed text-ink/80">
+                          {item[locale]}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+
+            <p className="mt-8 flex max-w-3xl gap-3 rounded-2xl border border-palm/30 bg-palm/8 p-6 leading-relaxed text-ink/80">
+              <InfoIcon aria-hidden className="mt-0.5 size-5 shrink-0 text-palm" />
+              <span>{content.checklist.footnote[locale]}</span>
+            </p>
+          </div>
+        </section>
+      ) : null}
 
       {/* ---- FAQs --------------------------------------------------------- */}
       <section className="section-y border-t border-border bg-background">
