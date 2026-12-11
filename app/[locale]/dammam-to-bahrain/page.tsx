@@ -130,17 +130,21 @@ export default async function DammamToBahrainPage({
 
       {/* ---- Hero: one wide band, the price in the copy ------------------- */}
       <section className="relative isolate -mt-16 overflow-hidden bg-ink md:-mt-18">
+        <HeroSentinel />
         <Image
           src={hero.src}
           alt={altText(hero, locale)}
-          fill
+          width={hero.width}
+          height={hero.height}
+          placeholder="blur"
+          blurDataURL={hero.blurDataURL}
           priority
           sizes="100vw"
-          className="-z-10 object-cover opacity-40"
+          className="absolute inset-0 -z-20 size-full object-cover object-center"
         />
         <div
           aria-hidden
-          className="absolute inset-0 -z-10 bg-gradient-to-b from-ink/80 via-ink/70 to-ink/95"
+          className="absolute inset-0 -z-10 bg-gradient-to-b from-ink/92 via-ink/88 to-ink/97"
         />
 
         <div className="site-container pb-14 pt-28 md:pb-16 md:pt-32">
@@ -182,23 +186,25 @@ export default async function DammamToBahrainPage({
           {/* The three figures, inline on the dark band rather than on a
               separate rail: at this length the journey has only three facts
               worth stating and they fit beside each other. */}
-          <dl className="mt-12 grid gap-px overflow-hidden rounded-2xl bg-white/15 sm:grid-cols-3">
+          <dl className="mt-12 grid max-w-4xl gap-x-10 gap-y-6 sm:grid-cols-3">
             {content.hero.figures.map((figure) => (
-              <div key={figure.label.en} className="bg-ink/70 px-6 py-5">
-                <dt className="text-xs uppercase tracking-wide text-white/55">
+              <div
+                key={figure.label.en}
+                className="border-s-2 border-brass/70 ps-4"
+              >
+                <dt className="text-xs uppercase tracking-wide text-white/60">
                   {figure.label[locale]}
                 </dt>
-                <dd className="numeric mt-2 font-heading text-2xl text-brass">
+                <dd className="numeric mt-1.5 font-heading text-3xl text-brass">
                   {figure.value[locale]}
                 </dd>
               </div>
             ))}
           </dl>
         </div>
-        <HeroSentinel />
-      </section>
 
-      <HeroQuote locale={locale} className="bg-ink pt-0" />
+        <HeroQuote locale={locale} />
+      </section>
 
       {/* ---- The drive --------------------------------------------------- */}
       <section className="section-y bg-background">
