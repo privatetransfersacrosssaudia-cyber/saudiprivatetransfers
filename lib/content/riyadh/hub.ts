@@ -108,6 +108,11 @@ export const riyadhHub = {
           meta: { en: "~420 km · ~4 hrs", ar: "~420 كم · ~4 ساعات" },
         },
         {
+          routeKey: "riyadhToQassim",
+          label: { en: "Riyadh to Qassim", ar: "الرياض إلى القصيم" },
+          meta: { en: "345 km · 3.5 hrs · from 600 SAR", ar: "345 كم · 3.5 ساعة · من 600 ريال" },
+        },
+        {
           routeKey: "riyadhToBuraydah",
           label: { en: "Riyadh to Buraydah", ar: "الرياض إلى بريدة" },
           meta: { en: "~360 km · 3.5–4.5 hrs", ar: "~360 كم · 3.5–4.5 ساعة" },

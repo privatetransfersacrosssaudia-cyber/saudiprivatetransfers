@@ -326,9 +326,9 @@ export const unaizah: UnaizahContent = {
       note: { en: "The regional capital, about 28 km away: city, airport and hotels.", ar: "مقر الإمارة على بعد نحو 28 كم: المدينة والمطار والفنادق." },
     },
     {
-      routeKey: "riyadhToBuraydah",
-      label: { en: "Riyadh to Buraydah", ar: "الرياض إلى بريدة" },
-      note: { en: "The private transfer from the capital into Al-Qassim, including Unaizah.", ar: "النقل الخاص من العاصمة إلى القصيم، بما في ذلك عنيزة." },
+      routeKey: "riyadhToQassim",
+      label: { en: "Riyadh to Qassim", ar: "الرياض إلى القصيم" },
+      note: { en: "The private transfer from the capital into Al-Qassim, priced to Unaizah as readily as to Buraydah.", ar: "النقل الخاص من العاصمة إلى القصيم، يُسعَّر إلى عنيزة كما يُسعَّر إلى بريدة." },
     },
     {
       routeKey: "riyadh",

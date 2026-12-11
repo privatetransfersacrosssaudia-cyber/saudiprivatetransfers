@@ -26,18 +26,18 @@ export const riyadhToBuraydah: RoutePageContent = {
     // 49 characters.
     title: {
       en: "Riyadh to Buraydah Private Transfer | Get a Quote",
-      ar: "نقل خاص من الرياض إلى بريدة والقصيم | عرض سعر",
+      ar: "نقل خاص من الرياض إلى بريدة | سعر وحجز",
     },
     description: {
-      en: "Private transfer from Riyadh to Buraydah and the Qassim region — about 360 km and 3.5 to 4.5 hours north on Highway 65. Door to door, or weighed honestly against the train.",
-      ar: "نقل خاص من الرياض إلى بريدة ومنطقة القصيم — نحو 360 كم و3.5 إلى 4.5 ساعة شمالًا على طريق 65. من الباب إلى الباب، أو مقارنة صادقة مع القطار.",
+      en: "Private transfer from Riyadh to Buraydah — about 360 km and 3.5 to 4.5 hours north on Highway 65. Door to door, up and back in a day, or weighed honestly against the train.",
+      ar: "نقل خاص من الرياض إلى بريدة — نحو 360 كم و3.5 إلى 4.5 ساعة شمالًا على طريق 65. من الباب إلى الباب، ذهابًا وعودة في يوم، أو مقارنة صادقة مع القطار.",
     },
   },
 
   crumbLabel: { en: "Riyadh to Buraydah", ar: "الرياض إلى بريدة" },
 
   hero: {
-    eyebrow: { en: "Intercity · Qassim region", ar: "بين المدن · منطقة القصيم" },
+    eyebrow: { en: "Intercity · Highway 65 north", ar: "بين المدن · طريق 65 شمالًا" },
     h1: {
       en: "Riyadh to Buraydah private transfer",
       ar: "نقل خاص من الرياض إلى بريدة",
@@ -109,43 +109,6 @@ export const riyadhToBuraydah: RoutePageContent = {
     ],
   },
 
-  region: {
-    heading: { en: "Buraydah, and the towns around it", ar: "بريدة والمدن حولها" },
-    lead: {
-      en: "Qassim is a region, not a single city, and plenty of journeys booked as “to Buraydah” actually end somewhere else in it. All of these are quoted the same way — tell us the town and we price to it.",
-      ar: "القصيم منطقة لا مدينة واحدة، وكثير من الرحلات التي تُحجز إلى «بريدة» تنتهي في مكان آخر فيها. وكلها تُسعَّر بالطريقة نفسها — أخبرنا بالمدينة ونُسعّر إليها.",
-    },
-    centre: {
-      name: { en: "Buraydah", ar: "بريدة" },
-      note: {
-        en: "The regional centre and the usual destination: hospitals, Qassim University, the date market and most of the hotels.",
-        ar: "مركز المنطقة والوجهة المعتادة: المستشفيات وجامعة القصيم وسوق التمور ومعظم الفنادق.",
-      },
-    },
-    satellites: [
-      {
-        name: { en: "Unaizah", ar: "عنيزة" },
-        note: {
-          en: "A short drive south-west of Buraydah and a destination in its own right. Commonly asked for by name rather than as part of a Buraydah trip.",
-          ar: "على مسافة قصيرة جنوب غرب بريدة، ووجهة بحد ذاتها. ويُطلب غالبًا باسمه لا كجزء من رحلة إلى بريدة.",
-        },
-      },
-      {
-        name: { en: "Ar Rass", ar: "الرس" },
-        note: {
-          en: "Further south-west again. The journey is a little longer than Buraydah and is quoted to the address, not to the region.",
-          ar: "أبعد جنوب غربًا. والرحلة أطول قليلًا من بريدة، وتُسعَّر إلى العنوان لا إلى المنطقة.",
-        },
-      },
-      {
-        name: { en: "Al Bukayriyah", ar: "البكيرية" },
-        note: {
-          en: "West of Buraydah, often combined with Unaizah in one day of visits. If you need more than one stop, say so and the waiting time goes into the price.",
-          ar: "غرب بريدة، وتُجمع غالبًا مع عنيزة في يوم زيارات واحد. وإن احتجت أكثر من توقف فاذكره ويُدرَج وقت الانتظار في السعر.",
-        },
-      },
-    ],
-  },
 
   comparison: {
     heading: { en: "Car or the North train?", ar: "بالسيارة أم بقطار الشمال؟" },
@@ -256,11 +219,11 @@ export const riyadhToBuraydah: RoutePageContent = {
   },
 
   dropoff: {
-    heading: { en: "Drop-off in Qassim", ar: "الوصول في القصيم" },
+    heading: { en: "Drop-off in Buraydah", ar: "الوصول في بريدة" },
     paragraphs: [
       {
-        en: "Door to door anywhere in the region: a Buraydah hotel, Qassim University, King Fahd Specialist Hospital, a farm or a residential address, or any of the surrounding towns. Give the specific place rather than the region — Unaizah and Ar Rass are a meaningful distance beyond Buraydah and that affects both the timing and the price.",
-        ar: "من الباب إلى الباب في أي مكان بالمنطقة: فندق في بريدة، أو جامعة القصيم، أو مستشفى الملك فهد التخصصي، أو مزرعة أو عنوان سكني، أو أي من المدن المحيطة. وزوّدنا بالموقع تحديدًا لا باسم المنطقة — فعنيزة والرس على مسافة معتبرة بعد بريدة، وهذا يؤثر في التوقيت والسعر.",
+        en: "Door to door anywhere in Buraydah: a hotel, Qassim University, King Fahd Specialist Hospital, or a residential address. If your destination is actually Unaizah, Ar Rass or a farm elsewhere in the province, say so when you enquire — those sit a meaningful distance past Buraydah, and the Riyadh to Qassim page is written for them.",
+        ar: "من الباب إلى الباب في أي مكان في بريدة: فندق، أو جامعة القصيم، أو مستشفى الملك فهد التخصصي، أو عنوان سكني. وإن كانت وجهتك في الواقع عنيزة أو الرس أو مزرعة في مكان آخر من المنطقة فاذكر ذلك عند الاستفسار — فهذه تقع على مسافة معتبرة خلف بريدة، وصفحة «الرياض إلى القصيم» مكتوبة لها.",
       },
     ],
   },
@@ -329,6 +292,26 @@ export const riyadhToBuraydah: RoutePageContent = {
   faqs: [
     {
       question: {
+        en: "What does a private car from Riyadh to Buraydah cost?",
+        ar: "كم تكلّف سيارة خاصة من الرياض إلى بريدة؟",
+      },
+      answer: {
+        en: "Starting prices are 600 SAR in a sedan, 700 SAR in a mid-size SUV and 1,200 SAR in a full-size SUV, each for the whole vehicle one way rather than per seat. A van is quoted per journey. Those are starting figures for a straightforward city address with no waiting — a same-day return with the car waiting for you is a day booking and is priced differently, so send your date and we reply with the number for your journey in writing.",
+        ar: "أسعار البداية 600 ريال للسيدان، و700 ريال للدفع الرباعي المتوسط، و1,200 ريال للدفع الرباعي الكبير، وكلها للمركبة كاملة ذهابًا لا لكل مقعد. أما الڤان فيُسعَّر لكل رحلة. وهذه أرقام بداية لعنوان حضري مباشر دون انتظار — فالعودة في اليوم نفسه مع انتظار السيارة حجز يوم ويُسعَّر بطريقة مختلفة، فأرسل تاريخك ونرد برقم رحلتك مكتوبًا.",
+      },
+    },
+    {
+      question: {
+        en: "Where in Buraydah can you drop me?",
+        ar: "أين يمكنكم إنزالي في بريدة؟",
+      },
+      answer: {
+        en: "Any address in the city. The ones we are asked for most are the hospitals, Qassim University, the hotels along the main roads and Date City on the edge of town. A street address or a dropped location is enough; you do not need to name a landmark, and if the address is a house rather than a business a pin saves the driver circling at the end of a long drive.",
+        ar: "أي عنوان في المدينة. وأكثر ما يُطلب منا المستشفيات وجامعة القصيم والفنادق على الطرق الرئيسية ومدينة التمور على أطراف المدينة. ويكفي عنوان شارع أو موقع محدد؛ ولست مضطرًا لذكر معلم بارز، وإن كان العنوان منزلًا لا منشأة تجارية فإن الموقع المحدد يوفّر على السائق الدوران في نهاية رحلة طويلة.",
+      },
+    },
+    {
+      question: {
         en: "How long is the drive from Riyadh to Buraydah?",
         ar: "كم تستغرق الرحلة من الرياض إلى بريدة؟",
       },
@@ -359,16 +342,6 @@ export const riyadhToBuraydah: RoutePageContent = {
     },
     {
       question: {
-        en: "Can you take me to Unaizah or Ar Rass instead?",
-        ar: "هل يمكنكم نقلي إلى عنيزة أو الرس بدلًا من ذلك؟",
-      },
-      answer: {
-        en: "Yes. Both are quoted the same way as Buraydah, just to a different address and over a slightly longer distance. Give the town and the specific address in your enquiry and the price reflects where you are actually going rather than the region as a whole.",
-        ar: "نعم. كلتاهما تُسعَّر بالطريقة نفسها كبريدة، فقط إلى عنوان مختلف وعلى مسافة أطول قليلًا. اذكر المدينة والعنوان تحديدًا في استفسارك ويعكس السعر وجهتك الفعلية لا المنطقة ككل.",
-      },
-    },
-    {
-      question: {
         en: "Can the driver wait and bring me back the same day?",
         ar: "هل يمكن للسائق الانتظار وإعادتي في اليوم نفسه؟",
       },
@@ -377,29 +350,17 @@ export const riyadhToBuraydah: RoutePageContent = {
         ar: "نعم، وعلى هذا المسار يكون ذلك هو الحجز المعتاد لا الاستثنائي. ويُرتَّب كحجز يوم واحد مع إدراج وقت الانتظار في السعر المعروض، لا كرحلتي نقل منفصلتين. أخبرنا تقريبًا بعدد الساعات التي تتوقع أن تحتاجها في القصيم.",
       },
     },
-    {
-      question: {
-        en: "Can you collect me from Qassim airport?",
-        ar: "هل يمكنكم استقبالي من مطار القصيم؟",
-      },
-      answer: {
-        en: "Yes. Prince Nayef bin Abdulaziz Regional Airport is handled like any other address, in either direction. Flying one way and driving the other is a common arrangement on this route, and both legs can be quoted together.",
-        ar: "نعم. يُتعامل مع مطار الأمير نايف بن عبدالعزيز الإقليمي كأي عنوان آخر، في كلا الاتجاهين. والطيران في اتجاه والسيارة في الآخر ترتيب شائع على هذا المسار، ويمكن تسعير المرحلتين معًا.",
-      },
-    },
-    {
-      question: {
-        en: "Is the date season a bad time to travel?",
-        ar: "هل موسم التمور وقت سيئ للسفر؟",
-      },
-      answer: {
-        en: "No, but it is a busier one. The harvest and the Buraydah date festival fall around August and September, with the festival dates changing each year, and the roads into the city carry more heavy traffic then. Say that is when you are travelling and we build the extra time into the plan rather than discovering it on the day.",
-        ar: "لا، لكنه وقت أكثر ازدحامًا. فالجذاذ ومهرجان تمور بريدة يقعان حول أغسطس وسبتمبر، وتتغير مواعيد المهرجان كل سنة، وتحمل الطرق المؤدية إلى المدينة حركة شاحنات أكبر حينها. اذكر أنك مسافر في ذلك الوقت ونُدرج الوقت الإضافي في الخطة بدل اكتشافه في اليوم نفسه.",
-      },
-    },
   ],
 
   related: [
+    {
+      routeKey: "riyadhToQassim",
+      label: { en: "Riyadh to Qassim", ar: "الرياض إلى القصيم" },
+      note: {
+        en: "Going to Unaizah, Ar Rass, Al Bukayriyah or a farm address instead — the region rather than the city.",
+        ar: "متجه إلى عنيزة أو الرس أو البكيرية أو عنوان مزرعة بدلًا من ذلك — المنطقة لا المدينة.",
+      },
+    },
     {
       routeKey: "buraydah",
       label: { en: "Transfers in Buraydah", ar: "التوصيل في بريدة" },
@@ -437,8 +398,8 @@ export const riyadhToBuraydah: RoutePageContent = {
   cta: {
     eyebrow: { en: "Up and back in a day", ar: "ذهابًا وعودة في يوم" },
     heading: {
-      en: "Get a price for Buraydah or Qassim",
-      ar: "احصل على سعر لبريدة أو القصيم",
+      en: "Get a price for the drive to Buraydah",
+      ar: "احصل على سعر الرحلة إلى بريدة",
     },
     body: {
       en: "Tell us the town, the date, and whether you want the vehicle to wait for you. We reply with a written price and a realistic departure time.",

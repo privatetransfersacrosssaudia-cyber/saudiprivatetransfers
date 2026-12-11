@@ -23,6 +23,7 @@ export const route = {
   dohaToRiyadh: "doha-to-riyadh",
   riyadhToDammam: "riyadh-to-dammam",
   riyadhToAlKhobar: "riyadh-to-al-khobar",
+  riyadhToQassim: "riyadh-to-qassim",
   riyadhToBuraydah: "riyadh-to-buraydah",
   riyadhToTaif: "riyadh-to-taif",
   riyadhToHail: "riyadh-to-hail",
@@ -112,6 +113,10 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   riyadhToAlKhobar: { priority: 0.8, changeFrequency: "monthly" },
   // Batch 2. A shade below batch 1: the same page type, but serving smaller
   // markets, so they should not outrank the three established routes.
+  // The Qassim region page. Priced from the rate card and targeting the
+  // province, so it sits with the other priced long-haul pages; the
+  // Buraydah city page below stays a shade lower as the narrower term.
+  riyadhToQassim: { priority: 0.8, changeFrequency: "monthly" },
   riyadhToBuraydah: { priority: 0.7, changeFrequency: "monthly" },
   riyadhToTaif: { priority: 0.7, changeFrequency: "monthly" },
   riyadhToHail: { priority: 0.7, changeFrequency: "monthly" },
