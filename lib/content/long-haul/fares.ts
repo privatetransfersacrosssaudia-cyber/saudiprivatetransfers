@@ -353,6 +353,55 @@ export const rates = {
 export type RateKey = keyof typeof rates;
 
 /**
+ * Ziyarat, from the card's "Umrah & Ziyarat" sheet.
+ *
+ * Kept separate from `rates` because it is not a route. A Ziyarat booking
+ * buys a car and driver for a block of time, so it is priced by duration
+ * and has no distance, no origin and no destination — forcing it into
+ * `RouteRate` would mean inventing all three.
+ *
+ * The sheet prices only the sedan and the full-size SUV, and says in terms
+ * that a mid-size SUV or a van is arranged on request. That is published as
+ * "Ask us" rather than hidden, so the two unpriced categories still read as
+ * available.
+ *
+ * Makkah and Madinah Ziyarat carry the same figures. One record serves both
+ * pages, so they cannot drift apart.
+ */
+export type ZiyaratTier = {
+  label: Bilingual<string>;
+  fares: Record<VehicleKey, Fare>;
+};
+
+export const ziyaratRates: {
+  tiers: ZiyaratTier[];
+  includes: Bilingual<string>;
+  unpriced: Bilingual<string>;
+} = {
+  tiers: [
+    {
+      label: { en: "Up to 3 hours", ar: "حتى 3 ساعات" },
+      fares: { sedan: 250, midSuv: "ask", fullSuv: 400, van: "ask" },
+    },
+    {
+      label: {
+        en: "Full day, 6–8 hours",
+        ar: "يوم كامل، 6–8 ساعات",
+      },
+      fares: { sedan: 600, midSuv: "ask", fullSuv: 1000, van: "ask" },
+    },
+  ],
+  includes: {
+    en: "Each figure buys the car and the driver for the time shown.",
+    ar: "كل رقم يشمل السيارة والسائق للمدة المذكورة.",
+  },
+  unpriced: {
+    en: "The rate card prices the sedan and the full-size SUV for Ziyarat. A mid-size SUV or a van can be arranged on request, and is quoted before you book rather than carrying a published figure.",
+    ar: "تُسعّر قائمة الأسعار السيدان والدفعة الكبيرة للزيارة. ويمكن ترتيب دفعة متوسطة أو فان عند الطلب، ويُسعّر ذلك قبل الحجز لا برقم منشور.",
+  },
+};
+
+/**
  * One priced leg on a country page. A country page lists several of these,
  * because "Saudi Arabia to Bahrain" is a dozen different journeys sharing a
  * border post, and their prices are nowhere near each other.

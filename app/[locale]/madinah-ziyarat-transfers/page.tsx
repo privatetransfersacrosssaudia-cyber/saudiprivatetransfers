@@ -19,6 +19,7 @@ import { RelatedLinks } from "@/components/cluster/related-links";
 import { HeroSentinel } from "@/components/layout/site-header";
 import { MadinahPlanner } from "@/components/ziyarat/madinah-planner";
 import { madinahZiyarat as content } from "@/lib/content/madinah-ziyarat";
+import { ZiyaratFarePanel } from "@/components/fares/ziyarat-fare-panel";
 import { vehicleClasses } from "@/lib/content/vehicles";
 import { href } from "@/lib/i18n/routes";
 import { isLocale, locales, type Locale } from "@/lib/i18n/config";
@@ -340,6 +341,19 @@ export default async function MadinahZiyaratTransfersPage({
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      {/* ---- Published Ziyarat prices, from the owner's rate card ------- */}
+      {/* Before the vehicles, not after: on Ziyarat the hours decide the
+          price far more than the category does. */}
+      <section className="section-y bg-background" aria-labelledby="ziyarat-fares">
+        <div className="site-container">
+          <ZiyaratFarePanel
+            locale={locale}
+            city={locale === "ar" ? "المدينة" : "Madinah"}
+            headingId="ziyarat-fares"
+          />
         </div>
       </section>
 

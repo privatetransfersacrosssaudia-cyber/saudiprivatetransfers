@@ -19,6 +19,7 @@ import { RelatedLinks } from "@/components/cluster/related-links";
 import { HeroSentinel } from "@/components/layout/site-header";
 import { MakkahPlanner } from "@/components/ziyarat/makkah-planner";
 import { makkahZiyarat as content } from "@/lib/content/makkah-ziyarat";
+import { ZiyaratFarePanel } from "@/components/fares/ziyarat-fare-panel";
 import { vehicleClasses } from "@/lib/content/vehicles";
 import { href } from "@/lib/i18n/routes";
 import { isLocale, locales, type Locale } from "@/lib/i18n/config";
@@ -298,6 +299,19 @@ export default async function MakkahZiyaratTransfersPage({
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* ---- Published Ziyarat prices, from the owner's rate card ------- */}
+      {/* Before the vehicles, not after: on Ziyarat the hours decide the
+          price far more than the category does. */}
+      <section className="section-y bg-background" aria-labelledby="ziyarat-fares">
+        <div className="site-container">
+          <ZiyaratFarePanel
+            locale={locale}
+            city={locale === "ar" ? "مكة" : "Makkah"}
+            headingId="ziyarat-fares"
+          />
         </div>
       </section>
 
