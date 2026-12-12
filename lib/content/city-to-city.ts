@@ -132,9 +132,11 @@ export const cityToCity = {
       { id: "jazan", en: "Jazan", ar: "جازان" },
       { id: "najran", en: "Najran", ar: "نجران" },
       { id: "al-kharj", en: "Al Kharj", ar: "الخرج" },
-      // The one non-Saudi end in the picker. The rate card prices Dammam
-      // ⇄ Bahrain in both directions, so it belongs in both lists.
+      // The non-Saudi ends. Listed only where the rate card prices a route
+      // to them and a page exists; offering a city here is not a claim that
+      // we run every pair it could form.
       { id: "bahrain", en: "Bahrain", ar: "البحرين" },
+      { id: "kuwait", en: "Kuwait", ar: "الكويت" },
     ] as CityOption[],
     /**
      * Only pairs with a published page. Verified against the route registry.
@@ -161,6 +163,7 @@ export const cityToCity = {
       { cities: ["makkah", "madinah"], routeKey: "makkahToMadinah" },
       { cities: ["dammam", "bahrain"], routeKey: "dammamToBahrain" },
       { cities: ["bahrain", "dammam"], routeKey: "bahrainToDammam" },
+      { cities: ["dammam", "kuwait"], routeKey: "dammamToKuwait" },
     ] as RoutePair[],
     copy: {
       fromLabel: { en: "Travelling from", ar: "السفر من" },

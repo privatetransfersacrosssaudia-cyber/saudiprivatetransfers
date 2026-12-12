@@ -1024,6 +1024,21 @@ export const siteImages = {
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Limousine_Hybrid_1.6T_HEV_US4_PE_HEV_Creamy_White_(5).jpg"
     }
+  },
+  "dest-kuwait-city": {
+    "src": "/images/kuwait-city-skyline.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "The Kuwait City skyline rising above the streets and rooftops of the city",
+    "altAr": "أفق مدينة الكويت يعلو شوارع المدينة وأسطحتها",
+    "subject": "Kuwait City skyline",
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoUAAsAPwForE6rJaQiMAgBYCAJYwCsAB8wpiNBHRVoAAD+VGZfHmqGzopYw6s1Vk8ceKiSM4fenzK/PdRMJSlD0z9MX+znJuZ3IJxBhzxdpgqST/IG1MTsSmsAAA==",
+    "credit": {
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg"
+    }
   }
 } as const satisfies Record<string, SiteImage>;
 

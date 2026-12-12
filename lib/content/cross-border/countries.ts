@@ -1251,6 +1251,17 @@ export const kuwait: CountryPage = {
   },
   related: [
     {
+      routeKey: "dammamToKuwait",
+      label: {
+        en: "Dammam to Kuwait, from 500 SAR",
+        ar: "من الدمام إلى الكويت، من 500 ريال",
+      },
+      note: {
+        en: "The Eastern Province run by the coast road and Khafji, with both priced legs: as far as the border, or through to Kuwait City.",
+        ar: "رحلة المنطقة الشرقية عبر طريق الساحل والخفجي، بالرحلتين المُسعَّرتين: حتى الحدود، أو متابعةً إلى مدينة الكويت.",
+      },
+    },
+    {
       routeKey: "crossBorderTransfers",
       label: { en: "Cross-border transfers", ar: "النقل عبر الحدود" },
       note: {

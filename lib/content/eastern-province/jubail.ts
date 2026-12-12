@@ -212,6 +212,14 @@ export const jubail: JubailContent = {
 
   related: [
     {
+      routeKey: "dammamToKuwait",
+      label: { en: "Dammam to Kuwait", ar: "من الدمام إلى الكويت" },
+      note: {
+        en: "Jubail sits on this road, an hour north of Dammam and the last large city before Khafji. A pickup here starts the journey from here.",
+        ar: "تقع الجبيل على هذا الطريق، ساعة شمال الدمام، وآخر مدينة كبيرة قبل الخفجي. والاستقبال هنا يبدأ الرحلة من هنا.",
+      },
+    },
+    {
       routeKey: "dammam",
       label: { en: "Dammam, Al Khobar and Dhahran", ar: "الدمام والخبر والظهران" },
       note: {

@@ -57,11 +57,12 @@ export const route = {
   saudiToOman: "saudi-arabia-to-oman",
   saudiToJordan: "saudi-arabia-to-jordan",
 
-  // The one cross-border city pair with its own page: the shortest and
-  // cheapest international route on the rate card, and the only one where a
-  // single pair of cities covers most of the demand.
+  // Cross-border city pairs with their own page, as distinct from the
+  // country pages above. Added where the rate card prices the route and a
+  // single pair of cities covers most of its demand.
   dammamToBahrain: "dammam-to-bahrain",
   bahrainToDammam: "bahrain-to-dammam",
+  dammamToKuwait: "dammam-to-kuwait",
   madinahAirport: "madinah-airport-transfers",
   alulaAirport: "alula-airport-transfers",
   abhaAirport: "abha-airport-transfers",
@@ -212,6 +213,7 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   saudiToJordan: { priority: 0.8, changeFrequency: "weekly" },
   dammamToBahrain: { priority: 0.8, changeFrequency: "weekly" },
   bahrainToDammam: { priority: 0.8, changeFrequency: "weekly" },
+  dammamToKuwait: { priority: 0.8, changeFrequency: "weekly" },
   // An airport service page, ranked with the other two rather than with the
   // destination hubs it sits under.
   madinahAirport: { priority: 0.8, changeFrequency: "monthly" },

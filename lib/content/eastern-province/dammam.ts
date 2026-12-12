@@ -304,6 +304,14 @@ export const dammam: DammamContent = {
       },
     },
     {
+      routeKey: "dammamToKuwait",
+      label: { en: "Dammam to Kuwait", ar: "من الدمام إلى الكويت" },
+      note: {
+        en: "North up the coast through Jubail and Khafji. Priced to the border and through to Kuwait City, from 500 SAR per vehicle, one way.",
+        ar: "شمالًا على الساحل عبر الجبيل والخفجي. مُسعَّرة إلى الحدود ومتابعةً إلى مدينة الكويت، من 500 ريال للمركبة ذهابًا.",
+      },
+    },
+    {
       routeKey: "dammamAirport",
       label: { en: "Dammam airport transfers", ar: "النقل من مطار الدمام" },
       note: {

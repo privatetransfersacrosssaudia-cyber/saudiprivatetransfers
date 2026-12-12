@@ -1297,5 +1297,25 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Limousine_Hybrid_1.6T_HEV_US4_PE_HEV_Creamy_White_(5).jpg"
     }
+  },
+  {
+    "key": "dest-kuwait-city",
+    "commons": "Kuwait City Skyline 1.jpg",
+    "out": "kuwait-city-skyline.webp",
+    "shape": [
+      1600,
+      900
+    ],
+    "focus": "attention",
+    "subject": "Kuwait City skyline",
+    "alt": "The Kuwait City skyline rising above the streets and rooftops of the city",
+    "altAr": "أفق مدينة الكويت يعلو شوارع المدينة وأسطحتها",
+    "modifications": "cropped and converted to WebP",
+    "credit": {
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg"
+    }
   }
 ]
