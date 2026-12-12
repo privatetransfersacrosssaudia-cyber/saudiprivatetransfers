@@ -24,7 +24,22 @@
 	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
 	"assets": {
 		"directory": ".open-next/assets",
-		"binding": "ASSETS"
+		"binding": "ASSETS",
+		// Serve asset paths exactly as requested.
+		//
+		// Workers Static Assets default to "auto-trailing-slash", which strips
+		// `.html` and answers the real path with a 307 to the extensionless one.
+		// That broke the Yandex Webmaster verification file: the verifier asks
+		// for /yandex_<key>.html and has to be handed 200 and the file, not a
+		// redirect. Checked in production before changing this -- the request
+		// returned 307 with Location: /yandex_<key> .
+		//
+		// Safe here because the Worker renders every page itself: the only
+		// `.html` in `.open-next/assets` is that verification file, and
+		// /en/dammam.html already 404s rather than resolving, which is the
+		// proof that no page depends on this handling. Any future search-engine
+		// verification file dropped in `public/` will also be served verbatim.
+		"html_handling": "none"
 	},
 	"services": [
 		{

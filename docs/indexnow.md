@@ -56,9 +56,29 @@ deleting one silently un-verifies the site at that search engine.
 
 Both are served straight from `public/` and are deliberately outside the
 locale routing, so they have no `/en/` or `/ar/` prefix and no trailing
-slash. `trailingSlash: true` applies to routes, not to static assets — a
-request for the exact filename returns it with a 200 and no redirect, which
-is what the verifiers require.
+slash. `trailingSlash: true` applies to routes, not to static assets, so
+locally a request for the exact filename returns 200 with no redirect.
+
+### The `.html` one needed a deploy-config change
+
+Local 200 was not enough. In production the `.html` file answered **307**
+with `Location: /yandex_9f93c5f8fdb64888` — the body was correct at the
+extensionless path, but the verifier asks for the `.html` path and a
+redirect is not a pass.
+
+The cause is Cloudflare Workers Static Assets, not Next.js. Its
+`html_handling` option defaults to `auto-trailing-slash`, which strips
+`.html` and redirects. `wrangler.jsonc` now sets `"html_handling": "none"`
+so asset paths are served exactly as requested.
+
+That is safe here because the Worker renders every page itself: the only
+`.html` under `.open-next/assets` is this verification file. The check that
+proves it is `/en/dammam.html`, which returns **404** rather than resolving
+to the Dammam page — no page depends on the stripping.
+
+The `.txt` key file was never affected; `html_handling` only touches
+`.html`. Any future verification file dropped in `public/` is now served
+verbatim, whatever its extension.
 
 Bing Webmaster Tools is verified separately, by an API key kept in `.env`,
 not by a file here.
