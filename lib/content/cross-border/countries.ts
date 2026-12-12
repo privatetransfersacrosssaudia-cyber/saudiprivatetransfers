@@ -966,6 +966,17 @@ export const qatar: CountryPage = {
   },
   related: [
     {
+      routeKey: "dammamToDoha",
+      label: {
+        en: "Dammam to Doha, from 1,000 SAR",
+        ar: "من الدمام إلى الدوحة، من 1000 ريال",
+      },
+      note: {
+        en: "The Eastern Province approach, 420 km. The one route where Dammam and Al Khobar carry different figures — both published.",
+        ar: "مقاربة المنطقة الشرقية، 420 كم. وهو المسار الوحيد الذي تحمل فيه الدمام والخبر رقمين مختلفين — وكلاهما منشور.",
+      },
+    },
+    {
       routeKey: "riyadhToDoha",
       label: { en: "Riyadh to Doha", ar: "من الرياض إلى الدوحة" },
       note: {

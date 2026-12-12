@@ -505,6 +505,14 @@ export const riyadhToDoha: LongHaulPage = {
 
   related: [
     {
+      routeKey: "dammamToDoha",
+      label: { en: "Dammam to Doha", ar: "من الدمام إلى الدوحة" },
+      note: {
+        en: "The same gate approached from the Eastern Province instead, 420 km rather than 570–600, and priced lower.",
+        ar: "البوابة نفسها مقارَبةً من المنطقة الشرقية، 420 كم لا 570–600، وبسعر أقل.",
+      },
+    },
+    {
       routeKey: "dohaToRiyadh",
       label: { en: "Doha to Riyadh", ar: "من الدوحة إلى الرياض" },
       note: {

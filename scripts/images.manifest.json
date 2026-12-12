@@ -1317,5 +1317,25 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg"
     }
+  },
+  {
+    "key": "dest-doha",
+    "commons": "Doha Skyline 01.jpg",
+    "out": "doha-skyline.webp",
+    "shape": [
+      1600,
+      900
+    ],
+    "focus": "attention",
+    "subject": "Doha skyline",
+    "alt": "Towers of the Doha skyline above a city street in Qatar",
+    "altAr": "أبراج أفق الدوحة فوق شارع في المدينة بقطر",
+    "modifications": "cropped and converted to WebP",
+    "credit": {
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Doha_Skyline_01.jpg"
+    }
   }
 ]

@@ -81,6 +81,7 @@ credit data, so attribution travels with each image in code.
 | `vehicle-full-suv` | [GMC Yukon full-size SUV](https://commons.wikimedia.org/wiki/File:25_GMC_Yukon_Elevation.jpg) — cropped and converted to WebP | HJUdall | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | `vehicle-van` | [Hyundai Staria passenger van](https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Limousine_Hybrid_1.6T_HEV_US4_PE_HEV_Creamy_White_(5).jpg) — cropped and converted to WebP | Damian B Oh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `dest-kuwait-city` | [Kuwait City skyline](https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg) — cropped and converted to WebP | Zairon | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| `dest-doha` | [Doha skyline](https://commons.wikimedia.org/wiki/File:Doha_Skyline_01.jpg) — cropped and converted to WebP | Zairon | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 
 <!-- credits:end -->
 

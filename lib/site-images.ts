@@ -1039,6 +1039,21 @@ export const siteImages = {
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg"
     }
+  },
+  "dest-doha": {
+    "src": "/images/doha-skyline.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Towers of the Doha skyline above a city street in Qatar",
+    "altAr": "أبراج أفق الدوحة فوق شارع في المدينة بقطر",
+    "subject": "Doha skyline",
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAwCdASoUAAsAPwFqrE6rJiQiMAgBYCAJYwC7AB6UQYlrt1gNx+/QAPxaUpygJ2fja+62WKECuIPUxHJTKW2SvyY/oH0fZuAAAA==",
+    "credit": {
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Doha_Skyline_01.jpg"
+    }
   }
 } as const satisfies Record<string, SiteImage>;
 

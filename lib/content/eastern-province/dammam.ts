@@ -312,6 +312,14 @@ export const dammam: DammamContent = {
       },
     },
     {
+      routeKey: "dammamToDoha",
+      label: { en: "Dammam to Doha", ar: "من الدمام إلى الدوحة" },
+      note: {
+        en: "South-west to the Salwa crossing and on into Qatar. The one route where starting in Al Khobar rather than Dammam changes the figure.",
+        ar: "جنوبًا غربًا إلى منفذ سلوى ثم إلى قطر. وهو المسار الوحيد الذي يغيّر فيه الانطلاق من الخبر بدل الدمام الرقم.",
+      },
+    },
+    {
       routeKey: "dammamAirport",
       label: { en: "Dammam airport transfers", ar: "النقل من مطار الدمام" },
       note: {

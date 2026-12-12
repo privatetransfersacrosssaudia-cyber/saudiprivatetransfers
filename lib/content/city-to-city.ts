@@ -137,6 +137,7 @@ export const cityToCity = {
       // we run every pair it could form.
       { id: "bahrain", en: "Bahrain", ar: "البحرين" },
       { id: "kuwait", en: "Kuwait", ar: "الكويت" },
+      { id: "doha", en: "Doha", ar: "الدوحة" },
     ] as CityOption[],
     /**
      * Only pairs with a published page. Verified against the route registry.
@@ -164,6 +165,9 @@ export const cityToCity = {
       { cities: ["dammam", "bahrain"], routeKey: "dammamToBahrain" },
       { cities: ["bahrain", "dammam"], routeKey: "bahrainToDammam" },
       { cities: ["dammam", "kuwait"], routeKey: "dammamToKuwait" },
+      { cities: ["dammam", "doha"], routeKey: "dammamToDoha" },
+      { cities: ["riyadh", "doha"], routeKey: "riyadhToDoha" },
+      { cities: ["doha", "riyadh"], routeKey: "dohaToRiyadh" },
     ] as RoutePair[],
     copy: {
       fromLabel: { en: "Travelling from", ar: "السفر من" },

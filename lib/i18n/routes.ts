@@ -63,6 +63,7 @@ export const route = {
   dammamToBahrain: "dammam-to-bahrain",
   bahrainToDammam: "bahrain-to-dammam",
   dammamToKuwait: "dammam-to-kuwait",
+  dammamToDoha: "dammam-to-doha",
   madinahAirport: "madinah-airport-transfers",
   alulaAirport: "alula-airport-transfers",
   abhaAirport: "abha-airport-transfers",
@@ -214,6 +215,7 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   dammamToBahrain: { priority: 0.8, changeFrequency: "weekly" },
   bahrainToDammam: { priority: 0.8, changeFrequency: "weekly" },
   dammamToKuwait: { priority: 0.8, changeFrequency: "weekly" },
+  dammamToDoha: { priority: 0.8, changeFrequency: "weekly" },
   // An airport service page, ranked with the other two rather than with the
   // destination hubs it sits under.
   madinahAirport: { priority: 0.8, changeFrequency: "monthly" },
