@@ -359,6 +359,17 @@ export const dammamToBahrain: DammamBahrainPage = {
 
   related: [
     {
+      routeKey: "bahrainToDammam",
+      label: {
+        en: "Bahrain to Dammam, the return leg",
+        ar: "من البحرين إلى الدمام، رحلة العودة",
+      },
+      note: {
+        en: "The same crossing the other way, at the same published price — written for the leg that usually carries on to DMM, Al Khobar, Jubail or Riyadh.",
+        ar: "المعبر نفسه في الاتجاه المعاكس، بالسعر المنشور نفسه — مكتوب للرحلة التي تمضي عادةً إلى مطار الدمام أو الخبر أو الجبيل أو الرياض.",
+      },
+    },
+    {
       routeKey: "saudiToBahrain",
       label: {
         en: "The King Fahd Causeway crossing guide",

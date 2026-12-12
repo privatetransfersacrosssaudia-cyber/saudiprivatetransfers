@@ -188,6 +188,9 @@ export function clusterPageJsonLd({
   serviceName,
   serviceDescription,
   faqEntries,
+  areaServed,
+  offers,
+  extraGraph,
 }: {
   locale: Locale;
   routeKey: RouteKey;
@@ -198,6 +201,22 @@ export function clusterPageJsonLd({
   serviceName: string;
   serviceDescription: string;
   faqEntries: { question: string; answer: string }[];
+  /**
+   * Countries the page's service actually covers. Defaults to Saudi Arabia,
+   * which is right for all the domestic pages but wrong for a cross-border
+   * one: a Bahrain-to-Dammam service is not served only in Saudi Arabia, and
+   * saying so understates the entity to anything reading the graph.
+   */
+  areaServed?: string[];
+  /**
+   * The published starting fare, if the rate card holds one. Emitted as an
+   * Offer with a `minPrice`, never a fixed `price`, because every figure on
+   * the card is a starting price and marking one as fixed would be a false
+   * claim in machine-readable form.
+   */
+  offers?: { minPrice: number; currency: string };
+  /** Route-specific entities: the places the journey names, and so on. */
+  extraGraph?: unknown[];
 }) {
   const url = absoluteUrl(href(locale, routeKey));
 
@@ -228,9 +247,28 @@ export function clusterPageJsonLd({
         description: serviceDescription,
         serviceType: "Private ground transfer",
         provider: { "@id": organizationId },
-        areaServed: { "@type": "Country", name: "Saudi Arabia" },
+        areaServed: (areaServed ?? ["Saudi Arabia"]).map((name) => ({
+          "@type": "Country",
+          name,
+        })),
+        ...(offers
+          ? {
+              offers: {
+                "@type": "Offer",
+                priceCurrency: offers.currency,
+                priceSpecification: {
+                  "@type": "PriceSpecification",
+                  minPrice: offers.minPrice,
+                  priceCurrency: offers.currency,
+                  valueAddedTaxIncluded: false,
+                },
+                availability: "https://schema.org/InStock",
+              },
+            }
+          : {}),
       },
       ...(faqEntries.length ? [faqJsonLd(locale, routeKey, faqEntries)] : []),
+      ...(extraGraph ?? []),
     ],
   };
 }

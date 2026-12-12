@@ -514,6 +514,17 @@ export const dammamAirport = {
       },
     },
     {
+      routeKey: "bahrainToDammam" as RouteKey,
+      label: {
+        en: "Bahrain to Dammam, from 500 SAR",
+        ar: "من البحرين إلى الدمام، من 500 ريال",
+      },
+      note: {
+        en: "If your flight out is from here and you are starting in Bahrain: collection in Manama or at Bahrain Airport, then the causeway and the terminal.",
+        ar: "إن كانت رحلتك من هنا ومنطلقك البحرين: استقبال في المنامة أو مطار البحرين، ثم الجسر والمبنى.",
+      },
+    },
+    {
       routeKey: "riyadhToDammam" as RouteKey,
       label: { en: "Riyadh to Dammam", ar: "من الرياض إلى الدمام" },
       note: {

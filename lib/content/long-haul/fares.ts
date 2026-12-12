@@ -1,4 +1,5 @@
 import type { Bilingual } from "@/lib/i18n/config";
+import type { SiteImageKey } from "@/lib/site-images";
 
 /**
  * Published starting fares for the long-distance routes.
@@ -38,27 +39,48 @@ export type VehicleKey = "sedan" | "midSuv" | "fullSuv" | "van";
 /** The four categories as the rate card defines them. */
 export const vehicleCatalogue: Record<
   VehicleKey,
-  { name: Bilingual<string>; models: Bilingual<string>; seats: number }
+  {
+    name: Bilingual<string>;
+    models: Bilingual<string>;
+    seats: number;
+    /**
+     * A photograph of the category, not of a specific car we own.
+     *
+     * The models above already say "or similar", and the alt text says
+     * "the category used for private transfers" rather than "our car",
+     * because no fleet is claimed anywhere on this site. These are
+     * open-licensed stand-ins chosen as a matched set — all white, all
+     * front three-quarter — and are meant to be replaced by photographs
+     * of the actual vehicles when those exist. Swapping one is a manifest
+     * entry and a re-run of `scripts/sync-images.mjs`; no component
+     * changes.
+     */
+    image: SiteImageKey;
+  }
 > = {
   sedan: {
     name: { en: "Sedan", ar: "سيدان" },
     models: { en: "Toyota Camry or similar", ar: "تويوتا كامري أو ما يماثلها" },
     seats: 3,
+    image: "vehicle-sedan",
   },
   midSuv: {
     name: { en: "Mid-size SUV", ar: "دفع رباعي متوسط" },
     models: { en: "Toyota Fortuner or similar", ar: "تويوتا فورتشنر أو ما يماثلها" },
     seats: 5,
+    image: "vehicle-mid-suv",
   },
   fullSuv: {
     name: { en: "Full-size SUV", ar: "دفع رباعي كبير" },
     models: { en: "GMC Yukon or similar", ar: "جي إم سي يوكن أو ما يماثلها" },
     seats: 7,
+    image: "vehicle-full-suv",
   },
   van: {
     name: { en: "Van", ar: "ڤان" },
     models: { en: "Hyundai Staria or H1", ar: "هيونداي ستاريا أو H1" },
     seats: 7,
+    image: "vehicle-van",
   },
 };
 

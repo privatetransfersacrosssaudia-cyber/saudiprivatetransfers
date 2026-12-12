@@ -964,6 +964,66 @@ export const siteImages = {
       "licenseUrl": null,
       "page": "https://commons.wikimedia.org/wiki/File:Grand_Mosque_of_Unayzah.jpg"
     }
+  },
+  "vehicle-sedan": {
+    "src": "/images/vehicle-sedan.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "A white Toyota Camry saloon, the sedan category used for private transfers",
+    "altAr": "سيارة تويوتا كامري بيضاء، وهي فئة السيدان المستخدمة في النقل الخاص",
+    "subject": "Toyota Camry sedan",
+    "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoUAA0APwFqrE6rJiQiMAgBYCAJZwAAVMCWC7HKMP3aXADdpWAwnjvSyvSVu7uNz/sC/S51pbXcdJcFOTX67YUJvZk7X5wID8ODF1l7qe2s1S3m+E2cYRB9NnUlxXUdXp3WAfizX5c8Pf3V7wpLEAAA",
+    "credit": {
+      "author": "Throwawayacc222",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:2016_Toyota_Camry_Exclusive_white_front.jpg"
+    }
+  },
+  "vehicle-mid-suv": {
+    "src": "/images/vehicle-mid-suv.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "A white Toyota Fortuner, the mid-size SUV category used for private transfers",
+    "altAr": "سيارة تويوتا فورتشنر بيضاء، وهي فئة الدفع الرباعي المتوسطة",
+    "subject": "Toyota Fortuner mid-size SUV",
+    "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoUAA0APwFqrE8rJiQiMAgBYCAJZQDE2Yuk3mqN697uRyUAAP24k0toqFTgSMBnPniWsJrOQDccWO6HZwAra6lkcejAR9b6ulKm+fRRbslNGUBbmDb81J+h43fuLEE9QNOC060TYIfSZMOjO+cPJgAA",
+    "credit": {
+      "author": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Fortuner_2.8_Q_4x2_in_Platinum_White_Pearl_Mica,_front_right.jpg"
+    }
+  },
+  "vehicle-full-suv": {
+    "src": "/images/vehicle-full-suv.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "A white GMC Yukon, the full-size SUV category used for private transfers",
+    "altAr": "سيارة جي إم سي يوكن بيضاء، وهي فئة الدفع الرباعي الكبيرة",
+    "subject": "GMC Yukon full-size SUV",
+    "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoUAA0APwFqrE8rJiQiMAgBYCAJYgCdACKq18/m2c2uS6CwAP2bgBBeOA7n749TT0aX1LwbkQz/xT2RLCdpvUssGnIeY4ry28naSITH/fLhgnuMtaf9av38y538R/F2mJTLs22qM1hY3TUftNVDDegA",
+    "credit": {
+      "author": "HJUdall",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:25_GMC_Yukon_Elevation.jpg"
+    }
+  },
+  "vehicle-van": {
+    "src": "/images/vehicle-van.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "A white Hyundai Staria passenger van, the van category used for private transfers",
+    "altAr": "فان هيونداي ستاريا أبيض للركاب، وهو فئة الفان",
+    "subject": "Hyundai Staria passenger van",
+    "blurDataURL": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoUAA0APwForE6rJiQiMAgBYCAJQBOj+ABZQdU4qaM9QVDTgADN2CSIa1kWyqCXGDc+S6jzkUBehy2qHKCVQjU6Lb3bwos2UWRvlrMbIC9dpBDD6iyEmuOK8nsHNv9W4d80CJS3gLVbQNPnY0ZepguKWNXuGkAA",
+    "credit": {
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Limousine_Hybrid_1.6T_HEV_US4_PE_HEV_Creamy_White_(5).jpg"
+    }
   }
 } as const satisfies Record<string, SiteImage>;
 

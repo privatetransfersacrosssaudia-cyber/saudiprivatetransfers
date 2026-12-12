@@ -71,12 +71,15 @@ export function JourneyPicker({
 
   const match = React.useMemo(() => {
     if (from === to) return null;
+    // A pair written in the direction asked for wins. Dammam ⇄ Bahrain now
+    // has a page per direction, and sending someone who chose Bahrain →
+    // Dammam to the outbound page would answer a question they did not ask.
+    // The reverse-order fallback keeps every other pair working, because
+    // most route pages are written for both directions and say so.
     return (
-      pairs.find(
-        (pair) =>
-          (pair.cities[0] === from && pair.cities[1] === to) ||
-          (pair.cities[0] === to && pair.cities[1] === from)
-      ) ?? null
+      pairs.find((pair) => pair.cities[0] === from && pair.cities[1] === to) ??
+      pairs.find((pair) => pair.cities[0] === to && pair.cities[1] === from) ??
+      null
     );
   }, [from, to, pairs]);
 

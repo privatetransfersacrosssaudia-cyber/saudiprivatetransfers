@@ -61,6 +61,7 @@ export const route = {
   // cheapest international route on the rate card, and the only one where a
   // single pair of cities covers most of the demand.
   dammamToBahrain: "dammam-to-bahrain",
+  bahrainToDammam: "bahrain-to-dammam",
   madinahAirport: "madinah-airport-transfers",
   alulaAirport: "alula-airport-transfers",
   abhaAirport: "abha-airport-transfers",
@@ -210,6 +211,7 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   saudiToOman: { priority: 0.8, changeFrequency: "weekly" },
   saudiToJordan: { priority: 0.8, changeFrequency: "weekly" },
   dammamToBahrain: { priority: 0.8, changeFrequency: "weekly" },
+  bahrainToDammam: { priority: 0.8, changeFrequency: "weekly" },
   // An airport service page, ranked with the other two rather than with the
   // destination hubs it sits under.
   madinahAirport: { priority: 0.8, changeFrequency: "monthly" },

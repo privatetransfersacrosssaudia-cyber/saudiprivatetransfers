@@ -686,6 +686,17 @@ export const bahrain: CountryPage = {
       },
     },
     {
+      routeKey: "bahrainToDammam",
+      label: {
+        en: "Bahrain to Dammam, from 500 SAR",
+        ar: "من البحرين إلى الدمام، من 500 ريال",
+      },
+      note: {
+        en: "Coming the other way: collection in Manama or at Bahrain Airport, then Dammam, DMM, Al Khobar, Jubail or onward to Riyadh.",
+        ar: "في الاتجاه المعاكس: استقبال في المنامة أو مطار البحرين، ثم الدمام أو مطار الملك فهد أو الخبر أو الجبيل أو متابعة إلى الرياض.",
+      },
+    },
+    {
       routeKey: "saudiToBahrain",
       label: { en: "The King Fahd Causeway guide", ar: "دليل جسر الملك فهد" },
       note: {

@@ -18,20 +18,20 @@ import type { SiteImageKey } from "@/lib/site-images";
  * need to get to Jeddah".
  *
  * **It restates no distances and no driving times.** Those belong to the
- * twelve route pages and are linked, never copied — the fastest way to make
+ * route pages themselves and are linked, never copied — the fastest way to make
  * this page compete with the pages it exists to feed would be to repeat
  * their figures. The board carries city names and nothing numeric.
  *
  * ## What is verified, and what is not
  *
  * Every route named here was checked against the route registry **and**
- * against the existence of its page directory before being listed. All
- * twelve exist. Nothing else is named as an available route.
+ * against the existence of its page directory before being listed. Every
+ * one exists. Nothing else is named as an available route.
  *
- * `pairs` deliberately covers only those twelve. The picker matches a pair in
- * either direction, because a page written Riyadh → Jeddah is the right
- * reading for someone travelling the other way, and several of those pages
- * say so themselves — `long-haul/riyadh-jeddah.ts` and `riyadh/dammam.ts` describe
+ * `pairs` deliberately covers only those routes. The picker prefers a pair
+ * written in the direction asked for and otherwise matches it reversed,
+ * because a page written Riyadh → Jeddah is the right reading for someone
+ * travelling the other way, and several of those pages say so themselves — `long-haul/riyadh-jeddah.ts` and `riyadh/dammam.ts` describe
  * the return as its own quoted journey, and `makkah-region/madinah.ts` is
  * written for both directions outright. For any other pair the picker says
  * the journey has to be checked. It never says it is available.
@@ -139,10 +139,11 @@ export const cityToCity = {
     /**
      * Only pairs with a published page. Verified against the route registry.
      *
-     * The picker matches a pair in either order and uses the first hit, so
-     * one entry serves both directions and a reverse-direction entry would
-     * never be reached. Where a pair has two pages, list the outbound one
-     * here and let the page itself link to its return leg.
+     * The picker prefers a pair written in the direction asked for and only
+     * then falls back to the reverse order. So one entry still serves both
+     * directions for the many routes whose page is written for both — but
+     * where a pair genuinely has a page per direction, list both, outbound
+     * first, and each is reached by the traveller it was written for.
      */
     pairs: [
       { cities: ["riyadh", "jeddah"], routeKey: "riyadhToJeddah" },
@@ -159,6 +160,7 @@ export const cityToCity = {
       { cities: ["jeddah", "madinah"], routeKey: "jeddahToMadinah" },
       { cities: ["makkah", "madinah"], routeKey: "makkahToMadinah" },
       { cities: ["dammam", "bahrain"], routeKey: "dammamToBahrain" },
+      { cities: ["bahrain", "dammam"], routeKey: "bahrainToDammam" },
     ] as RoutePair[],
     copy: {
       fromLabel: { en: "Travelling from", ar: "السفر من" },
