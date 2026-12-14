@@ -24,6 +24,8 @@ import { bahrainPage } from "@/lib/content/border/bahrain-page";
 import { href } from "@/lib/i18n/routes";
 import { isLocale, locales } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/seo";
+import { guidePageJsonLd, jsonLdScript } from "@/lib/structured-data";
+import { image } from "@/lib/site-images";
 import { HeroQuote } from "@/components/layout/hero-quote";
 
 export function generateStaticParams() {
@@ -98,6 +100,32 @@ export default async function SaudiToBahrainPage({
 
   return (
     <>
+      {/*
+        The guide's own FAQs, verbatim. Only the visible questions go in —
+        a claim marked unverified on the page stays worded that way here,
+        because the markup has to say what the reader is shown.
+      */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLdScript(
+            guidePageJsonLd({
+              locale,
+              routeKey: "saudiToBahrain",
+              title: guide.metaTitle[locale],
+              headline: guide.title[locale],
+              description: guide.metaDescription[locale],
+              imageUrl: image(page.heroImageKey).src,
+              dateModified: guide.lastVerified,
+              faqEntries: guide.faqs.map((faq) => ({
+                question: faq.question[locale],
+                answer: faq.answer[locale],
+              })),
+            })
+          ),
+        }}
+      />
+
       <BorderGuideHero
         locale={locale}
         eyebrow={page.eyebrow}

@@ -342,6 +342,85 @@ export function sitePageJsonLd({
 }
 
 /**
+ * Structured data for a researched guide — the border guides, which are
+ * articles about crossing rather than offers to drive one.
+ *
+ * An `Article` on top of the WebPage, because that is what the page is: a
+ * written, dated, authored piece whose claims are each traced to a source.
+ * `dateModified` is the guide's own `lastVerified`, which is a recorded fact
+ * rather than a publishing flourish. There is deliberately no
+ * `datePublished`: the date the guide first went up is not recorded
+ * anywhere, and inventing one to satisfy a rich-result checklist is exactly
+ * what the rest of this file refuses to do.
+ *
+ * No Service node, for two reasons. The page is a guide, not a journey; and
+ * the journey it describes is already owned by the route pages, so a second
+ * Service for the same crossing would split one offering across two
+ * entities.
+ *
+ * No BreadcrumbList either — same rule as `sitePageJsonLd`: these pages
+ * render no visible trail.
+ */
+export function guidePageJsonLd({
+  locale,
+  routeKey,
+  title,
+  headline,
+  description,
+  imageUrl,
+  dateModified,
+  faqEntries,
+}: {
+  locale: Locale;
+  routeKey: RouteKey;
+  /** The meta title, used as the WebPage name. */
+  title: string;
+  /** The visible h1. Kept separate because Google truncates a headline. */
+  headline: string;
+  description: string;
+  imageUrl?: string;
+  /** ISO date the guide's claims were last checked against their sources. */
+  dateModified?: string;
+  faqEntries: { question: string; answer: string }[];
+}) {
+  const url = absoluteUrl(href(locale, routeKey));
+  const image = imageUrl ? absoluteUrl(imageUrl) : undefined;
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization(locale),
+      website(locale),
+      {
+        "@type": "WebPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: title,
+        description,
+        inLanguage: htmlLang[locale],
+        isPartOf: { "@id": websiteId(locale) },
+        about: { "@id": organizationId },
+        ...(image ? { primaryImageOfPage: image } : {}),
+        ...(dateModified ? { dateModified } : {}),
+      },
+      {
+        "@type": "Article",
+        "@id": `${url}#article`,
+        headline,
+        description,
+        inLanguage: htmlLang[locale],
+        mainEntityOfPage: { "@id": `${url}#webpage` },
+        author: { "@id": organizationId },
+        publisher: { "@id": organizationId },
+        ...(image ? { image } : {}),
+        ...(dateModified ? { dateModified } : {}),
+      },
+      ...(faqEntries.length ? [faqJsonLd(locale, routeKey, faqEntries)] : []),
+    ],
+  };
+}
+
+/**
  * Serialises JSON-LD for embedding in a script tag, escaping `<` so a value
  * can never break out of the element.
  */

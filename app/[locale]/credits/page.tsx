@@ -6,6 +6,7 @@ import { ArrowLeftIcon, ExternalLinkIcon } from "lucide-react";
 import { href } from "@/lib/i18n/routes";
 import { isLocale, locales, type Bilingual } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/seo";
+import { jsonLdScript, sitePageJsonLd } from "@/lib/structured-data";
 import { siteImages } from "@/lib/site-images";
 import { HeroQuote } from "@/components/layout/hero-quote";
 
@@ -103,94 +104,116 @@ export default async function CreditsPage({
   ).sort((a, b) => a.subject.localeCompare(b.subject));
 
   return (
-    <section className="section-y bg-sand">
-      <div className="site-container">
-        <div className="mx-auto max-w-4xl">
-          <Link
-            href={href(locale, "home")}
-            className="inline-flex items-center gap-1.5 text-sm font-medium text-palm transition-colors hover:text-palm-deep"
-          >
-            <ArrowLeftIcon aria-hidden className="size-4 rtl:-scale-x-100" />
-            {copy.back[locale]}
-          </Link>
+    <>
+      {/*
+        The attribution page. A CollectionPage would describe a list of
+        works, which this is, but the entries are credits rather than
+        indexable items of their own, so a plain WebPage is the honest type.
+      */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLdScript(
+            sitePageJsonLd({
+              locale,
+              routeKey: "credits",
+              title: copy.title[locale],
+              description: copy.description[locale],
+            })
+          ),
+        }}
+      />
 
-          <h1 className="text-h2 mt-8 text-balance text-ink">
-            {copy.heading[locale]}
-          </h1>
-          <p className="mt-4 max-w-2xl text-ink/80">{copy.lead[locale]}</p>
-          <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
-            {copy.note[locale]}
-          </p>
-          <p className="mt-6 text-sm text-muted-foreground">
-            <span className="numeric font-semibold text-ink">
-              {entries.length}
-            </span>{" "}
-            {copy.count[locale]}
-          </p>
+      <section className="section-y bg-sand">
 
-          <div className="mt-6 overflow-x-auto rounded-2xl border border-border bg-card">
-            <table className="w-full min-w-[40rem] text-sm">
-              <thead>
-                <tr className="border-b border-border text-start text-muted-foreground">
-                  <th scope="col" className="px-4 py-3 text-start font-medium">
-                    {copy.colPhoto[locale]}
-                  </th>
-                  <th scope="col" className="px-4 py-3 text-start font-medium">
-                    {copy.colAuthor[locale]}
-                  </th>
-                  <th scope="col" className="px-4 py-3 text-start font-medium">
-                    {copy.colLicence[locale]}
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {entries.map((entry) => (
-                  <tr
-                    key={entry.src}
-                    className="border-b border-border last:border-0 align-top"
-                  >
-                    <td className="px-4 py-3">
-                      <a
-                        href={entry.credit.page}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-start gap-1.5 font-medium text-ink underline-offset-4 hover:text-palm hover:underline"
-                        title={copy.viewOriginal[locale]}
-                      >
-                        {entry.subject}
-                        <ExternalLinkIcon
-                          aria-hidden
-                          className="mt-0.5 size-3 shrink-0 text-muted-foreground"
-                        />
-                      </a>
-                    </td>
-                    <td className="px-4 py-3 text-ink/80">
-                      {entry.credit.author}
-                    </td>
-                    <td className="px-4 py-3">
-                      {entry.credit.licenseUrl ? (
-                        <a
-                          href={entry.credit.licenseUrl}
-                          target="_blank"
-                          rel="noopener noreferrer license"
-                          className="text-palm underline-offset-4 hover:underline"
-                        >
-                          {entry.credit.license}
-                        </a>
-                      ) : (
-                        <span className="text-ink/80">
-                          {entry.credit.license}
-                        </span>
-                      )}
-                    </td>
+        <div className="site-container">
+          <div className="mx-auto max-w-4xl">
+            <Link
+              href={href(locale, "home")}
+              className="inline-flex items-center gap-1.5 text-sm font-medium text-palm transition-colors hover:text-palm-deep"
+            >
+              <ArrowLeftIcon aria-hidden className="size-4 rtl:-scale-x-100" />
+              {copy.back[locale]}
+            </Link>
+
+            <h1 className="text-h2 mt-8 text-balance text-ink">
+              {copy.heading[locale]}
+            </h1>
+            <p className="mt-4 max-w-2xl text-ink/80">{copy.lead[locale]}</p>
+            <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
+              {copy.note[locale]}
+            </p>
+            <p className="mt-6 text-sm text-muted-foreground">
+              <span className="numeric font-semibold text-ink">
+                {entries.length}
+              </span>{" "}
+              {copy.count[locale]}
+            </p>
+
+            <div className="mt-6 overflow-x-auto rounded-2xl border border-border bg-card">
+              <table className="w-full min-w-[40rem] text-sm">
+                <thead>
+                  <tr className="border-b border-border text-start text-muted-foreground">
+                    <th scope="col" className="px-4 py-3 text-start font-medium">
+                      {copy.colPhoto[locale]}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-start font-medium">
+                      {copy.colAuthor[locale]}
+                    </th>
+                    <th scope="col" className="px-4 py-3 text-start font-medium">
+                      {copy.colLicence[locale]}
+                    </th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {entries.map((entry) => (
+                    <tr
+                      key={entry.src}
+                      className="border-b border-border last:border-0 align-top"
+                    >
+                      <td className="px-4 py-3">
+                        <a
+                          href={entry.credit.page}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-start gap-1.5 font-medium text-ink underline-offset-4 hover:text-palm hover:underline"
+                          title={copy.viewOriginal[locale]}
+                        >
+                          {entry.subject}
+                          <ExternalLinkIcon
+                            aria-hidden
+                            className="mt-0.5 size-3 shrink-0 text-muted-foreground"
+                          />
+                        </a>
+                      </td>
+                      <td className="px-4 py-3 text-ink/80">
+                        {entry.credit.author}
+                      </td>
+                      <td className="px-4 py-3">
+                        {entry.credit.licenseUrl ? (
+                          <a
+                            href={entry.credit.licenseUrl}
+                            target="_blank"
+                            rel="noopener noreferrer license"
+                            className="text-palm underline-offset-4 hover:underline"
+                          >
+                            {entry.credit.license}
+                          </a>
+                        ) : (
+                          <span className="text-ink/80">
+                            {entry.credit.license}
+                          </span>
+                        )}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
         </div>
-      </div>
-      <HeroQuote locale={locale} />
-    </section>
+        <HeroQuote locale={locale} />
+      </section>
+    </>
   );
 }
