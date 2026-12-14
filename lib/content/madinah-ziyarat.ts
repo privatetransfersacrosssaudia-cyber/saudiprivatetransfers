@@ -408,7 +408,7 @@ export const madinahZiyarat = {
       },
     },
     {
-      question: { en: "Do you provide a guide?", ar: "هل توفّرون مرشدًا؟" },
+      question: { en: "Does the driver act as a guide in Madinah?", ar: "هل يعمل السائق مرشدًا في المدينة المنورة؟" },
       answer: {
         en: "No. We arrange road transport and the driver is a driver — we are not a religious authority, a guide, a tour operator or a pilgrimage organiser. Questions about what a place means or what to recite belong to a scholar or your group organiser.",
         ar: "لا. نحن نرتّب النقل البري والسائق سائق — ولسنا مرجعًا دينيًا ولا مرشدًا ولا منظّم جولات ولا منظّم حج وعمرة. وأسئلة دلالة الموضع وما يُقال مردّها إلى عالم أو إلى منظّم مجموعتك.",

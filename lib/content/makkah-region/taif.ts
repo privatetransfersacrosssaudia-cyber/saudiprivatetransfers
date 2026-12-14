@@ -245,7 +245,7 @@ export const taif: TaifContent = {
       },
     },
     {
-      question: { en: "Can you take us up to Al Hada or Al Shafa?", ar: "هل توصلوننا إلى الهدا أو الشفا؟" },
+      question: { en: "Can we add Al Hada or Al Shafa to a Taif transfer?", ar: "هل يمكن إضافة الهدا أو الشفا إلى رحلة في الطائف؟" },
       answer: {
         en: "Yes — give us the address there. Both are reached by mountain roads, so the last climb is part of the quotation.",
         ar: "نعم، زوّدنا بالعنوان هناك. فكلاهما يُوصل إليه بطرق جبلية، ويدخل الصعود الأخير في عرض السعر.",

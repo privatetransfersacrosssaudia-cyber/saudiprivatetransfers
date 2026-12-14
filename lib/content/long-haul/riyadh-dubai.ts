@@ -362,8 +362,8 @@ export const riyadhToDubai: LongHaulPage = {
     },
     {
       question: {
-        en: "Which border crossing do you use?",
-        ar: "أي منفذ حدودي تستخدمون؟",
+        en: "Which border crossing does the Riyadh to Dubai route use?",
+        ar: "أي منفذ حدودي يسلكه مسار الرياض إلى دبي؟",
       },
       answer: {
         en: "Al Batha on the Saudi side and Ghuwaifat on the Emirati side. It is the only land crossing between Saudi Arabia and the UAE, so this is a statement of fact rather than a preference — there is no second gate to choose, and anyone offering you a faster alternative route by road is describing something that does not exist.",
@@ -372,8 +372,8 @@ export const riyadhToDubai: LongHaulPage = {
     },
     {
       question: {
-        en: "How long does it take to get through the border?",
-        ar: "كم يستغرق اجتياز المعبر؟",
+        en: "How long does the border take on the Dubai run?",
+        ar: "كم تستغرق إجراءات الحدود في رحلة دبي؟",
       },
       answer: {
         en: "We do not publish a figure, because it is not ours to promise. Processing at Al Batha depends on the day, the season, how busy the post is, and the vehicle and nationalities travelling. We plan the driving either side of it and we hold the car and driver throughout; the post itself belongs to the authorities on both sides, and they are the place to ask.",

@@ -520,8 +520,8 @@ export const crossBorder = {
     },
     {
       question: {
-        en: "We are a party of nine. One vehicle?",
-        ar: "نحن تسعة أشخاص. مركبة واحدة؟",
+        en: "We are a party of nine crossing together. One vehicle?",
+        ar: "نحن تسعة أشخاص نعبر معًا. مركبة واحدة؟",
       },
       answer: {
         en: "Nine is beyond a single vehicle's bracket here, so it is arranged as more than one car travelling together, subject to availability and to both vehicles suiting the crossing. Put the full number in the enquiry so the quotation covers all of you.",

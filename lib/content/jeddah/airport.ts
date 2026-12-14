@@ -410,8 +410,8 @@ export const jeddahAirport: JeddahAirportContent = {
   faqs: [
     {
       question: {
-        en: "How will I find you when I land?",
-        ar: "كيف أجدكم عند هبوطي؟",
+        en: "How will I find you at King Abdulaziz International?",
+        ar: "كيف أجدكم في مطار الملك عبدالعزيز الدولي؟",
       },
       answer: {
         en: "You are met inside the terminal, and the terminal and meeting arrangement are confirmed to you in writing before the day rather than in a message on the morning. That advance confirmation is the part worth having: at an airport this size, “meet you at arrivals” is not specific enough to be useful.",
@@ -420,8 +420,8 @@ export const jeddahAirport: JeddahAirportContent = {
     },
     {
       question: {
-        en: "Which terminal does my flight use?",
-        ar: "أي صالة تستخدمها رحلتي؟",
+        en: "Which terminal does my flight use at King Abdulaziz International?",
+        ar: "أي صالة تستخدمها رحلتي في مطار الملك عبدالعزيز الدولي؟",
       },
       answer: {
         en: "We confirm it from your flight number, and your airline's confirmation or app will say the same. We publish no terminal chart on purpose: published references to this airport contradict each other on how many terminals are in use and what they are called, and we could not read the airport's own site to settle it — every official route we tried refused the request. Your flight is the one source that cannot be out of date.",
@@ -450,8 +450,8 @@ export const jeddahAirport: JeddahAirportContent = {
     },
     {
       question: {
-        en: "How early should I leave for my flight home?",
-        ar: "متى ينبغي أن أنطلق لرحلة عودتي؟",
+        en: "How early should I leave Jeddah for my flight home?",
+        ar: "متى ينبغي أن أنطلق من جدة لرحلة عودتي؟",
       },
       answer: {
         en: "Ask your airline how early you need to be at the desk, then tell us that time and we build the journey backwards from it. We will not invent a check-in rule: no airport source we could read states one, and the airline's requirement is the one that counts. What we do handle is the drive — and if you are coming from Makkah or Madinah rather than Jeddah, that is the long leg and it drives the whole timing.",

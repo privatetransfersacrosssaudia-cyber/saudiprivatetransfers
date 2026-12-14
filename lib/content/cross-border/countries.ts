@@ -360,14 +360,14 @@ export const uae: CountryPage = {
       },
     },
     {
-      question: { en: "Does the same driver take us the whole way?", ar: "هل يقودنا السائق نفسه طوال الطريق؟" },
+      question: { en: "Does the same driver take us the whole way to the UAE?", ar: "هل يقودنا السائق نفسه طوال الطريق إلى الإمارات؟" },
       answer: {
         en: "Sometimes, and it depends on the route and what is arranged for it rather than on preference. Some journeys run on one vehicle throughout; on others the journey changes hands after the border. The quotation says which applies to yours before you accept it.",
         ar: "أحيانًا، ويعتمد ذلك على المسار وما رُتّب له لا على الرغبة. فبعض الرحلات تمضي بمركبة واحدة طوال الطريق؛ وفي غيرها تنتقل الرحلة إلى يد أخرى بعد الحدود. ويذكر عرض السعر ما ينطبق على رحلتك قبل قبولك له.",
       },
     },
     {
-      question: { en: "How long does the border take?", ar: "كم تستغرق إجراءات الحدود؟" },
+      question: { en: "How long does the UAE border take?", ar: "كم تستغرق إجراءات الحدود الإماراتية؟" },
       answer: {
         en: "We do not publish a figure, because it is not ours to promise. Processing at Al Batha depends on the day, the season and how busy the post is. We plan the driving either side of it; the post itself belongs to the authorities.",
         ar: "لا ننشر رقمًا، لأن ذلك ليس لنا أن نعد به. فالإجراءات في البطحاء تعتمد على اليوم والموسم وازدحام المنفذ. نحن نخطّط القيادة على جانبيه؛ أما المنفذ نفسه فللجهات الرسمية.",
@@ -937,7 +937,7 @@ export const qatar: CountryPage = {
       },
     },
     {
-      question: { en: "What documents will we need?", ar: "ما الوثائق التي سنحتاجها؟" },
+      question: { en: "What documents will we need for Qatar?", ar: "ما الوثائق التي سنحتاجها لقطر؟" },
       answer: {
         en: "That depends on your nationality and the rules in force when you travel, and it is not something we advise on. Check with the official immigration and border authorities of both countries before the date.",
         ar: "يعتمد ذلك على جنسيتك والأنظمة السارية وقت سفرك، وليس ممّا نفتي فيه. فتحقّق لدى جهات الجوازات والحدود الرسمية في البلدين قبل الموعد.",
@@ -1212,7 +1212,7 @@ export const kuwait: CountryPage = {
   },
   faqs: [
     {
-      question: { en: "Which border crossing will we use?", ar: "أي معبر سنسلك؟" },
+      question: { en: "Which border crossing will we use into Kuwait?", ar: "أي معبر سنسلك إلى الكويت؟" },
       answer: {
         en: "Whichever suits the route. Khafji on the coast is usually the line from the Eastern Province cities; Ar-Ruqi inland often works better from Riyadh and the north. We plan it around your pickup and destination and tell you which the quotation is based on.",
         ar: "ما يناسب المسار. فالخفجي الساحلي هو الخط المعتاد من مدن المنطقة الشرقية؛ والرقعي الداخلي أنسب غالبًا من الرياض والشمال. ونخطّط ذلك حول موضع استقبالك ووجهتك ونخبرك على أيّهما بُني عرض السعر.",
@@ -1513,7 +1513,7 @@ export const oman: CountryPage = {
       },
     },
     {
-      question: { en: "What documents do we need?", ar: "ما الوثائق التي نحتاجها؟" },
+      question: { en: "What documents do we need for Oman?", ar: "ما الوثائق التي نحتاجها لعُمان؟" },
       answer: {
         en: "That depends on your nationality, your documents and the route — and if you travel via the Emirates, on that country's requirements as well. Check with the official authorities for each country you will enter. We do not advise on entry rules.",
         ar: "يعتمد على جنسيتك ووثائقك والمسار — وإن سافرت عبر الإمارات فعلى متطلبات ذلك البلد أيضًا. فتحقّق لدى الجهات الرسمية لكل بلد ستدخله. ونحن لا نفتي في أنظمة الدخول.",

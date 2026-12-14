@@ -381,8 +381,8 @@ export const dammamToKuwait: DammamKuwaitPage = {
     },
     {
       question: {
-        en: "Can you collect us at King Fahd International Airport and drive straight on?",
-        ar: "هل تستقبلوننا في مطار الملك فهد الدولي وتواصلون مباشرة؟",
+        en: "Can you collect us at King Fahd International Airport and drive straight on to Kuwait?",
+        ar: "هل تستقبلوننا في مطار الملك فهد الدولي وتواصلون مباشرة إلى الكويت؟",
       },
       answer: {
         en: "Yes, and a pickup at the airport is priced the same as one in the city. Give the flight number rather than a clock time and the car is set against the arrival, so a delay moves the pickup instead of wasting it.",

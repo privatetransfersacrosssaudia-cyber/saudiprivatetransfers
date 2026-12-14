@@ -444,7 +444,7 @@ export const makkahZiyarat = {
       },
     },
     {
-      question: { en: "Can you collect us from our hotel?", ar: "هل تستقبلوننا من فندقنا؟" },
+      question: { en: "Can you collect us from our hotel in Makkah?", ar: "هل تستقبلوننا من فندقنا في مكة؟" },
       answer: {
         en: "Yes, and that is how most of these journeys start. Send the hotel name with its address rather than the brand alone — several Makkah hotels share a name. Where a car may wait is set by the property, so the pickup point is confirmed in writing for your booking rather than promised here.",
         ar: "نعم، وهكذا تبدأ معظم هذه الرحلات. أرسل اسم الفندق مع عنوانه لا العلامة التجارية وحدها — فعدة فنادق في مكة تتشارك الاسم. وموضع انتظار السيارة تحدده المنشأة، فتُؤكَّد نقطة الاستقبال كتابةً لحجزك لا تُوعَد هنا.",

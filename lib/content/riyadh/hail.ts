@@ -415,8 +415,8 @@ export const riyadhToHail: RoutePageContent = {
     },
     {
       question: {
-        en: "Can I go up and come back the same day?",
-        ar: "هل يمكنني الذهاب والعودة في اليوم نفسه؟",
+        en: "Can I go up to Hail and come back the same day?",
+        ar: "هل يمكنني الذهاب إلى حائل والعودة في اليوم نفسه؟",
       },
       answer: {
         en: "We will arrange it if that is what you need, but it is twelve hours of driving and we would rather say so than let you find out. Where a day cannot safely be driven by one person we price a second driver in rather than quietly arranging a longer shift. Most parties on this route either stay the night or fly one direction.",

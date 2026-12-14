@@ -10,6 +10,7 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "qa": "node scripts/qa-crawl.mjs",
+    "faq:duplicates": "node scripts/faq-duplicates.mjs",
     "crm:verify": "node scripts/crm-verify.mjs",
     "cf:build": "opennextjs-cloudflare build",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",

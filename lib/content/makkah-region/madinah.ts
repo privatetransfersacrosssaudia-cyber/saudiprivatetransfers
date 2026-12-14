@@ -552,8 +552,8 @@ export const makkahMadinah = {
     },
     {
       question: {
-        en: "Can a non-Muslim travel with us on this route?",
-        ar: "هل يمكن لغير المسلم السفر معنا على هذا المسار؟",
+        en: "Can a non-Muslim travel from Makkah to Madinah?",
+        ar: "هل يمكن لغير المسلم السفر من مكة إلى المدينة المنورة؟",
       },
       answer: {
         en: "Not into Makkah. Entry is restricted to Muslims and enforced at a checkpoint on the road in; we will not carry a passenger who is not permitted to enter on the travel date. Tell us at the enquiry stage and we will quote something that works instead, such as Madinah to Jeddah. The leg between Madinah and places outside the Makkah boundary is a different question and we will answer it honestly for your specific journey.",

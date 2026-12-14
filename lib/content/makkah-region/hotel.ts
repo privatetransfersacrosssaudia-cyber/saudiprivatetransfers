@@ -252,8 +252,8 @@ export const makkahHotel = {
   faqs: [
     {
       question: {
-        en: "Will the car take us right to the hotel door?",
-        ar: "هل تصل السيارة إلى باب الفندق مباشرة؟",
+        en: "Can the car reach hotels inside the central area?",
+        ar: "هل تصل السيارة إلى الفنادق داخل المنطقة المركزية؟",
       },
       answer: {
         en: "Sometimes, and it depends on the hotel and on the access restrictions in force that day. Some hotels can be reached at their entrance; others are reached on foot from the nearest point vehicles are permitted. We confirm which applies when the journey is arranged rather than promising the door in advance.",

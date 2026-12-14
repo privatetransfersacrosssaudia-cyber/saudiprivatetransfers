@@ -273,8 +273,8 @@ export const jeddahHub: JeddahHubContent = {
   faqs: [
     {
       question: {
-        en: "Can you take me from Jeddah airport to a hotel in Makkah?",
-        ar: "هل يمكنكم نقلي من مطار جدة إلى فندق في مكة المكرمة؟",
+        en: "Does a Jeddah arrival connect straight through to Makkah?",
+        ar: "هل يتصل الوصول إلى جدة مباشرة بمكة؟",
       },
       answer: {
         en: "Yes — it is the most common journey people ask us for in Jeddah, about 80 to 100 km and an hour to an hour and a half. Give us the flight number and the hotel, and the pickup is set from the flight so a delay does not leave you without a vehicle. Please read the notice about entry to Makkah first: it is restricted to Muslims under Saudi law and enforced at checkpoints on the road. Our Jeddah to Makkah page covers the journey in full, including hotel drop-off near the Haram.",
@@ -303,8 +303,8 @@ export const jeddahHub: JeddahHubContent = {
     },
     {
       question: {
-        en: "Is the Haramain train better than driving to Makkah or Madinah?",
-        ar: "هل قطار الحرمين أفضل من السيارة إلى مكة أو المدينة؟",
+        en: "Is the Haramain train better than driving out of Jeddah?",
+        ar: "هل قطار الحرمين أفضل من السيارة انطلاقًا من جدة؟",
       },
       answer: {
         en: "Often, yes — and Jeddah is the one city where we will say that without hesitating. The Haramain line reaches both holy cities and one of its stations is inside King Abdulaziz airport, so for one or two people travelling light it is hard to beat. The car wins for families, for real luggage, for an address away from a station, for a late arrival, and for anyone who would rather not change mode after a flight. We arrange the road journey and sell no rail tickets, so there is nothing in this for us either way. Check schedules and fares with the operator; we publish neither.",
@@ -313,8 +313,8 @@ export const jeddahHub: JeddahHubContent = {
     },
     {
       question: {
-        en: "How long does the drive from Jeddah to Makkah actually take?",
-        ar: "كم تستغرق الرحلة من جدة إلى مكة فعلًا؟",
+        en: "Is the published Jeddah to Makkah drive time realistic?",
+        ar: "هل زمن الرحلة المنشور بين جدة ومكة واقعي؟",
       },
       answer: {
         en: "An hour to an hour and a half for 80 to 100 km — roughly 80 km from central Jeddah and closer to 100 km from the airport, which lies north of the city. The spread is why we give a range rather than a number. Add the checkpoint and the traffic around the Haram at prayer times and the upper end is the realistic figure. These are estimates from public route data, not a guaranteed arrival time.",

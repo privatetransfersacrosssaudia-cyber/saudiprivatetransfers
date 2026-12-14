@@ -430,8 +430,8 @@ export const jeddahMadinah = {
     },
     {
       question: {
-        en: "Can a non-Muslim travel on this route?",
-        ar: "هل يمكن لغير المسلم السفر على هذا المسار؟",
+        en: "Can a non-Muslim travel from Jeddah to Madinah?",
+        ar: "هل يمكن لغير المسلم السفر من جدة إلى المدينة المنورة؟",
       },
       answer: {
         en: "Madinah does not carry the entry restriction that applies to Makkah, though the area immediately around the Prophet's Mosque is treated differently from the rest of the city. This road does not pass through Makkah. We arrange road transport and do not give immigration or religious advice, and we are not an official Hajj or Umrah operator — tell us the journey you need and we will answer honestly for that specific journey.",

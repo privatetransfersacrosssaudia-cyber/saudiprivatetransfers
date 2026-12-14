@@ -289,7 +289,7 @@ export const dammam: DammamContent = {
       },
     },
     {
-      question: { en: "What does a car from Dammam to Bahrain cost?", ar: "كم تكلّف سيارة من الدمام إلى البحرين؟" },
+      question: { en: "What does a car to Bahrain cost from Dammam, Al Khobar or Dhahran?", ar: "كم تكلّف سيارة إلى البحرين من الدمام أو الخبر أو الظهران؟" },
       answer: {
         en: "From 500 SAR for a sedan and from 600 SAR for a full-size SUV, per vehicle and one way — about eighty kilometres and an hour of driving, plus the border. The journey can continue to an address in Bahrain or end at the crossing, and the two are quoted differently. Our Dammam to Bahrain page sets the route out in full. Visas and border formalities are yours to arrange.",
         ar: "من 500 ريال للسيدان ومن 600 ريال للدفعة الكبيرة، للمركبة وللاتجاه الواحد — نحو ثمانين كيلومترًا وساعة قيادة، إضافة إلى المعبر. ويمكن أن تمضي الرحلة إلى عنوان في البحرين أو تنتهي عند المعبر، ولكلّ تسعيره. وتبسط صفحة الدمام إلى البحرين المسار كاملًا. والتأشيرات وإجراءات الحدود مسؤوليتك.",

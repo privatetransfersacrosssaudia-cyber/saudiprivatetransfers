@@ -294,8 +294,8 @@ export const dammamToBahrain: DammamBahrainPage = {
     },
     {
       question: {
-        en: "Can you collect me from King Fahd International Airport?",
-        ar: "هل يمكن استقبالي من مطار الملك فهد الدولي؟",
+        en: "Can you collect me from King Fahd International Airport and drive to Bahrain?",
+        ar: "هل يمكن استقبالي من مطار الملك فهد الدولي والتوجه إلى البحرين؟",
       },
       answer: {
         en: "Yes, and it costs the same as a pickup in Dammam itself — the airport is not priced separately on this route. Give the flight number when you ask so the car is matched to the arrival rather than to a clock time.",
@@ -324,8 +324,8 @@ export const dammamToBahrain: DammamBahrainPage = {
     },
     {
       question: {
-        en: "Can you take me back the same day?",
-        ar: "هل يمكن إرجاعي في اليوم نفسه؟",
+        en: "Can you bring me back from Bahrain the same day?",
+        ar: "هل يمكن إرجاعي من البحرين في اليوم نفسه؟",
       },
       answer: {
         en: "Yes — the route is short enough that a day trip is ordinary rather than ambitious. Tell us roughly when you want to return and it is quoted as two one-way journeys, each priced on its own, so you can see what each leg costs. Whether the driver waits with you or returns and collects you later is your choice and it changes the price, so it is settled before you book.",

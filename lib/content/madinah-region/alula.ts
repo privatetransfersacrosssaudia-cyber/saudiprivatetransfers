@@ -228,7 +228,7 @@ export const alula: AlUlaContent = {
       },
     },
     {
-      question: { en: "Can I drive from Riyadh to AlUla instead?", ar: "هل يمكن السفر من الرياض إلى العلا برًّا؟" },
+      question: { en: "How far is AlUla from Riyadh by road?", ar: "كم تبعد العلا عن الرياض برًّا؟" },
       answer: {
         en: "Yes, though it is around 1,050 km — our Riyadh to AlUla page explains when the drive makes sense and when flying is the better answer.",
         ar: "نعم، لكنها نحو 1,050 كم، وتشرح صفحة الرياض إلى العلا لدينا متى تكون القيادة مناسبة ومتى يكون الطيران الخيار الأفضل.",

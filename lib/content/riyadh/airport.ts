@@ -440,8 +440,8 @@ export const riyadhAirport: AirportPageContent = {
   faqs: [
     {
       question: {
-        en: "How will I find you when I arrive?",
-        ar: "كيف أجدكم عند وصولي؟",
+        en: "How will I find you at King Khalid International?",
+        ar: "كيف أجدكم في مطار الملك خالد الدولي؟",
       },
       answer: {
         en: "You are met inside the terminal, and you get the terminal and the meeting arrangement in writing before the day rather than a message on the morning. That is the part worth confirming in advance: at an airport with five main terminals, “meet you at arrivals” is not specific enough to be useful.",
@@ -480,8 +480,8 @@ export const riyadhAirport: AirportPageContent = {
     },
     {
       question: {
-        en: "How early should I leave for a departing flight?",
-        ar: "متى ينبغي أن أنطلق لرحلة مغادرة؟",
+        en: "How early should I leave Riyadh for a departing flight?",
+        ar: "متى ينبغي أن أنطلق من الرياض لرحلة مغادرة؟",
       },
       answer: {
         en: "Ask your airline how early you need to be at the desk, then tell us that time and we build the journey backwards from it. We will not invent a check-in rule: no airport source we could read states one, and the airline's requirement is the one that counts. What we do take care of is the drive — the published thirty-minute figure is a clear-road best case, and the quoted pickup allows for the traffic that is actually there at the hour you are flying.",

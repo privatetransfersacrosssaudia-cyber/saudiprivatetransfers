@@ -265,8 +265,8 @@ export const madinahHotel = {
     },
     {
       question: {
-        en: "How do we get a quotation?",
-        ar: "كيف نحصل على عرض سعر؟",
+        en: "How do we get a price for a hotel journey?",
+        ar: "كيف نحصل على سعر لرحلة من الفندق؟",
       },
       answer: {
         en: "Send the hotel name, where you are coming from, the date and time, and how many passengers and suitcases. You receive a written quotation for that journey, and nothing is confirmed until you accept it — the form sends an enquiry, not a booking.",

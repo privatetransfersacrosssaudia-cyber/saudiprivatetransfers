@@ -646,8 +646,8 @@ export const jeddahMakkah: JeddahMakkahContent = {
     },
     {
       question: {
-        en: "Do you arrange Umrah permits or packages?",
-        ar: "هل تُصدرون تصاريح العمرة أو تقدّمون برامج؟",
+        en: "Can you book our Umrah permit along with the car?",
+        ar: "هل تحجزون تصريح العمرة مع السيارة؟",
       },
       answer: {
         en: "No. We arrange road transport only and are not an official Hajj or Umrah operator, so we do not issue visas or permits and we do not sell packages. Umrah permits are issued through the Nusuk platform.",

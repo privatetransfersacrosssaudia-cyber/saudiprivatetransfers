@@ -692,8 +692,8 @@ export const bahrainGuide: BorderGuide = {
     },
     {
       question: {
-        en: "Can you drive us across to Bahrain?",
-        ar: "هل يمكنكم نقلنا إلى البحرين؟",
+        en: "Do you arrange the journey across the causeway yourselves?",
+        ar: "هل ترتّبون الرحلة عبر الجسر بأنفسكم؟",
       },
       answer: {
         en: "Yes. Pickup can be from anywhere in the Kingdom and the journey can carry on across the causeway to an address in Bahrain. Whether the same driver and vehicle make the whole trip, or the journey changes hands after the border, depends on the route and is confirmed in the written quotation. Your documents and your admission to Bahrain remain yours to arrange — a booking with us is not permission to enter.",

@@ -442,8 +442,8 @@ export const madinahAirport = {
     },
     {
       question: {
-        en: "Which terminal will my flight use?",
-        ar: "أي صالة ستستخدمها رحلتي؟",
+        en: "Which terminal will my flight use at Prince Mohammad bin Abdulaziz?",
+        ar: "أي صالة ستستخدمها رحلتي في مطار الأمير محمد بن عبدالعزيز؟",
       },
       answer: {
         en: "We confirm it for your flight in writing before the day, and your airline's confirmation will say the same. We publish no terminal chart on purpose: the authoritative Saudi reference for this airport does not describe how its passenger terminals are divided, and the sources that do describe it contradict one another. Copying one of them would make us confidently wrong.",

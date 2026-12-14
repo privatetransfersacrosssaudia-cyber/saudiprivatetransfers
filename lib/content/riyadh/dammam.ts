@@ -318,8 +318,8 @@ export const riyadhToDammam: RoutePageContent = {
     },
     {
       question: {
-        en: "Can the driver wait and take me back the same day?",
-        ar: "هل ينتظر السائق ويعيدني من الدمام في اليوم نفسه؟",
+        en: "Can the driver wait in Dammam and bring me back the same day?",
+        ar: "هل ينتظر السائق في الدمام ويعيدني في اليوم نفسه؟",
       },
       answer: {
         en: "Yes. That is arranged as a day booking rather than two separate transfers. Tell us roughly how many hours you expect to need at the destination and the waiting time is included in the quoted price.",

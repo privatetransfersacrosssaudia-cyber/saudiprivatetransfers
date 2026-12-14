@@ -308,14 +308,14 @@ export const makkah: MakkahContent = {
       },
     },
     {
-      question: { en: "How far is Makkah train station from the Haram?", ar: "كم تبعد محطة قطار مكة عن الحرم؟" },
+      question: { en: "Can you meet us off the Haramain train in Makkah?", ar: "هل تستقبلوننا عند وصول قطار الحرمين في مكة؟" },
       answer: {
         en: "About 3 km. The station is in al-Rusaifa, and the last stretch to a hotel is by road; tell us the train and the hotel and we quote that leg.",
         ar: "نحو 3 كم. فالمحطة في حي الرصيفة، والمسافة الأخيرة إلى الفندق برًّا. أخبرنا بالقطار والفندق ونُسعّر هذه المرحلة.",
       },
     },
     {
-      question: { en: "Will the car take us to our hotel door?", ar: "هل توصلنا السيارة إلى باب الفندق؟" },
+      question: { en: "Where will the driver drop us in Makkah?", ar: "أين يُنزلنا السائق في مكة؟" },
       answer: {
         en: "It depends on the hotel. Some allow vehicles to their entrance; others are reached on foot from the nearest permitted vehicle point. It is confirmed when the journey is arranged, for return pickups too.",
         ar: "يعتمد ذلك على الفندق. فبعضها يسمح بوصول المركبات إلى مدخله، وأخرى يُوصَل إليها مشيًا من أقرب نقطة مسموح بها للمركبات، ويُؤكَّد ذلك عند ترتيب الرحلة، وكذلك في رحلات العودة.",

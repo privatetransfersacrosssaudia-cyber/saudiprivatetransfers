@@ -401,8 +401,8 @@ export const riyadhToMadinah: RoutePageContent = {
     },
     {
       question: {
-        en: "Can non-Muslims travel with you to Madinah?",
-        ar: "هل يمكن لغير المسلمين السفر معكم إلى المدينة المنورة؟",
+        en: "Can non-Muslims travel from Riyadh to Madinah?",
+        ar: "هل يمكن لغير المسلمين السفر من الرياض إلى المدينة المنورة؟",
       },
       answer: {
         en: "Visit Saudi says Madinah welcomes visitors from around the world, and that access to certain sacred areas, including Al Masjid an Nabawi, is restricted to Muslims. This is not the same rule that applies to Makkah, where entry to the city itself is restricted. Check current official guidance for your dates, and tell us your destination address so we can say plainly what we can and cannot drive you to.",

@@ -408,8 +408,8 @@ export const riyadhToMakkah: RoutePageContent = {
     },
     {
       question: {
-        en: "Can non-Muslims travel with you to Makkah?",
-        ar: "هل يمكن لغير المسلمين السفر معكم إلى مكة؟",
+        en: "Can non-Muslims travel from Riyadh to Makkah?",
+        ar: "هل يمكن لغير المسلمين السفر من الرياض إلى مكة؟",
       },
       answer: {
         en: "No. Entry to Makkah is restricted to Muslims, and we accept journeys into the city only for passengers who may legally enter on the travel date. We can still arrange road journeys elsewhere in the region — Jeddah, Taif and the coast — and we will say which part of a plan we can and cannot carry before quoting.",
