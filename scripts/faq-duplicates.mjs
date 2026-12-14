@@ -6,6 +6,7 @@
  *   node scripts/faq-duplicates.mjs            # English, default thresholds
  *   node scripts/faq-duplicates.mjs --locale ar
  *   node scripts/faq-duplicates.mjs --jaccard 0.8 --trigram 0.8 --only-duplicates
+ *   node scripts/faq-duplicates.mjs --base https://example.com --delay 250
  *
  * Reads every URL in the sitemap, pulls the FAQPage out of each page's
  * JSON-LD, and compares the questions pairwise. It needs a running server
@@ -66,6 +67,7 @@ const BASE = flag("base", "http://localhost:3159").replace(/\/$/, "");
 const LOCALE = flag("locale", "en");
 const JACCARD = Number(flag("jaccard", 0.6));
 const TRIGRAM = Number(flag("trigram", 0.6));
+const DELAY = Number(flag("delay", 0));
 const ONLY_DUPES = has("only-duplicates");
 const FAIL_ON_EXACT = has("fail-on-exact");
 
@@ -178,16 +180,49 @@ const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)]
   .map((m) => new URL(m[1]).pathname)
   .filter((p) => p.startsWith(`/${LOCALE}/`));
 
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/**
+ * Fetch one page, retrying a failure three times with a widening pause.
+ *
+ * A non-200 matters as much as a thrown error: an error page parses fine and
+ * simply has no FAQPage in it, so without this check an unreachable page is
+ * indistinguishable from a page that correctly has no FAQ, and the run quietly
+ * undercounts. Against production that is not hypothetical — enough requests
+ * in a row get throttled, and a different handful fails on each run.
+ */
+const fetchPage = async (p) => {
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (attempt > 0) await sleep(1000 * attempt);
+    try {
+      const res = await fetch(BASE + p);
+      if (res.ok) return { html: await res.text() };
+      if (res.status >= 400 && res.status < 500 && res.status !== 408 && res.status !== 429) {
+        return { error: `HTTP ${res.status}` };
+      }
+    } catch (error) {
+      if (attempt === 2) return { error: error.message };
+    }
+  }
+  return { error: "unreachable after 3 attempts" };
+};
+
 const items = [];
+const unreachable = [];
 for (const p of paths) {
-  const html = await (await fetch(BASE + p)).text();
+  if (DELAY) await sleep(DELAY);
+  const { html, error } = await fetchPage(p);
+  if (error) {
+    unreachable.push(`${p} (${error})`);
+    continue;
+  }
   const block = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/.exec(html);
   if (!block) continue;
   let graph;
   try {
     graph = JSON.parse(block[1])["@graph"] ?? [];
   } catch {
-    console.error(`unparseable JSON-LD on ${p}`);
+    unreachable.push(`${p} (unparseable JSON-LD)`);
     continue;
   }
   const faq = graph.find((n) => n["@type"] === "FAQPage");
@@ -231,7 +266,8 @@ for (const h of hits) {
 }
 
 console.log(
-  `\n${LOCALE}: ${items.length} questions across ${paths.length} pages; ` +
+  `\n${LOCALE}: ${items.length} questions across ${paths.length - unreachable.length} ` +
+    `of ${paths.length} pages; ` +
     `${hits.length} pair(s) at jaccard>=${JACCARD} or trigram>=${TRIGRAM}`
 );
 console.log(
@@ -239,6 +275,18 @@ console.log(
     `${mirror} mirrored route pair(s)`
 );
 console.log(`${exact} byte-identical pair(s)`);
+
+if (unreachable.length) {
+  // Loud, and fatal: a run that missed pages has not checked them, and the
+  // counts above are a floor rather than a total. Silence here once made a
+  // throttled production run look like 23 questions had gone missing.
+  console.error(
+    `\n${unreachable.length} page(s) could not be read, so this run is incomplete:`
+  );
+  for (const u of unreachable) console.error(`  ${u}`);
+  console.error(`Re-run with --delay 250 if the host is throttling.`);
+  process.exit(2);
+}
 
 if (FAIL_ON_EXACT && exact > 0) {
   console.error(`\n${exact} identical question(s) on more than one page.`);
