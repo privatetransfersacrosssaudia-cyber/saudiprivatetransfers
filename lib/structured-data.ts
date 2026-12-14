@@ -109,7 +109,7 @@ export function breadcrumbJsonLd(locale: Locale, crumbs: Crumb[]) {
 export function faqJsonLd(
   locale: Locale,
   routeKey: RouteKey,
-  entries: { question: string; answer: string }[]
+  entries: { question: string; answer: string }[],
 ) {
   return {
     "@type": "FAQPage",
@@ -170,7 +170,7 @@ export function homepageJsonLd(locale: Locale, title: string) {
         faqs.map((faq) => ({
           question: faq.question[locale],
           answer: faq.answer[locale],
-        }))
+        })),
       ),
     ],
   };
@@ -276,6 +276,67 @@ export function clusterPageJsonLd({
       },
       ...(faqEntries.length ? [faqJsonLd(locale, routeKey, faqEntries)] : []),
       ...(extraGraph ?? []),
+    ],
+  };
+}
+
+/**
+ * Structured data for a standing page that is not a journey: About, Contact,
+ * the privacy policy and their like.
+ *
+ * These pages were emitting no JSON-LD at all, which meant the Organization
+ * node — and with it `sameAs`, the telephone and the contact points — was
+ * missing from exactly the pages a search engine looks at hardest when it is
+ * deciding who runs a site.
+ *
+ * Deliberately narrower than `clusterPageJsonLd`:
+ *
+ * - **No Service node.** That one describes a bookable transfer. A privacy
+ *   policy is not a bookable transfer, and attaching the catalogue to one
+ *   would assert something false in machine-readable form.
+ * - **No BreadcrumbList.** The rule on `breadcrumbJsonLd` is that the markup
+ *   mirrors a visible trail, and none of these pages renders one. Emitting a
+ *   trail that a reader cannot see is the sort of mismatch that gets
+ *   structured data ignored.
+ *
+ * `pageType` takes the schema.org subtype where one genuinely fits —
+ * `AboutPage` and `ContactPage` exist and are understood. There is no
+ * subtype for a privacy policy, so that page stays a plain `WebPage` rather
+ * than borrowing a type that means something else.
+ */
+export function sitePageJsonLd({
+  locale,
+  routeKey,
+  title,
+  description,
+  imageUrl,
+  pageType = "WebPage",
+}: {
+  locale: Locale;
+  routeKey: RouteKey;
+  title: string;
+  description: string;
+  imageUrl?: string;
+  pageType?: "WebPage" | "AboutPage" | "ContactPage";
+}) {
+  const url = absoluteUrl(href(locale, routeKey));
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization(locale),
+      website(locale),
+      {
+        "@type": pageType,
+        "@id": `${url}#webpage`,
+        url,
+        name: title,
+        description,
+        inLanguage: htmlLang[locale],
+        isPartOf: { "@id": websiteId(locale) },
+        about: { "@id": organizationId },
+        ...(imageUrl ? { primaryImageOfPage: absoluteUrl(imageUrl) } : {}),
+      },
     ],
   };
 }

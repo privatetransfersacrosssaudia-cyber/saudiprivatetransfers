@@ -14,6 +14,7 @@ import { href } from "@/lib/i18n/routes";
 import { isLocale, locales } from "@/lib/i18n/config";
 import { image } from "@/lib/site-images";
 import { pageMetadata } from "@/lib/seo";
+import { jsonLdScript, sitePageJsonLd } from "@/lib/structured-data";
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -57,6 +58,22 @@ export default async function AboutPage({
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLdScript(
+            sitePageJsonLd({
+              locale,
+              routeKey: "about",
+              title: about.metaTitle[locale],
+              description: about.metaDescription[locale],
+              imageUrl: photo.src,
+              pageType: "AboutPage",
+            }),
+          ),
+        }}
+      />
+
       {/* Hero */}
       <section className="relative isolate -mt-16 overflow-hidden bg-ink md:-mt-18">
         <HeroSentinel />
@@ -172,7 +189,10 @@ export default async function AboutPage({
       </section>
 
       {/* Coverage */}
-      <section id="coverage" className="section-y scroll-mt-24 border-t border-border">
+      <section
+        id="coverage"
+        className="section-y scroll-mt-24 border-t border-border"
+      >
         <div className="site-container">
           <div className="mx-auto max-w-4xl">
             <h2 className="text-h3 text-balance text-ink">
@@ -237,7 +257,10 @@ export default async function AboutPage({
 
             <dl className="mt-8 grid gap-x-10 gap-y-7 sm:grid-cols-2">
               {about.whyPoints.map((point) => (
-                <div key={point.title.en} className="border-s-2 border-palm/30 ps-5">
+                <div
+                  key={point.title.en}
+                  className="border-s-2 border-palm/30 ps-5"
+                >
                   <dt className="font-semibold text-ink">
                     {point.title[locale]}
                   </dt>

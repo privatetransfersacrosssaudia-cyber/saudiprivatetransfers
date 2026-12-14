@@ -19,6 +19,7 @@ import { isLocale, locales } from "@/lib/i18n/config";
 import { ui } from "@/lib/i18n/dictionary";
 import { image } from "@/lib/site-images";
 import { pageMetadata } from "@/lib/seo";
+import { jsonLdScript, sitePageJsonLd } from "@/lib/structured-data";
 import { site, whatsappUrl } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -67,6 +68,27 @@ export default async function ContactPage({
 
   return (
     <>
+      {/*
+        The Organization carries the telephone and both contact points, so
+        this is the page where the graph and the visible content say the
+        same thing.
+      */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: jsonLdScript(
+            sitePageJsonLd({
+              locale,
+              routeKey: "contact",
+              title: contact.metaTitle[locale],
+              description: contact.metaDescription[locale],
+              imageUrl: photo.src,
+              pageType: "ContactPage",
+            }),
+          ),
+        }}
+      />
+
       {/* Hero */}
       <section className="relative isolate -mt-16 overflow-hidden bg-ink md:-mt-18">
         <HeroSentinel />
