@@ -454,6 +454,14 @@ export const dammamToKuwait: DammamKuwaitPage = {
       },
     },
     {
+      routeKey: "riyadhToKuwait",
+      label: { en: "Riyadh to Kuwait", ar: "الرياض إلى الكويت" },
+      note: {
+        en: "The same destination from the capital: longer, and priced for one vehicle rather than two legs.",
+        ar: "الوجهة نفسها من العاصمة: أطول، ومسعّرة لمركبة واحدة لا لمرحلتين.",
+      },
+    },
+    {
       routeKey: "dammamToBahrain",
       label: { en: "Dammam to Bahrain, from 500 SAR", ar: "من الدمام إلى البحرين، من 500 ريال" },
       note: {

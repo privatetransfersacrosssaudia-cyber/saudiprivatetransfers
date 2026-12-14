@@ -392,6 +392,14 @@ export const dammamToBahrain: DammamBahrainPage = {
       },
     },
     {
+      routeKey: "riyadhToBahrain",
+      label: { en: "Riyadh to Bahrain", ar: "الرياض إلى البحرين" },
+      note: {
+        en: "The same causeway at the end of a much longer day, for journeys starting in the capital.",
+        ar: "الجسر نفسه في آخر يوم أطول كثيرًا، لمن تبدأ رحلته من العاصمة.",
+      },
+    },
+    {
       routeKey: "dammam",
       label: { en: "Dammam transfers", ar: "النقل في الدمام" },
       note: {

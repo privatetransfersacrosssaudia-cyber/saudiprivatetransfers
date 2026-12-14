@@ -1337,5 +1337,62 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Doha_Skyline_01.jpg"
     }
+  },
+  {
+    "key": "causeway-approach",
+    "commons": "King fahd causeway (8467829330).jpg",
+    "out": "king-fahd-causeway-roadway.webp",
+    "shape": [
+      1200,
+      1500
+    ],
+    "focus": "attention",
+    "subject": "King Fahd Causeway",
+    "alt": "The roadway of the King Fahd Causeway running ahead over the Gulf towards Bahrain",
+    "altAr": "طريق جسر الملك فهد يمتد أمامك فوق مياه الخليج باتجاه البحرين",
+    "credit": {
+      "author": "marviikad from Al Khobar, Saudi Arabia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:King_fahd_causeway_(8467829330).jpg"
+    }
+  },
+  {
+    "key": "dest-manama",
+    "commons": "Manama Manama Skyline 11.jpg",
+    "out": "manama-skyline.webp",
+    "shape": [
+      1600,
+      900
+    ],
+    "focus": "attention",
+    "subject": "Manama skyline",
+    "alt": "The Manama skyline across the water, with the sail-shaped towers of the Bahrain World Trade Center at its edge",
+    "altAr": "أفق المنامة عبر الماء، وبرجا مركز البحرين التجاري العالمي الشراعيان في طرفه",
+    "credit": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Manama_Manama_Skyline_11.jpg"
+    }
+  },
+  {
+    "key": "kuwait-towers",
+    "commons": "Kuwait City's popular landmarks Liberty Tower & Kuwait Towers.jpg",
+    "out": "kuwait-towers.webp",
+    "shape": [
+      1600,
+      1000
+    ],
+    "focus": "attention",
+    "subject": "Kuwait City landmarks",
+    "alt": "The Kuwait Towers and the Liberation Tower above the Kuwait City waterfront",
+    "altAr": "أبراج الكويت وبرج التحرير فوق واجهة مدينة الكويت البحرية",
+    "credit": {
+      "author": "Mahrs Multiverse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City%27s_popular_landmarks_Liberty_Tower_%26_Kuwait_Towers.jpg"
+    }
   }
 ]

@@ -346,3 +346,34 @@ details[name="mobile-nav"][open]::details-content {
 body:has([data-full-enquiry-form]) [data-quote-band] {
   display: none;
 }
+
+/*
+  The travelling car on /riyadh-to-bahrain/.
+
+  That page's argument is a proportion: almost all of the journey is a Saudi
+  road and the stretch that makes it international is a sliver at the end.
+  The legs are already laid out to scale, so this just walks a marker along
+  them at a constant speed — the car spends as long on each leg as that leg
+  is wide, which is the same claim the numbers make, shown rather than said.
+
+  `inset-inline-start` rather than `translateX` so the direction follows the
+  document: in Arabic the journey runs right to left with no extra rule. The
+  element is decorative and `aria-hidden`, so a browser that declines to
+  interpolate a logical inset simply parks it at the start and the page is
+  unharmed.
+
+  The reduced-motion block above already reduces this to a single static
+  frame; it is not repeated here.
+*/
+@keyframes journey-run {
+  from {
+    inset-inline-start: 0%;
+  }
+  to {
+    inset-inline-start: 100%;
+  }
+}
+
+.journey-car {
+  animation: journey-run 14s linear infinite;
+}

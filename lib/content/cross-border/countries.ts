@@ -721,6 +721,14 @@ export const bahrain: CountryPage = {
       },
     },
     {
+      routeKey: "riyadhToBahrain",
+      label: { en: "Riyadh to Bahrain", ar: "من الرياض إلى البحرين" },
+      note: {
+        en: "The capital's own crossing: most of a working day east, and the causeway at the end of it.",
+        ar: "معبر العاصمة نفسه: معظم يوم عمل شرقًا، والجسر في آخره.",
+      },
+    },
+    {
       routeKey: "riyadhToAlKhobar",
       label: { en: "Riyadh to Al Khobar", ar: "من الرياض إلى الخبر" },
       note: {
@@ -1270,6 +1278,14 @@ export const kuwait: CountryPage = {
       note: {
         en: "The Eastern Province run by the coast road and Khafji, with both priced legs: as far as the border, or through to Kuwait City.",
         ar: "رحلة المنطقة الشرقية عبر طريق الساحل والخفجي، بالرحلتين المُسعَّرتين: حتى الحدود، أو متابعةً إلى مدينة الكويت.",
+      },
+    },
+    {
+      routeKey: "riyadhToKuwait",
+      label: { en: "Riyadh to Kuwait", ar: "من الرياض إلى الكويت" },
+      note: {
+        en: "From the capital instead: 680–715 km north-east, and the rate card prices one vehicle for it.",
+        ar: "من العاصمة بدلًا من ذلك: 680–715 كم شمالًا شرقًا، وتُسعّر القائمة مركبة واحدة له.",
       },
     },
     {

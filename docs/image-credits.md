@@ -82,6 +82,9 @@ credit data, so attribution travels with each image in code.
 | `vehicle-van` | [Hyundai Staria passenger van](https://commons.wikimedia.org/wiki/File:Hyundai_Staria_Limousine_Hybrid_1.6T_HEV_US4_PE_HEV_Creamy_White_(5).jpg) — cropped and converted to WebP | Damian B Oh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `dest-kuwait-city` | [Kuwait City skyline](https://commons.wikimedia.org/wiki/File:Kuwait_City_Skyline_1.jpg) — cropped and converted to WebP | Zairon | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 | `dest-doha` | [Doha skyline](https://commons.wikimedia.org/wiki/File:Doha_Skyline_01.jpg) — cropped and converted to WebP | Zairon | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| `causeway-approach` | [King Fahd Causeway](https://commons.wikimedia.org/wiki/File:King_fahd_causeway_(8467829330).jpg) | marviikad from Al Khobar, Saudi Arabia | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
+| `dest-manama` | [Manama skyline](https://commons.wikimedia.org/wiki/File:Manama_Manama_Skyline_11.jpg) | Zairon | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `kuwait-towers` | [Kuwait City landmarks](https://commons.wikimedia.org/wiki/File:Kuwait_City%27s_popular_landmarks_Liberty_Tower_%26_Kuwait_Towers.jpg) | Mahrs Multiverse | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 
 <!-- credits:end -->
 

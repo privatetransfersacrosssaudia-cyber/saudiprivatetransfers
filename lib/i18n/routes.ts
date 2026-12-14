@@ -64,6 +64,12 @@ export const route = {
   bahrainToDammam: "bahrain-to-dammam",
   dammamToKuwait: "dammam-to-kuwait",
   dammamToDoha: "dammam-to-doha",
+  // The capital's own two Gulf crossings. The Riyadh set already had Doha
+  // and Dubai; the rate card prices these two as well, and the Eastern
+  // Province pages above answer a different journey — a quarter of the
+  // distance to Bahrain, two thirds of it to Kuwait.
+  riyadhToBahrain: "riyadh-to-bahrain",
+  riyadhToKuwait: "riyadh-to-kuwait",
   madinahAirport: "madinah-airport-transfers",
   alulaAirport: "alula-airport-transfers",
   abhaAirport: "abha-airport-transfers",
@@ -216,6 +222,10 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   bahrainToDammam: { priority: 0.8, changeFrequency: "weekly" },
   dammamToKuwait: { priority: 0.8, changeFrequency: "weekly" },
   dammamToDoha: { priority: 0.8, changeFrequency: "weekly" },
+  // Level with the Eastern Province crossings they sit beside, and with
+  // Riyadh's existing Doha and Dubai pages.
+  riyadhToBahrain: { priority: 0.8, changeFrequency: "weekly" },
+  riyadhToKuwait: { priority: 0.8, changeFrequency: "weekly" },
   // An airport service page, ranked with the other two rather than with the
   // destination hubs it sits under.
   madinahAirport: { priority: 0.8, changeFrequency: "monthly" },

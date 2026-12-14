@@ -537,6 +537,22 @@ export const riyadhToDoha: LongHaulPage = {
       },
     },
     {
+      routeKey: "riyadhToBahrain",
+      label: { en: "Riyadh to Bahrain", ar: "الرياض إلى البحرين" },
+      note: {
+        en: "East from the capital instead of south-east, and the last stretch runs over the sea.",
+        ar: "شرقًا من العاصمة بدل الجنوب الشرقي، وآخر مسافة فيها فوق البحر.",
+      },
+    },
+    {
+      routeKey: "riyadhToKuwait",
+      label: { en: "Riyadh to Kuwait", ar: "الرياض إلى الكويت" },
+      note: {
+        en: "The fourth capital-to-capital drive out of Riyadh, north-east across open country.",
+        ar: "رابع الرحلات بين العاصمتين من الرياض، شمالًا شرقًا عبر بلاد مفتوحة.",
+      },
+    },
+    {
       routeKey: "alAhsa",
       label: { en: "Al Ahsa transfers", ar: "خدمات النقل في الأحساء" },
       note: {

@@ -339,6 +339,14 @@ export const riyadhToAlKhobar: RoutePageContent = {
       },
     },
     {
+      routeKey: "riyadhToBahrain",
+      label: { en: "Riyadh to Bahrain", ar: "الرياض إلى البحرين" },
+      note: {
+        en: "This same road, carried on over the causeway — Al Khobar is about nine tenths of that journey.",
+        ar: "هذا الطريق نفسه ممتدًّا فوق الجسر — فالخبر نحو تسعة أعشار تلك الرحلة.",
+      },
+    },
+    {
       routeKey: "riyadhToJeddah",
       label: { en: "Riyadh to Jeddah", ar: "الرياض إلى جدة" },
       note: {

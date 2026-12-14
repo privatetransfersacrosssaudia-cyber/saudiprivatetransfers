@@ -438,6 +438,14 @@ export const riyadhToDubai: LongHaulPage = {
       },
     },
     {
+      routeKey: "riyadhToKuwait",
+      label: { en: "Riyadh to Kuwait", ar: "الرياض إلى الكويت" },
+      note: {
+        en: "A shorter crossing from the same city: 680–715 km north-east rather than a thousand to the Emirates.",
+        ar: "عبور أقصر من المدينة نفسها: 680–715 كم شمالًا شرقًا بدل ألف كيلومتر إلى الإمارات.",
+      },
+    },
+    {
       routeKey: "riyadhToJeddah",
       label: { en: "Riyadh to Jeddah", ar: "الرياض إلى جدة" },
       note: {

@@ -1054,6 +1054,51 @@ export const siteImages = {
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Doha_Skyline_01.jpg"
     }
+  },
+  "causeway-approach": {
+    "src": "/images/king-fahd-causeway-roadway.webp",
+    "width": 1200,
+    "height": 1500,
+    "alt": "The roadway of the King Fahd Causeway running ahead over the Gulf towards Bahrain",
+    "altAr": "طريق جسر الملك فهد يمتد أمامك فوق مياه الخليج باتجاه البحرين",
+    "subject": "King Fahd Causeway",
+    "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACwBACdASoUABkAPwFmq0+rJSOiMBgMAWAgCWcAt0ANoraqLhfeBgP6aTArSPCgAP3fM+q6DQr0F4c66G37PbK3kyymfP2CogsJhmQ+PSVe/YRDCE7KR7pVbwiMiXWUXUedaorAAAA=",
+    "credit": {
+      "author": "marviikad from Al Khobar, Saudi Arabia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:King_fahd_causeway_(8467829330).jpg"
+    }
+  },
+  "dest-manama": {
+    "src": "/images/manama-skyline.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "The Manama skyline across the water, with the sail-shaped towers of the Bahrain World Trade Center at its edge",
+    "altAr": "أفق المنامة عبر الماء، وبرجا مركز البحرين التجاري العالمي الشراعيان في طرفه",
+    "subject": "Manama skyline",
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAwCdASoUAAsAPwFsrE6rJiQiMAgBYCAJQBOgA2Za2fxU7IuAAP3SRLkh3tEmlxeq9qurcPJpj1VfUbWkUrNDas2lqRuWn+GGTqskJ/AJdt1XJFb6w5ZTY9cjkQF40gQautJGtcAAAA==",
+    "credit": {
+      "author": "Zairon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Manama_Manama_Skyline_11.jpg"
+    }
+  },
+  "kuwait-towers": {
+    "src": "/images/kuwait-towers.webp",
+    "width": 1600,
+    "height": 1000,
+    "alt": "The Kuwait Towers and the Liberation Tower above the Kuwait City waterfront",
+    "altAr": "أبراج الكويت وبرج التحرير فوق واجهة مدينة الكويت البحرية",
+    "subject": "Kuwait City landmarks",
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAABQAwCdASoUAAwAPwFqrE6rJiQiMAgBYCAJZwDE2B5ANHe6AAD+Xt9C9sOJpEh2URCxb4pmjm35JG0j89D1qHoFdQAo1Pw2RAA=",
+    "credit": {
+      "author": "Mahrs Multiverse",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City%27s_popular_landmarks_Liberty_Tower_%26_Kuwait_Towers.jpg"
+    }
   }
 } as const satisfies Record<string, SiteImage>;
 
