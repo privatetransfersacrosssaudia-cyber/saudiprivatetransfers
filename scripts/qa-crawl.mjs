@@ -12,6 +12,21 @@
  * noindex pages are reached the same way a crawler reaches them — through a
  * link. A hand-written list would go stale the first time a page is added;
  * this one cannot.
+
+ * ## Two origins, deliberately
+ *
+ * The server is reached at `base` — usually localhost. The markup it serves
+ * names the *canonical* origin, the real domain, in its canonical and
+ * hreflang tags, and it does so whoever is asking. Comparing those tags
+ * against the crawl origin therefore failed every page on the site the
+ * moment it was run anywhere but production, which is the only place it was
+ * ever green — so the checks that mattered most were the ones nobody could
+ * read.
+ *
+ * `canonicalOrigin` is taken from the sitemap the server just served, for
+ * the same reason the URL inventory is: asking the site what it calls itself
+ * cannot drift from what it then puts in its tags, and a hard-coded domain
+ * here would be one more thing to update on a rename.
  *
  * Exits non-zero on the first category of failure, with every failing URL
  * listed, so it is usable as a release gate.
@@ -169,10 +184,22 @@ if (sitemapUrls.length === 0) {
   process.exit(1);
 }
 
+/**
+ * The origin the site uses when it refers to itself — read off the sitemap
+ * rather than the crawl base, which is how canonical and hreflang assertions
+ * stay meaningful against a local server. See the header.
+ */
+const canonicalOrigin = new URL(sitemapUrls[0]).origin;
+
 for (const url of sitemapUrls) {
-  const { pathname } = new URL(url);
+  const { pathname, origin: urlOrigin } = new URL(url);
   if (!pathname.endsWith("/")) {
     fail("sitemap URLs carry a trailing slash", url);
+  }
+  // One site, one name for itself. A split here would make every canonical
+  // comparison below depend on which URL happened to be listed first.
+  if (urlOrigin !== canonicalOrigin) {
+    fail("sitemap URLs share one origin", `${url} is not on ${canonicalOrigin}`);
   }
 }
 
@@ -246,7 +273,7 @@ while (queue.length > 0) {
 // ---------------------------------------------------------------------------
 
 for (const [pathname, page] of pages) {
-  const expected = `${origin}${pathname}`;
+  const expected = `${canonicalOrigin}${pathname}`;
 
   if (page.canonical.length !== 1) {
     fail("exactly one canonical per page", `${pathname} has ${page.canonical.length}`);
