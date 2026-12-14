@@ -427,14 +427,17 @@ export const makkahZiyarat = {
       },
     },
     {
-      question: { en: "Do you provide a guide?", ar: "هل توفّرون مرشدًا؟" },
+      question: {
+        en: "Will the driver know where these places are?",
+        ar: "هل يعرف السائق مواقع هذه المواضع؟",
+      },
       answer: {
-        en: "No. We arrange road transport and the driver is a driver — we are not a religious authority, a guide, a tour operator or a pilgrimage organiser. Questions about what a place means, what to recite or where to pray belong to a scholar or your group organiser.",
-        ar: "لا. نحن نرتّب النقل البري والسائق سائق — ولسنا مرجعًا دينيًا ولا مرشدًا ولا منظّم جولات ولا منظّم حج وعمرة. وأسئلة دلالة الموضع وما يُقال وأين يُصلّى مردّها إلى عالم أو إلى منظّم مجموعتك.",
+        en: "Yes — the stops on this list are well known, and reaching them is ordinary driving rather than a search. What the driver will not do is explain them. He is a driver, not a guide: we are not a religious authority, a tour operator or a pilgrimage organiser, and questions about what a place means, what to recite or where to pray belong to a scholar or to your group organiser.",
+        ar: "نعم — فالمحطات في هذه القائمة معروفة، والوصول إليها قيادة اعتيادية لا بحث. أما ما لن يفعله السائق فهو شرحها. فهو سائق لا مرشد: ولسنا مرجعًا دينيًا ولا منظّم جولات ولا منظّم حج وعمرة، وأسئلة دلالة الموضع وما يُقال وأين يُصلّى مردّها إلى عالم أو إلى منظّم مجموعتك.",
       },
     },
     {
-      question: { en: "How long will the journey take?", ar: "كم تستغرق الرحلة؟" },
+      question: { en: "How long will a Ziyarat journey take?", ar: "كم تستغرق رحلة الزيارة؟" },
       answer: {
         en: "We do not publish a figure, because it would be wrong for most people reading it. How long a list takes depends on which places are on it, the traffic that day and how long your party wants at each — and at two of them, whether anyone climbs. Send the list and the timing is set out in the quotation.",
         ar: "لا ننشر رقمًا، لأنه سيكون خاطئًا لمعظم من يقرؤه. فالمدة تعتمد على المواضع التي في القائمة وحركة ذلك اليوم والوقت الذي تريده مجموعتك عند كل موضع — وعند اثنين منها، على صعود أحدكم من عدمه. أرسل القائمة ويُبيَّن التوقيت في عرض السعر.",
@@ -469,10 +472,13 @@ export const makkahZiyarat = {
       },
     },
     {
-      question: { en: "How do I get a price?", ar: "كيف أحصل على سعر؟" },
+      question: {
+        en: "Can we change the list on the day?",
+        ar: "هل يمكننا تعديل القائمة في اليوم نفسه؟",
+      },
       answer: {
-        en: "Send your list, the pickup address, the date and how many of you, and we reply with a written quotation. There is no instant price on this site and nothing is charged here — the journey is priced after the list has been read, because the list is what determines the day.",
-        ar: "أرسل قائمتك وعنوان الانطلاق والتاريخ وعددكم، فنرد بعرض سعر مكتوب. ولا يوجد سعر فوري في هذا الموقع ولا يُستوفى فيه شيء — فالرحلة تُسعَّر بعد قراءة القائمة، لأن القائمة هي ما يحدد اليوم.",
+        en: "Tell the driver and he will say what is possible, but the quotation was built from the list you sent, so adding a place can change both the length of the day and the price. Dropping one is simpler. If you think the list may move, say so when you ask and it will be quoted with that in mind, rather than settled at the roadside.",
+        ar: "أخبر السائق وسيبيّن لك الممكن، لكن عرض السعر بُني على القائمة التي أرسلتها، فإضافة موضع قد تغيّر طول اليوم والسعر معًا. أما حذف موضع فأيسر. وإن توقعت أن تتغير القائمة فاذكر ذلك عند طلبك لتُسعَّر على هذا الأساس، بدل حسم الأمر على جانب الطريق.",
       },
     },
   ] as ClusterFaq[],

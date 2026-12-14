@@ -480,12 +480,12 @@ export const jeddahAirport: JeddahAirportContent = {
     },
     {
       question: {
-        en: "Can I book the return at the same time?",
-        ar: "هل يمكنني حجز العودة في الوقت نفسه؟",
+        en: "Our flight home leaves Jeddah, but we will be in Makkah. Where does the pickup start?",
+        ar: "رحلة عودتنا تغادر من جدة لكننا سنكون في مكة. من أين يبدأ الاستقبال؟",
       },
       answer: {
-        en: "Yes, and it is simpler. Both legs are quoted together and the departure pickup is set from your return flight details at the same time — arranged while you are planning calmly rather than at the end of a trip. If the return starts in Makkah or Madinah, say so: that changes the timing far more than the airport end does.",
-        ar: "نعم، وهو أبسط. فتُسعَّر المرحلتان معًا ويُحدَّد موعد استقبال المغادرة من بيانات رحلة عودتك في الوقت نفسه — فيُرتَّب وأنت تخطط بهدوء لا في نهاية السفر. وإن كانت العودة تبدأ من مكة أو المدينة فاذكر ذلك: فهو يغيّر التوقيت أكثر بكثير من جانب المطار.",
+        en: "In Makkah, and that end of it changes the timing far more than the airport end does. A departure pickup from a Makkah hotel is a different journey from one across Jeddah: the road distance, the hotel's own vehicle access and the hour you have to leave all shift with it. Tell us the hotel and the flight when you ask, and both legs are quoted together rather than the return being worked out at the end of your trip.",
+        ar: "من مكة، وهذا الطرف يغيّر التوقيت أكثر بكثير مما يغيّره طرف المطار. فاستقبال المغادرة من فندق في مكة رحلة مختلفة عن رحلة داخل جدة: تتغير معه المسافة البرية، ووصول المركبات إلى الفندق نفسه، والساعة التي يلزمك الانطلاق فيها. أخبرنا بالفندق ورقم الرحلة عند طلبك، وتُسعَّر المرحلتان معًا بدل أن تُحسب العودة في نهاية سفرك.",
       },
     },
   ],

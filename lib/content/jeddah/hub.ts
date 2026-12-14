@@ -283,12 +283,12 @@ export const jeddahHub: JeddahHubContent = {
     },
     {
       question: {
-        en: "Can non-Muslims travel to Makkah?",
-        ar: "هل يمكن لغير المسلمين السفر إلى مكة المكرمة؟",
+        en: "Some of our group cannot enter Makkah. Can you still help?",
+        ar: "بعض أفراد مجموعتنا لا يستطيعون دخول مكة. هل يمكنكم مساعدتنا؟",
       },
       answer: {
-        en: "No. Entry to Makkah is restricted to Muslims under Saudi law, and there are checkpoints on the road from Jeddah where it is enforced. We tell you before you book rather than after, because a quotation for a journey you cannot complete is worth nothing to either of us. What we will not do is describe how the checkpoint operates or judge whether a particular traveller will be admitted — that is not ours to say. If Makkah is not open to you, Jeddah, Taif and the coast are, and we are glad to quote those.",
-        ar: "لا. دخول مكة المكرمة مقصور على المسلمين بموجب النظام السعودي، وهناك نقاط تفتيش على الطريق من جدة يُطبَّق عندها ذلك. ونخبرك قبل الحجز لا بعده، لأن عرض سعر لرحلة لا تستطيع إكمالها لا قيمة له لأي منا. وما لن نفعله هو وصف كيفية عمل نقطة التفتيش أو الحكم بما إن كان مسافر بعينه سيُسمح له — فذلك ليس من شأننا. وإن لم تكن مكة متاحة لك فجدة والطائف والساحل متاحة، ويسرّنا تسعيرها.",
+        en: "Yes, but not as one car to one destination. Entry to Makkah is restricted to Muslims under Saudi law and it is enforced on the road out of Jeddah, so a passenger who is not permitted to enter cannot be carried past that point. What we can do is quote the journeys that actually work — the Makkah leg for those travelling there, and Jeddah, Taif or the coast for those who are not. Tell us how the group is made up when you ask, and we will set it out plainly rather than let it surface on the road.",
+        ar: "نعم، لكن ليس بسيارة واحدة إلى وجهة واحدة. فدخول مكة المكرمة مقصور على المسلمين بموجب النظام السعودي، ويُطبَّق ذلك على الطريق الخارج من جدة، ولا يمكن نقل راكب لا يحق له الدخول إلى ما بعد تلك النقطة. وما يمكننا فعله هو تسعير الرحلات الممكنة فعلًا — مرحلة مكة لمن يسافر إليها، وجدة أو الطائف أو الساحل لمن لا يسافر. أخبرنا بتركيبة المجموعة عند طلبك ونوضّح الأمر صراحةً بدل أن يظهر على الطريق.",
       },
     },
     {

@@ -1489,10 +1489,13 @@ export const oman: CountryPage = {
       },
     },
     {
-      question: { en: "How long does the journey take?", ar: "كم تستغرق الرحلة؟" },
+      question: {
+        en: "If we go through the UAE, whose rules apply to us?",
+        ar: "إذا سلكنا طريق الإمارات، فقواعد من تسري علينا؟",
+      },
       answer: {
-        en: "We do not publish durations for any route, and we would be especially reluctant to on this one. What we will do is tell you plainly whether the dates and timings you have in mind are realistic for the distance, before you accept a quotation.",
-        ar: "لا ننشر مددًا لأي مسار، وسنكون هنا أشدّ تحفّظًا. وما سنفعله أن نخبرك بصراحة إن كانت التواريخ والتوقيتات التي تتصوّرها واقعية لهذه المسافة، قبل قبولك عرض السعر.",
+        en: "All three countries', in turn. Leaving Saudi Arabia, entering and then leaving the UAE, and entering Oman are separate decisions taken by separate authorities, and any one of them can be refused independently of the others. That is the real cost of the Emirates route, and it is why we say which way we are quoting rather than let you meet a third border on the day. What any of those authorities decides about you is theirs to decide, not ours to predict.",
+        ar: "قواعد الدول الثلاث، كلٌّ في موضعها. فمغادرة السعودية، ودخول الإمارات ثم مغادرتها، ودخول عُمان قرارات منفصلة تتخذها جهات منفصلة، ويمكن رفض أيٍّ منها بمعزل عن الأخرى. وهذه هي الكلفة الحقيقية لمسار الإمارات، ولذلك نبيّن أي الطريقين نسعّر بدل أن تلقى حدودًا ثالثة في يومها. أما ما تقرره أيٌّ من تلك الجهات بشأنك فهو من شأنها لا مما نتنبأ به.",
       },
     },
     {

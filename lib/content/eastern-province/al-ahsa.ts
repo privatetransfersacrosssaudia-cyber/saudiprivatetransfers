@@ -214,10 +214,13 @@ export const alAhsa: AlAhsaContent = {
 
   faqs: [
     {
-      question: { en: "Do you meet flights at Al-Ahsa International Airport?", ar: "هل تستقبلون الرحلات في مطار الأحساء الدولي؟" },
+      question: {
+        en: "Is it better to reach Al Ahsa by air or by train?",
+        ar: "أيّهما أفضل للوصول إلى الأحساء، الطائرة أم القطار؟",
+      },
       answer: {
-        en: "Yes. Send the flight number and your hotel or address in Hofuf or Al-Mubarraz, and the pickup follows the aircraft. Availability and the meeting arrangement are confirmed before the booking is accepted.",
-        ar: "نعم. أرسل رقم الرحلة والفندق أو العنوان في الهفوف أو المبرز ليتبع موعد الاستقبال الطائرة، وتُؤكَّد الإتاحة وترتيبات اللقاء قبل قبول الحجز.",
+        en: "It depends where you are starting. The airport suits arrivals from outside the region; the railway suits Riyadh and Dammam, and Hofuf has its own station on that line. We meet either, and in both cases the last stretch to your address in Hofuf or Al-Mubarraz is by road — so the journey we quote looks much the same from the station as from the terminal. Tell us which you are taking, the number, and the address.",
+        ar: "يعتمد ذلك على نقطة انطلاقك. فالمطار يناسب القادمين من خارج المنطقة، والسكة الحديدية تناسب الرياض والدمام، وللهفوف محطتها على ذلك الخط. ونستقبل من كليهما، وفي الحالتين تكون المسافة الأخيرة إلى عنوانك في الهفوف أو المبرز برًّا — فتبدو الرحلة التي نسعّرها متشابهة من المحطة ومن الصالة. أخبرنا بأيّهما تسلك ورقمه والعنوان.",
       },
     },
     {

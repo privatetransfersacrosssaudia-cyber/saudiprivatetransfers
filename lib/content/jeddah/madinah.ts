@@ -420,12 +420,12 @@ export const jeddahMadinah = {
     },
     {
       question: {
-        en: "Can we stop on the way, and does it cost more?",
-        ar: "هل يمكننا التوقف في الطريق، وهل يزيد ذلك التكلفة؟",
+        en: "Can we break the journey at Rabigh?",
+        ar: "هل يمكننا التوقف في رابغ في الطريق؟",
       },
       answer: {
-        en: "Yes to stopping — service areas with fuel, food and prayer facilities sit along the route, and a short service stop is part of a journey this long. A stop that adds real time, such as a detour or a long wait, belongs in the quotation, so tell us in advance and it will be priced rather than discussed at the roadside.",
-        ar: "نعم للتوقف — فعلى المسار مناطق خدمات فيها وقود وطعام ومصليات، والتوقف القصير للخدمات جزء من رحلة بهذا الطول. أما التوقف الذي يضيف وقتًا فعليًا، كانعطاف عن المسار أو انتظار طويل، فمحله عرض السعر، فأخبرنا مسبقًا ليُسعَّر بدل أن يُناقَش على قارعة الطريق.",
+        en: "Yes, and it costs you almost nothing in detour: Rabigh sits on the road between the two cities rather than off it. A short stop for fuel, food or prayer is part of a journey this long and is not charged separately. A stop that adds real time — an hour in the town, or a detour off the road — belongs in the quotation instead, so say so when you ask and it will be priced rather than discussed at the roadside.",
+        ar: "نعم، ولا يكلّفك ذلك انعطافًا يُذكر: فرابغ تقع على الطريق بين المدينتين لا بعيدًا عنه. والتوقف القصير للوقود أو الطعام أو الصلاة جزء من رحلة بهذا الطول ولا يُحتسب على حدة. أما التوقف الذي يضيف وقتًا فعليًا — ساعة في البلدة أو انعطاف عن الطريق — فمحله عرض السعر، فاذكره عند طلبك ليُسعَّر بدل أن يُناقَش على قارعة الطريق.",
       },
     },
     {

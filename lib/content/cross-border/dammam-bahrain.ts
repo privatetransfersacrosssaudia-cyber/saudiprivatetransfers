@@ -284,8 +284,8 @@ export const dammamToBahrain: DammamBahrainPage = {
     },
     {
       question: {
-        en: "How long does the journey take?",
-        ar: "كم تستغرق الرحلة؟",
+        en: "How long does the journey to Bahrain take?",
+        ar: "كم تستغرق الرحلة إلى البحرين؟",
       },
       answer: {
         en: "About an hour to an hour and a quarter of driving for the seventy-seven to eighty-one kilometres, plus however long the border takes on the day. We publish the driving time because it is ours to publish; we do not publish a border time because it is set by the authorities on both sides and by how busy the crossing is, and any number we printed would be a guess. If you are connecting to a flight, tell us and the car leaves earlier.",

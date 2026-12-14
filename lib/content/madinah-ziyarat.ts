@@ -443,10 +443,13 @@ export const madinahZiyarat = {
       },
     },
     {
-      question: { en: "How do I get a price?", ar: "كيف أحصل على سعر؟" },
+      question: {
+        en: "Can we set out early, before the day gets busy?",
+        ar: "هل يمكننا الانطلاق مبكرًا قبل ازدحام اليوم؟",
+      },
       answer: {
-        en: "Send your stops, the pickup address, the date and how many of you, and we reply with a written quotation. There is no instant price on this site and nothing is charged here — the journey is priced after the list has been read.",
-        ar: "أرسل محطاتك وعنوان الانطلاق والتاريخ وعددكم، فنرد بعرض سعر مكتوب. ولا يوجد سعر فوري في هذا الموقع ولا يُستوفى فيه شيء — فالرحلة تُسعَّر بعد قراءة القائمة.",
+        en: "Propose the hour you want and it is confirmed in writing with the rest of the journey — an early start is the usual request on this list rather than an unusual one. We will not promise a car at a given hour before it is confirmed, because availability is a real constraint and we would rather say so than have you discover it on the morning. Send the date and the time along with your stops.",
+        ar: "اقترح الساعة التي تريدها وتُؤكَّد كتابةً مع بقية الرحلة — فالانطلاق المبكر هو الطلب المعتاد في هذه القائمة لا الاستثناء. ولن نعِدك بسيارة في ساعة بعينها قبل التأكيد، لأن التوافر قيد واقعي ونفضّل قوله على أن تكتشفه صباحًا. أرسل التاريخ والوقت مع محطاتك.",
       },
     },
   ] as ClusterFaq[],

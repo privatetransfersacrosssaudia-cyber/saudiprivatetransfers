@@ -523,12 +523,12 @@ export const umrah = {
     },
     {
       question: {
-        en: "Do you drive to Mina, Arafat or Muzdalifah?",
-        ar: "هل تنقلون إلى منى أو عرفات أو مزدلفة؟",
+        en: "Our visa is issued but the hotel is not booked yet. Can you still quote?",
+        ar: "صدرت تأشيرتنا لكننا لم نحجز الفندق بعد. هل يمكنكم التسعير؟",
       },
       answer: {
-        en: "No. We do not arrange journeys into the holy sites, in any season. What we cover is transport between airports, hotels and the cities — the arrival, the road between Makkah and Madinah, the hotel runs and the departure.",
-        ar: "لا. فلا نرتّب رحلات إلى المشاعر المقدسة في أي موسم. وما نغطيه هو النقل بين المطارات والفنادق والمدن — الوصول، والطريق بين مكة والمدينة، والتنقل بين الفنادق، والمغادرة.",
+        en: "Yes. A quotation needs the journey, not the paperwork behind it — give us the airport, the city you are heading to and the date, and it can be priced. The exact address only has to be settled before the pickup is confirmed, so you can send it later. What we cannot do is advise on the visa or permit side of your trip: that belongs to the Ministry of Hajj and Umrah, or to whoever is organising your group.",
+        ar: "نعم. فعرض السعر يحتاج الرحلة لا الأوراق التي خلفها — أعطنا المطار والمدينة التي تقصدها والتاريخ، ويمكن تسعيرها. ولا يلزم تحديد العنوان بدقة إلا قبل تأكيد الاستقبال، فيمكنك إرساله لاحقًا. أما ما لا نستطيعه فهو إفادتك في شأن التأشيرة أو التصاريح: فذلك من شأن وزارة الحج والعمرة أو من ينظّم مجموعتك.",
       },
     },
     {

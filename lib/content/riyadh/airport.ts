@@ -450,12 +450,12 @@ export const riyadhAirport: AirportPageContent = {
     },
     {
       question: {
-        en: "What happens if my flight is delayed?",
-        ar: "ماذا يحدث إذا تأخرت رحلتي؟",
+        en: "We are arriving on two different flights. Is that one pickup?",
+        ar: "نصل على رحلتين مختلفتين. هل يكون الاستقبال واحدًا؟",
       },
       answer: {
-        en: "Nothing you need to do. The pickup is set from the flight number, so a late aircraft moves the pickup with it — you do not have to call ahead, rebook or pay for the delay. This is the main practical reason we ask for the number rather than a time.",
-        ar: "لا شيء يلزمك فعله. فموعد الاستقبال محدد من رقم الرحلة، وتأخر الطائرة يحرّك الموعد معها — ولا تحتاج إلى الاتصال مسبقًا أو إعادة الحجز أو دفع ثمن التأخير. وهذا هو السبب العملي الرئيسي في طلبنا الرقم لا الوقت.",
+        en: "It depends how far apart you land. If the gap is short, the pickup can be set against the later flight number and one car waits for everyone — the same mechanism that absorbs a delay, applied to two arrivals instead of one. If the gap is long, two separate pickups are the honest answer, and they are quoted as two. Send both flight numbers and we will tell you which it is before you book, rather than leave somebody standing in arrivals.",
+        ar: "يعتمد ذلك على الفارق بين وقتي الهبوط. فإن كان الفارق قصيرًا أمكن ضبط الاستقبال على رقم الرحلة المتأخرة وتنتظر سيارة واحدة الجميع — وهي الآلية نفسها التي تستوعب التأخير، مطبَّقة على وصولين بدل وصول واحد. وإن كان الفارق طويلًا فالإجابة الصادقة استقبالان منفصلان، ويُسعَّران اثنين. أرسل رقمَي الرحلتين ونخبرك بأيّهما قبل الحجز، بدل أن يقف أحد في صالة الوصول.",
       },
     },
     {

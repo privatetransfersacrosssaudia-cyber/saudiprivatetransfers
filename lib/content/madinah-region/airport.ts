@@ -422,12 +422,12 @@ export const madinahAirport = {
   faqs: [
     {
       question: {
-        en: "How far is Madinah airport from the Prophet's Mosque?",
-        ar: "كم يبعد مطار المدينة عن المسجد النبوي؟",
+        en: "Which road does the drive into the city use?",
+        ar: "أي طريق تسلكه الرحلة إلى المدينة؟",
       },
       answer: {
-        en: "About 20 km, and roughly 25 minutes in ordinary traffic. The airport connects to the city by three roads — Airport Road, King Abdulaziz Road and King Salman Road. Some published sources give shorter distances; we use the figure the authoritative Saudi reference states, and we quote on your actual hotel address rather than on any headline number.",
-        ar: "نحو 20 كم، وقرابة 25 دقيقة في الازدحام المعتاد. والمطار موصول بالمدينة بثلاثة طرق: طريق المطار وطريق الملك عبدالعزيز وطريق الملك سلمان. وتذكر بعض المصادر المنشورة مسافات أقل؛ ونحن نعتمد الرقم الذي يذكره المرجع السعودي المعتمد، ونسعّر وفق عنوان فندقك الفعلي لا وفق أي رقم معلن.",
+        en: "One of three — Airport Road, King Abdulaziz Road or King Salman Road — and which one suits depends on where your hotel is rather than on a rule. It is also why we quote on your actual address instead of a headline number: published sources disagree about the distance from this airport, and the gap between them is wider than the gap between the roads.",
+        ar: "أحد ثلاثة: طريق المطار أو طريق الملك عبدالعزيز أو طريق الملك سلمان — وأيّها يناسب يعتمد على موقع فندقك لا على قاعدة. ولهذا أيضًا نسعّر وفق عنوانك الفعلي لا وفق رقم معلن: فالمصادر المنشورة تختلف في مسافة هذا المطار، والفارق بينها أوسع من الفارق بين الطرق.",
       },
     },
     {
@@ -452,12 +452,12 @@ export const madinahAirport = {
     },
     {
       question: {
-        en: "My flight is delayed. Will the driver still be there?",
-        ar: "تأخرت رحلتي. هل سيظل السائق موجودًا؟",
+        en: "We are on one flight but staying at two different hotels. Can that be one car?",
+        ar: "نحن على رحلة واحدة لكننا نقيم في فندقين مختلفين. هل تكفي سيارة واحدة؟",
       },
       answer: {
-        en: "That is what the flight number is for. The pickup is set from your aircraft rather than from a clock time, so a delay moves the pickup rather than leaving it stranded at the old one. Sixty minutes of waiting time is included, and because the pickup follows the flight, a late landing does not by itself use up that hour.",
-        ar: "لهذا يُطلب رقم الرحلة. فموعد الاستقبال مضبوط على طائرتك لا على توقيت ساعة، فالتأخير يُزيح الموعد بدل أن يتركه عالقًا عند الموعد القديم. ومدة الانتظار المشمولة ستون دقيقة، ولأن الموعد يتبع الرحلة فإن الهبوط المتأخر لا يستهلك تلك الساعة بذاته.",
+        en: "Often yes. One vehicle can make a second drop if the party and the luggage fit it, and the extra stop is priced into the journey rather than charged as a surprise afterwards. Where it does not fit, two cars are the honest answer and they are quoted as two. Send both addresses with the flight number and the arrangement reaches you in writing before you land.",
+        ar: "غالبًا نعم. فيمكن لمركبة واحدة أن تقوم بإنزال ثانٍ إن اتسعت للمجموعة وأمتعتها، وتُحتسب المحطة الإضافية ضمن تسعير الرحلة لا كمفاجأة لاحقة. وحيث لا تتسع، فالإجابة الصادقة سيارتان وتُسعَّران اثنتين. أرسل العنوانين مع رقم الرحلة وتصلك الترتيبات مكتوبة قبل هبوطك.",
       },
     },
     {

@@ -362,12 +362,12 @@ export const jeddahHotel = {
     },
     {
       question: {
-        en: "Do you have an arrangement with my hotel?",
-        ar: "هل لديكم ترتيب مع فندقي؟",
+        en: "We check out before dawn for an early flight. Can the car reach the entrance at that hour?",
+        ar: "نغادر الفندق قبل الفجر لرحلة مبكرة. هل تصل السيارة إلى المدخل في تلك الساعة؟",
       },
       answer: {
-        en: "No, and we do not claim one. Where a car may wait at any given property is decided by the hotel and by whoever is managing its forecourt that day, not by us. What we do instead is confirm the entrance and the meeting arrangement in writing for your booking, and give you a number to call if the forecourt turns out to be closed when you come out.",
-        ar: "لا، ولا ندّعي ذلك. فموضع انتظار السيارة في أي منشأة تحدده المنشأة ومن يدير ساحتها ذلك اليوم، لا نحن. وما نفعله بدلًا من ذلك هو تأكيد المدخل وترتيب اللقاء كتابةً لحجزك، وإعطاؤك رقمًا للاتصال إن تبيّن أن الساحة مغلقة حين تخرج.",
+        en: "Usually, but the hotel decides it and we do not. Access to a forecourt at night is managed by the property and by whoever is on the door, and we hold no arrangement with any hotel that would override that. What we do instead is confirm the entrance and the meeting point in writing for your booking, and give you a number to call if the forecourt turns out to be shut when you come out with your bags.",
+        ar: "غالبًا، لكن الفندق هو من يقرر ذلك لا نحن. فدخول الساحة ليلًا تديره المنشأة ومن يقف على بابها، ولا نملك مع أي فندق ترتيبًا يتجاوز ذلك. وما نفعله بدلًا من ذلك هو تأكيد المدخل ونقطة اللقاء كتابةً لحجزك، وإعطاؤك رقمًا للاتصال إن تبيّن أن الساحة مغلقة حين تخرج بأمتعتك.",
       },
     },
     {

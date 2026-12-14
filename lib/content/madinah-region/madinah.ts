@@ -286,17 +286,23 @@ export const madinah: MadinahContent = {
       },
     },
     {
-      question: { en: "Can non-Muslims visit Madinah?", ar: "هل يمكن لغير المسلمين زيارة المدينة المنورة؟" },
+      question: {
+        en: "Can one car cover our whole stay rather than booking each journey?",
+        ar: "هل تغطي سيارة واحدة إقامتنا كلها بدل حجز كل رحلة على حدة؟",
+      },
       answer: {
-        en: "Visit Saudi says Madinah welcomes visitors from around the world, and that access to certain sacred areas, including Al Masjid an Nabawi, is restricted to Muslims. Check current official guidance for your dates.",
-        ar: "تذكر روح السعودية أن المدينة المنورة ترحّب بالزوار من أنحاء العالم، وأن دخول بعض الأماكن المقدسة، ومنها المسجد النبوي، مقصور على المسلمين. وتحقق من الإرشادات الرسمية السارية لمواعيدك.",
+        en: "Yes, if you tell us the plan. A transfer is priced as a journey, so several separate journeys are quoted as several; a day with the car staying with your party is a different arrangement and is priced as that instead. Which suits you depends on how much moving about you actually do, so send the outline rather than a single leg and we will say which one fits.",
+        ar: "نعم، إن أخبرتنا بالخطة. فالنقلة تُسعَّر بوصفها رحلة، ومن ثمّ تُسعَّر عدة رحلات منفصلة بوصفها عدة. أما يوم تبقى فيه السيارة مع مجموعتك فترتيب مختلف ويُسعَّر على هذا الأساس. وأيّهما يناسبك يعتمد على مقدار تنقّلك فعلًا، فأرسل الخطة العامة لا مرحلة واحدة ونخبرك بما يناسب.",
       },
     },
     {
-      question: { en: "Will the car take us to our hotel door?", ar: "هل توصلنا السيارة إلى باب الفندق؟" },
+      question: {
+        en: "How close to the Prophet's Mosque can the car get?",
+        ar: "إلى أي مدى تقترب السيارة من المسجد النبوي؟",
+      },
       answer: {
-        en: "It depends on the hotel and the traffic arrangements on the day. The exact pickup and drop-off point is confirmed for each journey; we do not promise access to the mosque grounds, pedestrian areas or hotel forecourts.",
-        ar: "يعتمد ذلك على الفندق والترتيبات المرورية يومها، ويُؤكَّد مكان الاستقبال والنزول لكل رحلة، ولا نَعِد بالوصول إلى ساحات المسجد أو مناطق المشاة أو مداخل الفنادق.",
+        en: "Not to the grounds themselves, and we will not promise otherwise. The area immediately around the mosque is managed for pedestrians, and the arrangements change with the day and the hour. What we do instead is confirm a specific pickup and drop-off point for each journey, chosen so the walk is as short as the arrangements that day allow, and tell you where it is in writing beforehand.",
+        ar: "لا تصل إلى ساحاته، ولن نَعِد بغير ذلك. فالمنطقة المحيطة به مباشرةً مُدارة للمشاة، وتتغير ترتيباتها باليوم والساعة. وما نفعله بدلًا من ذلك هو تأكيد نقطة استقبال ونزول محددة لكل رحلة، تُختار ليكون المشي أقصر ما تسمح به ترتيبات ذلك اليوم، ونخبرك بموضعها كتابةً مسبقًا.",
       },
     },
     {

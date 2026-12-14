@@ -268,10 +268,13 @@ export const jazan: JazanContent = {
       },
     },
     {
-      question: { en: "Can you drive into a gated, military or border area?", ar: "هل يمكنكم الدخول إلى منطقة مسوّرة أو عسكرية أو حدودية؟" },
+      question: {
+        en: "Can you collect from Jazan Economic City or the port area?",
+        ar: "هل تستقبلون من مدينة جازان الاقتصادية أو منطقة الميناء؟",
+      },
       answer: {
-        en: "We do not offer journeys to border crossings or restricted areas. For a gated or controlled site, drop-off may be possible at an agreed entrance or gate, but security permission and internal access are controlled by the site, not by us, and are not guaranteed.",
-        ar: "لا نقدّم رحلات إلى المنافذ الحدودية أو المناطق المقيّدة. وفي المواقع المسوّرة أو الخاضعة للرقابة قد يكون النزول ممكنًا عند مدخل أو بوابة متفق عليها، لكن الإذن الأمني والوصول الداخلي يحكمهما الموقع لا نحن، ولا نضمنهما.",
+        en: "Drop-off and pickup at an agreed gate is usually possible; going inside is not ours to arrange. Access to a port, a plant or any controlled facility is granted by the site itself, through whoever you are visiting, and we cannot promise it on your behalf or guarantee it. Tell us the gate you have been told to use and that is where the car will be. Journeys to border crossings and restricted areas we do not offer at all.",
+        ar: "النزول والاستقبال عند بوابة متفق عليها ممكن غالبًا، أما الدخول فليس من شأننا ترتيبه. فالوصول إلى ميناء أو مصنع أو أي منشأة خاضعة للرقابة يمنحه الموقع نفسه عبر الجهة التي تزورها، ولا يمكننا أن نَعِد به نيابةً عنك ولا أن نضمنه. أخبرنا بالبوابة التي أُرشدت إليها وهناك تكون السيارة. أما الرحلات إلى المنافذ الحدودية والمناطق المقيّدة فلا نقدّمها البتة.",
       },
     },
   ],

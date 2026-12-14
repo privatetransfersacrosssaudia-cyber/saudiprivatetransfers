@@ -228,10 +228,13 @@ export const najran: NajranContent = {
       },
     },
     {
-      question: { en: "Do you pick up from Najran's airport?", ar: "هل تستقبلون من مطار نجران؟" },
+      question: {
+        en: "How will we find the driver at Najran's airport?",
+        ar: "كيف نجد السائق في مطار نجران؟",
+      },
       answer: {
-        en: "Yes. Send the flight number and the address you are going to in Najran city, and we quote the journey. The pickup is set against your flight rather than a clock time, and sixty minutes of waiting is included. Where you meet the driver is confirmed in writing for your booking.",
-        ar: "نعم. أرسل رقم الرحلة والعنوان الذي تقصده في مدينة نجران ونسعّر الرحلة. ويُضبط موعد الاستقبال على رحلتك لا على توقيت الساعة، ومدة الانتظار المشمولة ستون دقيقة. ويُؤكَّد كتابةً لحجزك أين تلتقي السائق.",
+        en: "The meeting point is confirmed in writing for your booking rather than left to the day — it is a small airport, but \"in arrivals\" is still not an instruction. Send the flight number with the address you are going to in Najran city: the pickup is set against the flight rather than a clock time, so a late aircraft moves it, and sixty minutes of waiting is included.",
+        ar: "تُؤكَّد نقطة اللقاء كتابةً لحجزك ولا تُترك ليومها — فالمطار صغير، لكن عبارة «في صالة الوصول» تبقى غير كافية كإرشاد. أرسل رقم الرحلة مع العنوان الذي تقصده في مدينة نجران: فموعد الاستقبال مضبوط على الرحلة لا على توقيت الساعة، فيُزيحه تأخر الطائرة، ومدة الانتظار المشمولة ستون دقيقة.",
       },
     },
     {

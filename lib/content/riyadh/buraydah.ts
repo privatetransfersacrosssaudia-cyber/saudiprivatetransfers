@@ -343,7 +343,7 @@ export const riyadhToBuraydah: RoutePageContent = {
     {
       question: {
         en: "Can the driver wait and bring me back the same day?",
-        ar: "هل يمكن للسائق الانتظار وإعادتي في اليوم نفسه؟",
+        ar: "هل ينتظر السائق ويعيدني من بريدة في اليوم نفسه؟",
       },
       answer: {
         en: "Yes, and on this route that is the usual booking rather than the unusual one. It is arranged as a day booking with the waiting time included in the quoted price, not as two separate transfers. Tell us roughly how many hours you expect to need in Qassim.",

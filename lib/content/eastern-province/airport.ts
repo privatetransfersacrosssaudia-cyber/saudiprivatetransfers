@@ -430,7 +430,7 @@ export const dammamAirport = {
     {
       question: {
         en: "Can you collect us at the terminal and drive straight on to Bahrain?",
-        ar: "هل يمكنكم نقلنا عبر جسر الملك فهد إلى البحرين؟",
+        ar: "هل تستقبلوننا من الصالة وتكملون إلى البحرين مباشرة؟",
       },
       answer: {
         en: "Yes — the journey can run from the terminal across the causeway to an address in Bahrain, or stop at the crossing if that is what you need. Whether one car makes the whole trip depends on the route and is confirmed in the quotation. Visas and border formalities remain yours to arrange, and our Saudi Arabia to Bahrain guide sets out what we were able to verify about them and what we were not.",
@@ -439,8 +439,8 @@ export const dammamAirport = {
     },
     {
       question: {
-        en: "Which terminal will my flight use?",
-        ar: "أي صالة ستستخدمها رحلتي؟",
+        en: "Which terminal will my flight use at King Fahd International?",
+        ar: "أي صالة ستستخدمها رحلتي في مطار الملك فهد الدولي؟",
       },
       answer: {
         en: "We confirm it for your flight in writing before the day, and your airline's confirmation will say the same. We publish no terminal chart on purpose: published descriptions of this airport contradict each other, one calling it a single public terminal and another describing three. We would rather confirm your flight than reproduce a description we cannot stand behind.",
@@ -469,12 +469,12 @@ export const dammamAirport = {
     },
     {
       question: {
-        en: "Is there a fixed price for an airport transfer?",
-        ar: "هل هناك سعر ثابت لرحلة المطار؟",
+        en: "Does the price change depending on which of the three cities I am going to?",
+        ar: "هل يختلف السعر باختلاف المدينة التي أقصدها من الثلاث؟",
       },
       answer: {
-        en: "No. Every journey is quoted individually, because the price depends on which of the three cities you are going to, the exact address, the vehicle category, and the date and hour. You get a written price before anything is reserved, and nothing is confirmed until we send a booking confirmation.",
-        ar: "لا. فكل رحلة تُسعَّر على حدة، لأن السعر يعتمد على أي المدن الثلاث تقصد، والعنوان بالضبط، وفئة المركبة، والتاريخ والساعة. وتحصل على سعر مكتوب قبل حجز أي شيء، ولا يتأكد شيء حتى نرسل رسالة تأكيد الحجز.",
+        en: "Yes, and that is the main reason there is no fixed airport fare here. Dammam, Dhahran and Al Khobar sit at different distances from the terminal, so one flight produces three different journeys. The exact address, the vehicle category and the hour move it as well. You get a written price for your own journey before anything is reserved, and nothing is confirmed until we send a booking confirmation.",
+        ar: "نعم، وهذا هو السبب الرئيسي في عدم وجود تعرفة ثابتة للمطار هنا. فالدمام والظهران والخبر على مسافات مختلفة من الصالة، ومن ثمّ تنتج الرحلة الواحدة ثلاث رحلات مختلفة. ويحرّك السعرَ كذلك العنوانُ بالضبط وفئة المركبة والساعة. وتحصل على سعر مكتوب لرحلتك قبل حجز أي شيء، ولا يتأكد شيء حتى نرسل رسالة تأكيد الحجز.",
       },
     },
   ] satisfies ClusterFaq[],

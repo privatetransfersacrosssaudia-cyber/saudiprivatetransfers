@@ -351,8 +351,8 @@ export const dammamToKuwait: DammamKuwaitPage = {
     },
     {
       question: {
-        en: "How long does the drive take?",
-        ar: "كم تستغرق الرحلة؟",
+        en: "How long does the drive to Kuwait take?",
+        ar: "كم تستغرق القيادة إلى الكويت؟",
       },
       answer: {
         en: "About five hours of driving to Kuwait City, and about two and a quarter to the crossing at Khafji. Those are driving times on the road and they do not include the border, because how long that takes is decided by the authorities on the day and is not ours to promise.",

@@ -272,12 +272,12 @@ export const makkahHotel = {
     },
     {
       question: {
-        en: "Is there an airport in Makkah?",
-        ar: "هل يوجد مطار في مكة المكرمة؟",
+        en: "Should we book the arrival and the hotel transfer together?",
+        ar: "هل نحجز الوصول والنقل إلى الفندق معًا؟",
       },
       answer: {
-        en: "No. Arrivals come through King Abdulaziz International Airport in Jeddah, Taif International Airport in the highlands, or the Haramain train. A hotel transfer in Makkah is the last leg of one of those journeys, and it is quoted as part of it when you book them together.",
-        ar: "لا. فالوصول يكون عبر مطار الملك عبدالعزيز الدولي في جدة، أو مطار الطائف الدولي في المرتفعات، أو قطار الحرمين. والنقل إلى فندق في مكة هو المرحلة الأخيرة من إحدى تلك الرحلات، ويُسعَّر ضمنها حين تحجزهما معًا.",
+        en: "If they are one trip, yes. There is no airport in Makkah, so a hotel transfer here is usually the last leg of an arrival through King Abdulaziz International in Jeddah, Taif International, or the Haramain train. Booked together it is quoted as one journey rather than two, and the pickup is set from the flight or the train instead of from a time you have to guess. Booked separately it still works — you simply confirm twice.",
+        ar: "إن كانتا رحلة واحدة فنعم. فلا مطار في مكة المكرمة، والنقل إلى فندق هنا هو عادةً المرحلة الأخيرة من وصول عبر مطار الملك عبدالعزيز الدولي في جدة، أو مطار الطائف الدولي، أو قطار الحرمين. وحين تُحجزان معًا تُسعَّران رحلة واحدة لا رحلتين، ويُضبط الاستقبال على الرحلة أو القطار بدل وقت تخمّنه. وإن حُجزتا منفصلتين فلا بأس — غير أنك تؤكّد مرتين.",
       },
     },
     {
@@ -322,12 +322,12 @@ export const makkahHotel = {
     },
     {
       question: {
-        en: "How do we get a price?",
-        ar: "كيف نحصل على سعر؟",
+        en: "Our hotel changed after we asked for a quote. What now?",
+        ar: "تغيّر فندقنا بعد طلب عرض السعر. ماذا نفعل؟",
       },
       answer: {
-        en: "Send the hotel name, where you are coming from, the date and time, and how many passengers and suitcases. You receive a written quotation covering that journey. Nothing is confirmed until you accept it — the form sends an enquiry, not a booking.",
-        ar: "أرسل اسم الفندق، ومن أين تأتي، والتاريخ والوقت، وعدد الركاب والحقائب. تصلك عرض سعر مكتوب يغطي تلك الرحلة. ولا يُؤكَّد شيء حتى تقبله — فالنموذج يرسل طلبًا لا حجزًا.",
+        en: "Tell us as soon as you know. In Makkah a change of hotel is not a detail: it can move the price, and it almost always moves the access point, because which hotels a vehicle can reach varies street by street. Send the new name and the journey is re-confirmed in writing against it. What nobody wants is a driver waiting at an address with nobody standing at it.",
+        ar: "أخبرنا فور علمك. ففي مكة لا يُعدّ تغيير الفندق تفصيلًا: إذ قد يحرّك السعر، ويحرّك غالبًا نقطة الوصول، لأن الفنادق التي تبلغها المركبة تختلف من شارع إلى آخر. أرسل الاسم الجديد ويُعاد تأكيد الرحلة كتابةً عليه. وما لا يريده أحد هو سائق ينتظر عند عنوان لا يقف عنده أحد.",
       },
     },
   ] satisfies ClusterFaq[],

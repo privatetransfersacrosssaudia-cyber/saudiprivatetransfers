@@ -336,10 +336,13 @@ export const makkah: MakkahContent = {
       },
     },
     {
-      question: { en: "Can non-Muslims travel to Makkah?", ar: "هل يمكن لغير المسلمين دخول مكة؟" },
+      question: {
+        en: "Is a car any use inside Makkah itself, or only between cities?",
+        ar: "هل للسيارة فائدة داخل مكة نفسها أم بين المدن فقط؟",
+      },
       answer: {
-        en: "No. Entry to Makkah is restricted to Muslims all year, and we will not carry a passenger who is not permitted to enter. Jeddah, Taif and the coast are open to everyone.",
-        ar: "لا. دخول مكة المكرمة مقصور على المسلمين طوال العام، ولا ننقل راكبًا لا يحق له الدخول. أما جدة والطائف والساحل فمتاحة للجميع.",
+        en: "Both, but they are different jobs. Between cities the car is the whole journey. Inside Makkah it earns its place on arrivals, departures and any move with luggage, and earns it less on short hops near the Haram, where which streets are open to vehicles changes and the nearest permitted stopping point can still leave you walking. We confirm the access point for your own hotel when the journey is arranged, rather than describe a rule that is not ours to state.",
+        ar: "كلاهما، لكنهما مهمتان مختلفتان. فبين المدن تكون السيارة هي الرحلة كلها. أما داخل مكة فتثبت جدواها في الوصول والمغادرة وأي تنقّل بالأمتعة، وتقلّ جدواها في المسافات القصيرة قرب الحرم، حيث تتغير الشوارع المفتوحة للمركبات وقد تتركك أقرب نقطة توقف مسموح بها تمشي بعض الطريق. ونؤكّد نقطة الوصول الخاصة بفندقك عند ترتيب الرحلة، بدل وصف قاعدة ليست من شأننا.",
       },
     },
   ],

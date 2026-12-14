@@ -251,10 +251,13 @@ export const dammam: DammamContent = {
 
   faqs: [
     {
-      question: { en: "How far is King Fahd International Airport from Al Khobar?", ar: "كم يبعد مطار الدمام عن الخبر؟" },
+      question: {
+        en: "Which of the three cities is closest to the airport?",
+        ar: "أي المدن الثلاث أقرب إلى المطار؟",
+      },
       answer: {
-        en: "About 58 km by Saudipedia's figure — and about 47 km from Dhahran and 36 km from Dammam. Send the flight number and the address, and the pickup follows the aircraft.",
-        ar: "نحو 58 كم وفق سعوديبيديا، ونحو 47 كم عن الظهران و36 كم عن الدمام. أرسل رقم الرحلة والعنوان ليتبع موعد الاستقبال الطائرة.",
+        en: "Dammam, at about 36 km by Saudipedia's figure, then Dhahran at about 47 km and Al Khobar at about 58 km. They sit close enough together that this rarely decides anything, but it does move the price, which is why we quote on the address rather than on the city name. Send the flight number with it and the pickup follows the aircraft.",
+        ar: "الدمام، على نحو 36 كم وفق سعوديبيديا، ثم الظهران على نحو 47 كم، فالخبر على نحو 58 كم. وهي متقاربة بما يجعل هذا نادرًا ما يحسم شيئًا، لكنه يحرّك السعر، ولذلك نسعّر وفق العنوان لا وفق اسم المدينة. أرسل رقم الرحلة معه ليتبع موعد الاستقبال الطائرة.",
       },
     },
     {
