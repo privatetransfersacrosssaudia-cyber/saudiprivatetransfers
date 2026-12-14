@@ -3,7 +3,7 @@ import { faqs } from "@/lib/content/faqs";
 import { services } from "@/lib/content/services";
 import { htmlLang, type Locale } from "@/lib/i18n/config";
 import { href, type RouteKey } from "@/lib/i18n/routes";
-import { absoluteUrl, site } from "@/lib/site";
+import { absoluteUrl, site, socialProfiles } from "@/lib/site";
 
 /**
  * Structured data.
@@ -29,6 +29,7 @@ const websiteId = (locale: Locale) => `${site.url}/#website-${locale}`;
 
 function organization(locale: Locale) {
   const { phone, email, bookingEmail } = site.contact;
+  const profiles = socialProfiles();
 
   // Each channel is spread in only when it is configured, so an unset value
   // in lib/site.ts removes it from the graph rather than emitting null.
@@ -39,6 +40,12 @@ function organization(locale: Locale) {
     url: absoluteUrl(href(locale, "home")),
     description: site.description[locale],
     areaServed: { "@type": "Country", name: "Saudi Arabia" },
+    // The profiles that belong to this business. `sameAs` is what tells a
+    // search engine that these accounts and this domain are one entity
+    // rather than several with similar names, so the reputation each earns
+    // accrues to the same thing. Omitted entirely when none is configured:
+    // an empty array is a claim that there are no profiles.
+    ...(profiles.length ? { sameAs: profiles.map((p) => p.url) } : {}),
     ...(phone ? { telephone: phone } : {}),
     ...(email ? { email } : {}),
     contactPoint: [

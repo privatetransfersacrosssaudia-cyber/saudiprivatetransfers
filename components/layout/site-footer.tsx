@@ -3,10 +3,11 @@ import { ArrowUpRightIcon, MessageCircleIcon } from "lucide-react";
 
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { SiteLogo } from "@/components/layout/site-logo";
+import { SocialLinks } from "@/components/layout/social-links";
 import { footerNav, quoteCta } from "@/lib/content/navigation";
 import { ui } from "@/lib/i18n/dictionary";
 import { href } from "@/lib/i18n/routes";
-import { site, whatsappUrl } from "@/lib/site";
+import { site, socialProfiles, whatsappUrl } from "@/lib/site";
 import type { Locale } from "@/lib/i18n/config";
 
 /**
@@ -17,6 +18,9 @@ export function SiteFooter({ locale }: { locale: Locale }) {
   const columns = footerNav(locale);
   const cta = quoteCta(locale);
   const footerWhatsapp = whatsappUrl(ui.whatsappPrefill[locale]);
+  // Decides the contact row's column count, so the row does not keep a gap
+  // for profiles that are not configured.
+  const hasSocial = socialProfiles().length > 0;
 
   return (
     <footer className="mt-auto border-t bg-ink text-white/70">
@@ -89,8 +93,12 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           There is no `tel:` link: the business does not take voice calls, so
           the footer does not offer one.
         */}
-        {site.contact.email || site.contact.phone ? (
-          <div className="mt-10 grid gap-7 border-t border-white/10 pt-7 sm:grid-cols-2">
+        {site.contact.email || site.contact.phone || hasSocial ? (
+          <div
+            className={`mt-10 grid gap-7 border-t border-white/10 pt-7 sm:grid-cols-2 ${
+              hasSocial ? "lg:grid-cols-3" : ""
+            }`}
+          >
             {site.contact.email ? (
               <div>
                 <p className="text-xs tracking-[0.18em] text-white/45 uppercase">
@@ -123,6 +131,8 @@ export function SiteFooter({ locale }: { locale: Locale }) {
                 </a>
               </div>
             ) : null}
+
+            <SocialLinks locale={locale} />
           </div>
         ) : null}
 

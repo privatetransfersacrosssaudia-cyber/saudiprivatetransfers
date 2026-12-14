@@ -90,6 +90,10 @@ export const ui = {
     en: "Email",
     ar: "البريد الإلكتروني",
   },
+  footerFollowLabel: {
+    en: "Follow",
+    ar: "تابعنا",
+  },
   /** Contact bar, above the header. */
   contactBarGeneral: {
     en: "Enquiries",

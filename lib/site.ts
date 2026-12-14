@@ -60,9 +60,54 @@ export const site = {
     phone: "+966539013457" as string | null,
     whatsapp: "966539013457" as string | null,
   },
+  /**
+   * Public profiles for the business.
+   *
+   * These are rendered in the footer and, more importantly, emitted as
+   * `sameAs` on the Organization in the JSON-LD: that is how a search engine
+   * is told these accounts and this domain are one entity rather than four
+   * unrelated things with similar names.
+   *
+   * **Canonical profile URLs only.** The Pinterest account was supplied as a
+   * `pin.it` short link, which resolves to the profile with an `invite_code`
+   * and `sender` attached. That form is a personal invitation, not an
+   * address: it carries a token that does not belong in public markup, and a
+   * shortener can expire or be re-pointed, which would break `sameAs` and
+   * send the entity signal somewhere else. The resolved, parameter-free URL
+   * is stored instead.
+   *
+   * A value left as null is hidden rather than published as a dead link.
+   */
+  social: {
+    instagram: "https://www.instagram.com/privatetransfersacrosssaudia/" as string | null,
+    facebook: "https://www.facebook.com/profile.php?id=61597530902042" as string | null,
+    pinterest: "https://www.pinterest.com/acrosssaudia/" as string | null,
+  },
   /** Areas the service is positioned around, nationwide rather than one city. */
   serviceArea: "Saudi Arabia",
 } as const;
+
+export type SocialKey = keyof typeof site.social;
+
+/**
+ * The configured profile URLs, in a stable order, skipping any left null.
+ *
+ * Used by both the footer and the Organization's `sameAs`, so the two can
+ * never disagree about which accounts the business claims.
+ */
+export function socialProfiles(): { key: SocialKey; label: string; url: string }[] {
+  const labels: Record<SocialKey, string> = {
+    instagram: "Instagram",
+    facebook: "Facebook",
+    pinterest: "Pinterest",
+  };
+  // flatMap rather than map+filter: returning [] for an unset profile
+  // narrows `url` to string without a type predicate to get wrong.
+  return (Object.keys(labels) as SocialKey[]).flatMap((key) => {
+    const url = site.social[key];
+    return url ? [{ key, label: labels[key], url }] : [];
+  });
+}
 
 export const absoluteUrl = (path = "/") =>
   new URL(path, site.url || "https://privatetransfersacrosssaudia.com").toString();
