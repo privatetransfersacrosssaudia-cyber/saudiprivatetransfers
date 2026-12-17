@@ -37,17 +37,87 @@ import { absoluteUrl } from "@/lib/site";
  * ignores this file, and the proxy redirects anyone without a session before a
  * page renders at all.
  *
+ *
+ * ## AI crawlers are allowed, explicitly
+ *
+ * The `*` rule above already allowed every AI crawler — a wildcard group
+ * covers an agent that has no group of its own, and none of them were ever
+ * blocked here. Checked against production, GPTBot, ClaudeBot, OAI-SearchBot,
+ * PerplexityBot, Google-Extended, Applebot-Extended, meta-externalagent,
+ * Bytespider and CCBot all received 200.
+ *
+ * They are named anyway, for one reason: so that the intent is legible. A
+ * reader of this file — or of robots.txt — can see that access is deliberate
+ * rather than an oversight nobody has got round to closing.
+ *
+ * ### The trap this avoids
+ *
+ * robots.txt groups are not additive. A crawler obeys the single most
+ * specific group that names it and ignores every other group, `*` included.
+ * So naming an agent without repeating the CRM disallow would *grant* it
+ * `/admin/` — the named group would be the only one it reads, and that group
+ * would have no disallow in it. Every rule here therefore carries the same
+ * disallow list, and it is derived from one constant rather than written
+ * twice.
+ *
+ * ### Two kinds of agent, both listed
+ *
+ * Some of these fetch pages to train on. Others fetch a page at the moment
+ * someone asks a question, and cite it in the answer — `OAI-SearchBot`,
+ * `ChatGPT-User`, `Perplexity-User`, `Claude-User` and `DuckAssistBot` are of
+ * that second kind, and they are the ones that can actually send a visitor.
+ * Blocking the first kind does not stop the second, but the two groups are
+ * easy to confuse, so neither is blocked and the distinction is written down
+ * here instead of being rediscovered later.
+ *
+ * `Google-Extended` and `Applebot-Extended` are not crawlers at all: they are
+ * training-use controls for content Googlebot and Applebot have already
+ * fetched. Listing them changes no crawling, and withholding them would not
+ * have changed any either.
  * robots.txt and sitemap.xml themselves keep no trailing slash: Next.js
  * exempts paths with a file extension from `trailingSlash: true`.
  */
+/**
+ * Agents that identify themselves as AI crawlers, assistants or answer
+ * engines. Named so the allowance is on the record; see the header.
+ */
+const AI_AGENTS = [
+  // OpenAI: training crawler, search index crawler, live user-triggered fetch.
+  "GPTBot",
+  "OAI-SearchBot",
+  "ChatGPT-User",
+  // Anthropic.
+  "ClaudeBot",
+  "Claude-User",
+  "Claude-SearchBot",
+  "anthropic-ai",
+  // Perplexity: index crawler and live user-triggered fetch.
+  "PerplexityBot",
+  "Perplexity-User",
+  // Training-use controls rather than crawlers.
+  "Google-Extended",
+  "Applebot-Extended",
+  // Others that publish a named agent.
+  "meta-externalagent",
+  "DuckAssistBot",
+  "MistralAI-User",
+  "Amazonbot",
+  "Bytespider",
+  "cohere-ai",
+  "YouBot",
+  "CCBot",
+];
+
 export default function robots(): MetadataRoute.Robots {
+  // One list, applied to every group. A named group that omitted this would
+  // be granting that agent the CRM, because it would be the only group that
+  // agent reads. See the header.
+  const disallow = [`${CRM_BASE}/`];
+
   return {
     rules: [
-      {
-        userAgent: "*",
-        allow: "/",
-        disallow: [`${CRM_BASE}/`],
-      },
+      { userAgent: "*", allow: "/", disallow },
+      { userAgent: AI_AGENTS, allow: "/", disallow },
     ],
     sitemap: absoluteUrl("/sitemap.xml"),
     host: absoluteUrl("/"),

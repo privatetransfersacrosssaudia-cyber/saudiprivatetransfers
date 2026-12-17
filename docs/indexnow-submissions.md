@@ -1,0 +1,285 @@
+# IndexNow submission log
+
+Every run of `scripts/submit-indexnow.mjs` appends a section here. The script
+also reads this file: `--unsubmitted` announces the sitemap paths it does not
+already find below.
+
+Keep it in the repository. Before this file existed, submissions were made by
+throwaway scripts in a temp directory and nothing recorded what was sent —
+answering "has this URL ever been announced?" meant reading those scripts back
+out of a folder a reboot clears, and three had already been overwritten.
+
+**Acceptance is not indexing.** A `200` from an endpoint means the URLs were
+queued for crawling. Whether a page is indexed, and how it ranks, stays the
+search engine's decision. See `docs/indexnow.md` for the protocol itself.
+
+**Do not re-run this over the whole sitemap on a schedule.** Announcing
+unchanged URLs repeatedly is the one habit that gets a key ignored. Announce on
+change.
+
+---
+
+## Before 2026-12-17 — reconstructed, incomplete
+
+Recovered from the throwaway scripts still on disk when this log was created.
+It is a floor, not a full history: anything submitted during November used
+scripts that no longer exist, and the Dec 11 path list was overwritten the
+following day. A path missing from this section may still have been announced.
+
+### 2026-12-12 — 10 URLs
+
+The Dammam–Kuwait page and the pages that gained a link to it.
+
+```
+/en/dammam-to-kuwait/
+/ar/dammam-to-kuwait/
+/en/saudi-arabia-to-kuwait/
+/ar/saudi-arabia-to-kuwait/
+/en/dammam/
+/ar/dammam/
+/en/jubail/
+/ar/jubail/
+/en/city-to-city-transfers/
+/ar/city-to-city-transfers/
+```
+
+### 2026-12-12 — 10 URLs
+
+The Dammam–Doha page and the pages that gained a link to it.
+
+```
+/en/dammam-to-doha/
+/ar/dammam-to-doha/
+/en/saudi-arabia-to-qatar/
+/ar/saudi-arabia-to-qatar/
+/en/riyadh-to-doha/
+/ar/riyadh-to-doha/
+/en/dammam/
+/ar/dammam/
+/en/city-to-city-transfers/
+/ar/city-to-city-transfers/
+```
+
+### 2026-12-12 — 10 URLs
+
+The Bahrain–Dammam return leg and the pages that gained a link to it.
+
+```
+/en/bahrain-to-dammam/
+/ar/bahrain-to-dammam/
+/en/dammam-to-bahrain/
+/ar/dammam-to-bahrain/
+/en/saudi-arabia-to-bahrain/
+/ar/saudi-arabia-to-bahrain/
+/en/dammam-airport-transfers/
+/ar/dammam-airport-transfers/
+/en/city-to-city-transfers/
+/ar/city-to-city-transfers/
+```
+
+### 2026-12-12 — 4 URLs
+
+The two Ziyarat pages.
+
+```
+https://privatetransfersacrosssaudia.com/en/makkah-ziyarat-transfers/
+https://privatetransfersacrosssaudia.com/ar/makkah-ziyarat-transfers/
+https://privatetransfersacrosssaudia.com/en/madinah-ziyarat-transfers/
+https://privatetransfersacrosssaudia.com/ar/madinah-ziyarat-transfers/
+```
+
+### 2026-12-14 — 52 URLs
+
+Pages whose FAQ questions were renamed to remove near-duplicates.
+
+```
+/en/alula/
+/ar/alula/
+/en/cross-border-transfers/
+/ar/cross-border-transfers/
+/en/dammam/
+/ar/dammam/
+/en/dammam-to-bahrain/
+/ar/dammam-to-bahrain/
+/en/dammam-to-kuwait/
+/ar/dammam-to-kuwait/
+/en/jeddah/
+/ar/jeddah/
+/en/jeddah-airport-transfers/
+/ar/jeddah-airport-transfers/
+/en/jeddah-to-madinah/
+/ar/jeddah-to-madinah/
+/en/jeddah-to-makkah/
+/ar/jeddah-to-makkah/
+/en/madinah-airport-transfers/
+/ar/madinah-airport-transfers/
+/en/madinah-hotel-transfers/
+/ar/madinah-hotel-transfers/
+/en/madinah-ziyarat-transfers/
+/ar/madinah-ziyarat-transfers/
+/en/makkah/
+/ar/makkah/
+/en/makkah-hotel-transfers/
+/ar/makkah-hotel-transfers/
+/en/makkah-to-madinah/
+/ar/makkah-to-madinah/
+/en/makkah-ziyarat-transfers/
+/ar/makkah-ziyarat-transfers/
+/en/riyadh-airport-transfers/
+/ar/riyadh-airport-transfers/
+/en/riyadh-to-buraydah/
+/ar/riyadh-to-buraydah/
+/en/riyadh-to-dammam/
+/ar/riyadh-to-dammam/
+/en/riyadh-to-dubai/
+/ar/riyadh-to-dubai/
+/en/riyadh-to-hail/
+/ar/riyadh-to-hail/
+/en/riyadh-to-madinah/
+/ar/riyadh-to-madinah/
+/en/riyadh-to-makkah/
+/ar/riyadh-to-makkah/
+/en/saudi-arabia-to-uae/
+/ar/saudi-arabia-to-uae/
+/en/saudi-to-bahrain/
+/ar/saudi-to-bahrain/
+/en/taif/
+/ar/taif/
+```
+
+### 2026-12-14 — 18 URLs
+
+The two new Riyadh crossings, and the pages that gained a link to them.
+
+```
+/en/riyadh-to-bahrain/
+/ar/riyadh-to-bahrain/
+/en/riyadh-to-kuwait/
+/ar/riyadh-to-kuwait/
+/en/saudi-arabia-to-bahrain/
+/ar/saudi-arabia-to-bahrain/
+/en/saudi-arabia-to-kuwait/
+/ar/saudi-arabia-to-kuwait/
+/en/riyadh-to-al-khobar/
+/ar/riyadh-to-al-khobar/
+/en/dammam-to-bahrain/
+/ar/dammam-to-bahrain/
+/en/dammam-to-kuwait/
+/ar/dammam-to-kuwait/
+/en/riyadh-to-doha/
+/ar/riyadh-to-doha/
+/en/riyadh-to-dubai/
+/ar/riyadh-to-dubai/
+```
+
+---
+
+## 2026-12-17 — 100 URLs
+
+`www.bing.com` → 200 · `api.indexnow.org` → 200
+
+Catch-up pass: every sitemap path with no submission on record, including
+the nine regional airport pages and all four return legs.
+
+```
+/en/
+/en/riyadh/
+/en/riyadh-to-jeddah/
+/en/jeddah-to-riyadh/
+/en/dubai-to-riyadh/
+/en/doha-to-riyadh/
+/en/riyadh-to-qassim/
+/en/qassim-to-riyadh/
+/en/riyadh-to-taif/
+/en/riyadh-to-alula/
+/en/riyadh-railway-station-transfers/
+/en/riyadh-hotel-transfers/
+/en/jeddah-hotel-transfers/
+/en/jeddah-haramain-station-transfers/
+/en/umrah-transfers/
+/en/airport-transfers/
+/en/hotel-transfers/
+/en/ziyarat-transfers/
+/en/private-day-trips/
+/en/saudi-arabia-to-oman/
+/en/saudi-arabia-to-jordan/
+/en/alula-airport-transfers/
+/en/abha-airport-transfers/
+/en/taif-airport-transfers/
+/en/al-ahsa-airport-transfers/
+/en/tabuk-airport-transfers/
+/en/yanbu-airport-transfers/
+/en/qassim-airport-transfers/
+/en/jazan-airport-transfers/
+/en/najran-airport-transfers/
+/en/makkah-haramain-station-transfers/
+/en/madinah-haramain-station-transfers/
+/en/al-kharj/
+/en/diriyah/
+/en/shaqra/
+/en/rabigh/
+/en/madinah/
+/en/yanbu/
+/en/al-ahsa/
+/en/abha/
+/en/jazan/
+/en/najran/
+/en/tabuk/
+/en/buraydah/
+/en/unaizah/
+/en/credits/
+/en/about/
+/en/contact/
+/en/privacy/
+/en/terms/
+/ar/
+/ar/riyadh/
+/ar/riyadh-to-jeddah/
+/ar/jeddah-to-riyadh/
+/ar/dubai-to-riyadh/
+/ar/doha-to-riyadh/
+/ar/riyadh-to-qassim/
+/ar/qassim-to-riyadh/
+/ar/riyadh-to-taif/
+/ar/riyadh-to-alula/
+/ar/riyadh-railway-station-transfers/
+/ar/riyadh-hotel-transfers/
+/ar/jeddah-hotel-transfers/
+/ar/jeddah-haramain-station-transfers/
+/ar/umrah-transfers/
+/ar/airport-transfers/
+/ar/hotel-transfers/
+/ar/ziyarat-transfers/
+/ar/private-day-trips/
+/ar/saudi-arabia-to-oman/
+/ar/saudi-arabia-to-jordan/
+/ar/alula-airport-transfers/
+/ar/abha-airport-transfers/
+/ar/taif-airport-transfers/
+/ar/al-ahsa-airport-transfers/
+/ar/tabuk-airport-transfers/
+/ar/yanbu-airport-transfers/
+/ar/qassim-airport-transfers/
+/ar/jazan-airport-transfers/
+/ar/najran-airport-transfers/
+/ar/makkah-haramain-station-transfers/
+/ar/madinah-haramain-station-transfers/
+/ar/al-kharj/
+/ar/diriyah/
+/ar/shaqra/
+/ar/rabigh/
+/ar/madinah/
+/ar/yanbu/
+/ar/al-ahsa/
+/ar/abha/
+/ar/jazan/
+/ar/najran/
+/ar/tabuk/
+/ar/buraydah/
+/ar/unaizah/
+/ar/credits/
+/ar/about/
+/ar/contact/
+/ar/privacy/
+/ar/terms/
+```

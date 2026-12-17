@@ -53,6 +53,10 @@ next-env.d.ts
 # The IndexNow note explains a cryptic hex file in public/ and holds no
 # private data, so it travels with the repo like the image credits do.
 !/docs/indexnow.md
+# The submission log is written by scripts/submit-indexnow.mjs and read
+# back by it. Kept locally it answers nothing: the whole point is that the
+# record outlives the machine that made it. It lists public URLs only.
+!/docs/indexnow-submissions.md
 
 # Cloudflare (OpenNext) build output and local Worker state
 /.open-next/
