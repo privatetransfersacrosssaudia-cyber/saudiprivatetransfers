@@ -73,8 +73,8 @@ export const makkahMadinah = {
       ar: "النقل الخاص بين مكة المكرمة والمدينة المنورة — في الاتجاهين",
     },
     description: {
-      en: "Private car between the two holy cities, about 440–450 km. Pickup and drop-off at hotels, the road itself, an honest comparison with the Haramain train, and how to get a written quotation.",
-      ar: "سيارة خاصة بين المدينتين المقدستين، نحو 440–450 كم. الاستقبال والتوصيل من الفنادق، وتفاصيل الطريق، ومقارنة صادقة مع قطار الحرمين، وكيفية الحصول على عرض سعر مكتوب.",
+      en: "Private car between the two holy cities, about 440–450 km. Hotel pickup and drop-off, the road itself, and an honest comparison with the train.",
+      ar: "سيارة خاصة بين المدينتين المقدستين، نحو 440–450 كم. الاستقبال والتوصيل من الفنادق، وتفاصيل الطريق، ومقارنة صادقة مع قطار الحرمين.",
     },
   },
 

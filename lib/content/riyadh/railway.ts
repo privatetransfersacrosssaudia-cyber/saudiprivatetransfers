@@ -47,7 +47,7 @@ export const riyadhRailway: StationPageContent = {
       ar: "نقل خاص من محطات قطار الرياض | اطلب عرض سعر",
     },
     description: {
-      en: "Private transfers to and from both of Riyadh's railway stations — Riyadh East on the Dammam line and Riyadh North at Thumamah on the northern line. Which one you need, and a quotation.",
+      en: "Private transfers to both Riyadh railway stations — Riyadh East on the Dammam line, Riyadh North at Thumamah. Which one you need, and a quotation.",
       ar: "نقل خاص من محطتي قطار الرياض وإليهما — الرياض الشرقية على خط الدمام، ومحطة الشمال في الثمامة. أي محطة تحتاج، وعرض سعر مكتوب.",
     },
   },

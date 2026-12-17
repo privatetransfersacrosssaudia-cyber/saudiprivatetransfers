@@ -80,8 +80,8 @@ export const jazan: JazanContent = {
       ar: "توصيل خاص في جازان وصبيا وأبو عريش | المطار والتنقلات",
     },
     description: {
-      en: "Private transfers in Jazan city, Sabya and Abu Arish with our local drivers, including pickups and drop-offs at Jazan's King Abdullah bin Abdulaziz International Airport. Send your addresses for a quotation.",
-      ar: "توصيل خاص في مدينة جازان وصبيا وأبو عريش مع سائقينا المحليين، ويشمل الاستقبال والتوصيل في مطار الملك عبدالله بن عبدالعزيز الدولي بجازان. أرسل عنوان الانطلاق والوجهة واحصل على عرض سعر.",
+      en: "Private transfers in Jazan city, Sabya and Abu Arish with local drivers, including King Abdullah bin Abdulaziz Airport. Send your addresses for a quote.",
+      ar: "توصيل خاص في مدينة جازان وصبيا وأبو عريش مع سائقينا المحليين، ويشمل مطار الملك عبدالله بن عبدالعزيز. أرسل عنوانك واحصل على عرض سعر.",
     },
   },
 

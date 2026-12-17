@@ -81,8 +81,8 @@ export const cityToCity = {
       ar: "النقل بين المدن في السعودية | سيارة خاصة",
     },
     description: {
-      en: "Private car and driver between Saudi cities — Riyadh, Jeddah, Makkah, Madinah, Dammam and beyond. One vehicle reserved for your party, door to door. Send both ends of the journey for a written quotation.",
-      ar: "سيارة خاصة مع سائق بين مدن السعودية — الرياض وجدة ومكة والمدينة والدمام وغيرها. مركبة محجوزة لمجموعتك وحدها، من الباب إلى الباب. أرسل طرفَي الرحلة واحصل على عرض سعر مكتوب.",
+      en: "Private car and driver between Saudi cities — Riyadh, Jeddah, Makkah, Madinah, Dammam and beyond. Door to door, one vehicle for your party.",
+      ar: "سيارة خاصة مع سائق بين مدن السعودية — الرياض وجدة ومكة والمدينة والدمام وغيرها. من الباب إلى الباب. أرسل طرفَي الرحلة واحصل على عرض سعر.",
     },
   },
 

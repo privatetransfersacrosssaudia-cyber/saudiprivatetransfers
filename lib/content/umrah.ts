@@ -84,8 +84,8 @@ export const umrah = {
       ar: "نقل العمرة | سيارة خاصة بين جدة ومكة والمدينة",
     },
     description: {
-      en: "Private transfers for an Umrah trip, booked as one arrangement: Jeddah airport to your Makkah hotel, the road to Madinah, and the departure run. Send your itinerary for a written quotation.",
-      ar: "نقل خاص لرحلة العمرة يُحجز ترتيبًا واحدًا: من مطار جدة إلى فندقك في مكة المكرمة، والطريق إلى المدينة المنورة، ورحلة المغادرة. أرسل برنامج رحلتك واحصل على عرض سعر مكتوب.",
+      en: "Private transfers for an Umrah trip, booked as one arrangement: Jeddah airport to your Makkah hotel, the road to Madinah, and the departure run.",
+      ar: "نقل خاص لرحلة العمرة يُحجز ترتيبًا واحدًا: من مطار جدة إلى فندقك في مكة المكرمة، والطريق إلى المدينة المنورة، ورحلة المغادرة.",
     },
   },
 

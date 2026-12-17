@@ -153,7 +153,7 @@ export const uae: CountryPage = {
       ar: "نقل خاص من السعودية إلى الإمارات | سيارة وسائق",
     },
     description: {
-      en: "Private car and driver from anywhere in Saudi Arabia to Dubai, Abu Dhabi and other UAE cities, by the Al Batha crossing. Written quotation before anything is confirmed.",
+      en: "Private car and driver from anywhere in Saudi Arabia to Dubai, Abu Dhabi and other UAE cities by the Al Batha crossing. Quoted in writing first.",
       ar: "سيارة خاصة وسائق من أي مكان في السعودية إلى دبي وأبوظبي ومدن الإمارات، عبر منفذ البطحاء. عرض سعر مكتوب قبل أي تأكيد.",
     },
   },
@@ -1598,7 +1598,7 @@ export const jordan: CountryPage = {
       ar: "نقل خاص من السعودية إلى الأردن | سيارة وسائق",
     },
     description: {
-      en: "Private car and driver from Saudi Arabia to Amman, Aqaba and Petra, by the Haditha, Halat Ammar or Durra crossing. Written quotation before anything is confirmed.",
+      en: "Private car and driver from Saudi Arabia to Amman, Aqaba and Petra by the Haditha, Halat Ammar or Durra crossing. Quoted in writing first.",
       ar: "سيارة خاصة وسائق من السعودية إلى عمّان والعقبة والبتراء، عبر منفذ الحديثة أو حالة عمار أو الدرة. عرض سعر مكتوب قبل أي تأكيد.",
     },
   },

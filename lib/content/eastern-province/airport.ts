@@ -61,7 +61,7 @@ export const dammamAirport = {
       ar: "النقل من مطار الدمام — الملك فهد الدولي (DMM)",
     },
     description: {
-      en: "Private car from King Fahd International to Dammam, Dhahran and Al Khobar — three cities at three different distances. Arrivals timed to your flight, quoted on your address.",
+      en: "Private car from King Fahd International to Dammam, Dhahran and Al Khobar — three cities, three distances. Arrivals timed to your flight.",
       ar: "سيارة خاصة من مطار الملك فهد الدولي إلى الدمام والظهران والخبر — ثلاث مدن على ثلاث مسافات مختلفة. استقبال مضبوط على رحلتك، وتسعير وفق عنوانك.",
     },
   },

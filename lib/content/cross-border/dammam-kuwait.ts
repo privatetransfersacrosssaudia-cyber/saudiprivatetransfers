@@ -152,8 +152,8 @@ export const dammamToKuwait: DammamKuwaitPage = {
       ar: "سيارة خاصة من الدمام إلى الكويت | من 500 ريال",
     },
     description: {
-      en: "Private car and driver from Dammam or Al Khobar north to Khafji or through to Kuwait City. 470 km, about five hours plus the border. From 500 SAR per vehicle, one way, quoted in writing.",
-      ar: "سيارة خاصة وسائق من الدمام أو الخبر شمالًا إلى الخفجي أو متابعةً إلى مدينة الكويت. 470 كم، نحو خمس ساعات إضافة إلى المعبر. من 500 ريال للمركبة ذهابًا، بعرض سعر مكتوب.",
+      en: "From 500 SAR per vehicle: private car from Dammam or Al Khobar north to Khafji or Kuwait City. 470 km, about five hours plus the border.",
+      ar: "من 500 ريال للمركبة: سيارة خاصة من الدمام أو الخبر شمالًا إلى الخفجي أو مدينة الكويت. 470 كم، نحو خمس ساعات إضافة إلى المعبر.",
     },
   },
   crumbLabel: { en: "Dammam to Kuwait", ar: "من الدمام إلى الكويت" },

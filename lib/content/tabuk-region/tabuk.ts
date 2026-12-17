@@ -93,7 +93,7 @@ export const tabuk: TabukContent = {
 
   seo: {
     title: {
-      en: "Tabuk Private Transfers & Airport Transfers | Request a Quote",
+      en: "Tabuk Private Transfers | Airport, Hotels and Intercity",
       ar: "النقل الخاص في تبوك والتوصيل من المطار | اطلب عرض سعر",
     },
     description: {

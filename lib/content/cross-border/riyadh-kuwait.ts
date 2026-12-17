@@ -124,8 +124,8 @@ export const riyadhToKuwait: RiyadhKuwaitPage = {
       ar: "من الرياض إلى الكويت بسيارة خاصة | سعر السبعة مقاعد",
     },
     description: {
-      en: "Private car and driver from Riyadh to Kuwait City — 680–715 km north-east, about 7½ hours of driving before the border. The rate card prices the seven-seat SUV; the rest are quoted per journey.",
-      ar: "سيارة خاصة وسائق من الرياض إلى مدينة الكويت — 680–715 كم شمالًا شرقًا، ونحو 7½ ساعة قيادة قبل المعبر. تُسعّر القائمة سيارة السبعة مقاعد، وما سواها يُسعَّر لكل رحلة.",
+      en: "Private car from Riyadh to Kuwait City — 680–715 km north-east, about 7½ hours before the border. The seven-seat SUV is priced; the rest per journey.",
+      ar: "سيارة خاصة من الرياض إلى مدينة الكويت — 680–715 كم، ونحو 7½ ساعة قيادة قبل المعبر. سيارة السبعة مقاعد مُسعّرة، وما سواها لكل رحلة.",
     },
   },
 

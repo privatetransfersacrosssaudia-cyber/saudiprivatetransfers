@@ -45,7 +45,7 @@ export const madinahStation = {
       ar: "النقل من محطة قطار الحرمين بالمدينة | من الفندق إلى القطار",
     },
     description: {
-      en: "Private transfers between Madinah hotels and the Haramain station in Knowledge Economic City, about 7 km out. Give us your train and we set the pickup back from it.",
+      en: "Private transfers between Madinah hotels and the Haramain station at Knowledge Economic City, 7 km out. Give us your train and we set the pickup.",
       ar: "نقل خاص بين فنادق المدينة المنورة ومحطة قطار الحرمين في مدينة المعرفة الاقتصادية، على نحو 7 كم. أعطنا رقم قطارك ونحدّد الاستقبال رجوعًا منه.",
     },
   },

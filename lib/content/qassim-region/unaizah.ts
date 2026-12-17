@@ -82,7 +82,7 @@ export const unaizah: UnaizahContent = {
       ar: "توصيل خاص في عنيزة | داخل المدينة والفنادق وبريدة",
     },
     description: {
-      en: "Private transfers in Unaizah, Al-Qassim: local journeys, hotel pickups, the airport at Buraydah and the road there, with a guide to Al-Musawkaf and Najdi heritage.",
+      en: "Private transfers in Unaizah, Al-Qassim — local journeys, hotel pickups, and the airport at Buraydah, with a guide to Al-Musawkaf and Najdi heritage.",
       ar: "توصيل خاص في عنيزة بالقصيم: التنقل داخل المدينة، والفنادق، ومطار بريدة والطريق إليها، مع دليل إلى سوق المسوكف والتراث النجدي.",
     },
   },

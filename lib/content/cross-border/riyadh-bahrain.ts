@@ -131,7 +131,7 @@ export const riyadhToBahrain: RiyadhBahrainPage = {
       ar: "من الرياض إلى البحرين بسيارة خاصة | عبر الجسر",
     },
     description: {
-      en: "Private car and driver from Riyadh to Manama and other Bahrain addresses — 458–482 km east, then the King Fahd Causeway. Starting prices per vehicle, confirmed in writing.",
+      en: "Private car from Riyadh to Manama and other Bahrain addresses — 458–482 km east, then the King Fahd Causeway. Starting prices per vehicle, in writing.",
       ar: "سيارة خاصة وسائق من الرياض إلى المنامة وعناوين البحرين — 458–482 كم شرقًا ثم جسر الملك فهد. أسعار بداية للمركبة تُعتمد كتابةً.",
     },
   },

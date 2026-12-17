@@ -70,11 +70,11 @@ export const jeddahMadinah = {
 
   seo: {
     title: {
-      en: "Jeddah to Madinah by private car — and when the train is better",
-      ar: "من جدة إلى المدينة المنورة بسيارة خاصة — ومتى يكون القطار أفضل",
+      en: "Jeddah to Madinah by private car — or by Haramain train?",
+      ar: "من جدة إلى المدينة المنورة: سيارة خاصة أم قطار الحرمين؟",
     },
     description: {
-      en: "The road north is about 405–450 km and four to five hours. The Haramain train does it in under two. Here is who the car is actually for, and how to get a written quotation.",
+      en: "The road north is 405–450 km and four to five hours; the Haramain train does it in under two. Here is who the private car is actually for.",
       ar: "الطريق شمالًا نحو 405–450 كم وأربع إلى خمس ساعات. وقطار الحرمين يقطعه في أقل من ساعتين. وهنا بيان لمن تناسبه السيارة فعلًا، وكيف تحصل على عرض سعر مكتوب.",
     },
   },

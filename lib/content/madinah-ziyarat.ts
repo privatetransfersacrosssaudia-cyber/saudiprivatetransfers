@@ -90,7 +90,7 @@ export const madinahZiyarat = {
       ar: "النقل للزيارة في المدينة المنورة | سيارة خاصة",
     },
     description: {
-      en: "Private transport for Ziyarat visits around Madinah — Quba to the south, Uhud to the north, Qiblatain and the Seven Mosques west. Choose your stops and send one itinerary for a written quotation.",
+      en: "Private transport for Ziyarat around Madinah — Quba to the south, Uhud to the north, Qiblatain and the Seven Mosques. Send one itinerary for a quote.",
       ar: "نقل خاص لزيارات المدينة المنورة — قباء جنوبًا، وأحد شمالًا، والقبلتين والمساجد السبعة غربًا. اختر محطاتك وأرسل برنامجًا واحدًا للحصول على عرض سعر مكتوب.",
     },
   },

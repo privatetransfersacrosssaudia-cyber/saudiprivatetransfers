@@ -38,8 +38,8 @@ export const dohaToRiyadh: LongHaulPage = {
       ar: "من الدوحة إلى الرياض برًّا | سيارة خاصة عبر أبو سمرة",
     },
     description: {
-      en: "Private car with driver from Doha to Riyadh through Abu Samra and Salwa — 570–600 km, 5.5–6.5 hours driving plus the border, which comes early on this direction. Mid-size SUV from 1,500 SAR. Onward legs to Makkah and Madinah quoted together.",
-      ar: "سيارة خاصة بسائق من الدوحة إلى الرياض عبر أبو سمرة وسلوى — 570–600 كم و5.5–6.5 ساعة قيادة إضافة إلى المعبر، وهو يأتي مبكرًا في هذا الاتجاه. دفع رباعي متوسط من 1,500 ريال. والمراحل التالية إلى مكة والمدينة تُسعَّر معًا.",
+      en: "Mid-size SUV from 1,500 SAR: private car from Doha to Riyadh through Abu Samra and Salwa, 570–600 km. The border comes early in this direction.",
+      ar: "دفع رباعي متوسط من 1,500 ريال: سيارة خاصة من الدوحة إلى الرياض عبر أبو سمرة وسلوى، 570–600 كم. والمعبر يأتي مبكرًا في هذا الاتجاه.",
     },
   },
 

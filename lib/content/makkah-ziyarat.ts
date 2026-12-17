@@ -85,7 +85,7 @@ export const makkahZiyarat = {
       ar: "النقل للزيارة في مكة | سيارة خاصة لزياراتك",
     },
     description: {
-      en: "Private transport for Ziyarat visits around Makkah — choose your places, we quote the journey. Hotel pickup, a vehicle kept for your party, and an honest note on what each stop involves.",
+      en: "Private transport for Ziyarat around Makkah — choose your places and we quote the journey. Hotel pickup, and a vehicle kept for your party alone.",
       ar: "نقل خاص لزيارات مكة المكرمة — اختر مواضعك ونسعّر الرحلة. استقبال من الفندق، ومركبة محجوزة لمجموعتك، وبيان صادق لما يتطلبه كل موضع.",
     },
   },

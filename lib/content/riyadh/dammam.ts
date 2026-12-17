@@ -22,8 +22,8 @@ export const riyadhToDammam: RoutePageContent = {
       ar: "نقل خاص من الرياض إلى الدمام | اطلب عرض سعر",
     },
     description: {
-      en: "Private transfer from Riyadh to Dammam — about 400 km and 3.5–4.5 hours east on Highway 40. Door-to-door for families, business travel and luggage the train cannot take. Request a quotation.",
-      ar: "نقل خاص من الرياض إلى الدمام — نحو 400 كم و3.5–4.5 ساعات شرقًا عبر طريق 40. من الباب إلى الباب للعائلات ورحلات العمل والأمتعة التي لا يستوعبها القطار. اطلب عرض سعر.",
+      en: "Private transfer from Riyadh to Dammam — about 400 km and 3.5–4.5 hours east on Highway 40. Door to door, with room for luggage the train cannot take.",
+      ar: "نقل خاص من الرياض إلى الدمام — نحو 400 كم و3.5–4.5 ساعات شرقًا عبر طريق 40. من الباب إلى الباب، وللأمتعة التي لا يستوعبها القطار.",
     },
   },
 

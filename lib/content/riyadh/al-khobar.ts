@@ -23,8 +23,8 @@ export const riyadhToAlKhobar: RoutePageContent = {
       ar: "نقل خاص من الرياض إلى الخبر | اطلب عرض سعر",
     },
     description: {
-      en: "Private car or van from Riyadh to Al Khobar — around 420 km and roughly 4 hours east. Corniche hotels, Dhahran, and onward to the King Fahd Causeway. Send your journey details for a price.",
-      ar: "سيارة خاصة أو ڤان من الرياض إلى الخبر — نحو 420 كم وقرابة 4 ساعات شرقًا. فنادق الكورنيش والظهران والمتابعة إلى جسر الملك فهد. أرسل تفاصيل رحلتك للحصول على السعر.",
+      en: "Private car or van from Riyadh to Al Khobar — about 420 km and roughly 4 hours east. Corniche hotels, Dhahran, and on to the King Fahd Causeway.",
+      ar: "سيارة خاصة أو ڤان من الرياض إلى الخبر — نحو 420 كم وقرابة 4 ساعات شرقًا. فنادق الكورنيش والظهران والمتابعة إلى جسر الملك فهد.",
     },
   },
 

@@ -115,7 +115,7 @@ export const jeddahAirport: JeddahAirportContent = {
       ar: "نقل خاص من مطار جدة | الملك عبدالعزيز | عرض سعر",
     },
     description: {
-      en: "Private transfers at King Abdulaziz International Airport — met inside the terminal, the terminal confirmed from your flight, and honest guidance on Makkah, Madinah and the train.",
+      en: "Private transfers at King Abdulaziz International Airport — met inside the terminal, which is confirmed from your flight. Makkah and Madinah quoted too.",
       ar: "نقل خاص في مطار الملك عبدالعزيز الدولي — استقبال داخل الصالة، والصالة تُحدَّد من رحلتك، وإرشاد صادق عن مكة والمدينة والقطار.",
     },
   },

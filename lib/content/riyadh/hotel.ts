@@ -45,7 +45,7 @@ export const riyadhHotel: HotelPageContent = {
       ar: "نقل خاص من فنادق الرياض | اطلب عرض سعر",
     },
     description: {
-      en: "Private transfers to and from Riyadh hotels — a named entrance rather than a guess, a driver who knows which door, and a price agreed in writing before anything is booked.",
+      en: "Private transfers to and from Riyadh hotels — a named entrance rather than a guess, and a price agreed in writing before anything is booked.",
       ar: "نقل خاص من فنادق الرياض وإليها — مدخل محدد بالاسم لا بالتخمين، وسائق يعرف أي باب، وسعر متفق عليه مكتوبًا قبل أي حجز.",
     },
   },

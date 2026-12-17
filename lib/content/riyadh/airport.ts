@@ -46,7 +46,7 @@ export const riyadhAirport: AirportPageContent = {
       ar: "نقل خاص من مطار الرياض | اطلب عرض سعر",
     },
     description: {
-      en: "Private transfers at King Khalid International Airport — arrivals met inside the terminal, departures timed back from your flight, hotel and intercity connections. Request a quotation.",
+      en: "Private transfers at King Khalid International Airport — arrivals met inside the terminal, departures timed back from your flight. Request a quotation.",
       ar: "نقل خاص في مطار الملك خالد الدولي — استقبال القادمين داخل الصالة، ومواعيد المغادرة محسوبة تراجعيًا من رحلتك، وربط الفنادق والمدن. اطلب عرض سعر.",
     },
   },

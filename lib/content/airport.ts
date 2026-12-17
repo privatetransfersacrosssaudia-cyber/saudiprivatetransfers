@@ -83,8 +83,8 @@ export const airport = {
       ar: "النقل من المطارات في السعودية | سيارة خاصة مع سائق",
     },
     description: {
-      en: "Private airport transfers across Saudi Arabia — arrivals met from your flight number, departures timed back from check-in, and one vehicle reserved for your party. Send your flight and address for a written quotation.",
-      ar: "نقل خاص من مطارات السعودية وإليها — استقبال القادمين وفق رقم رحلتك، ومغادرة محسوبة من موعد إجراءات السفر، ومركبة محجوزة لمجموعتك وحدها. أرسل رحلتك وعنوانك واحصل على عرض سعر مكتوب.",
+      en: "Private airport transfers across Saudi Arabia. Arrivals met from your flight number, departures timed back from check-in. Send your flight for a quote.",
+      ar: "نقل خاص من مطارات السعودية وإليها. استقبال وفق رقم رحلتك، ومغادرة محسوبة من موعد الإجراءات. أرسل رحلتك واحصل على عرض سعر مكتوب.",
     },
   },
 

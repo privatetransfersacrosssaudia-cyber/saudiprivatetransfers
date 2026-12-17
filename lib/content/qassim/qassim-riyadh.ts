@@ -44,7 +44,7 @@ export const qassimToRiyadh: QassimPage = {
       ar: "نقل خاص من القصيم إلى الرياض | يبدأ من 600 ريال",
     },
     description: {
-      en: "Private car from Buraydah, Unaizah, Ar Rass or anywhere in Qassim back to Riyadh — the airport, a morning appointment or your door. 345 km, about 3 hours 30 minutes, from 600 SAR.",
+      en: "From 600 SAR: private car from Buraydah, Unaizah, Ar Rass or anywhere in Qassim back to Riyadh. 345 km, about 3 hours 30 minutes, door to door.",
       ar: "سيارة خاصة من بريدة أو عنيزة أو الرس أو أي مكان في القصيم عائدًا إلى الرياض — المطار أو موعد صباحي أو باب بيتك. 345 كم، نحو 3 ساعات و30 دقيقة، من 600 ريال.",
     },
   },

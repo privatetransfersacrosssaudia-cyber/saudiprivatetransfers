@@ -47,7 +47,7 @@ export const makkahStation = {
       ar: "النقل من محطة قطار الحرمين في مكة | من المحطة إلى الفندق",
     },
     description: {
-      en: "Private transfers between Makkah's Haramain station at al-Rusaifa and your hotel — about 3 km. Give us your train and we set the pickup from it. Written quotation first.",
+      en: "Private transfers between Makkah's Haramain station at al-Rusaifa and your hotel, about 3 km. Give us your train and we set the pickup from it.",
       ar: "نقل خاص بين محطة قطار الحرمين في الرصيفة بمكة وفندقك — نحو 3 كم. أعطنا رقم القطار ونضبط الاستقبال عليه. عرض سعر مكتوب أولًا.",
     },
   },

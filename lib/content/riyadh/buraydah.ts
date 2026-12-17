@@ -29,7 +29,7 @@ export const riyadhToBuraydah: RoutePageContent = {
       ar: "نقل خاص من الرياض إلى بريدة | سعر وحجز",
     },
     description: {
-      en: "Private transfer from Riyadh to Buraydah — about 360 km and 3.5 to 4.5 hours north on Highway 65. Door to door, up and back in a day, or weighed honestly against the train.",
+      en: "Private transfer from Riyadh to Buraydah — about 360 km and 3.5 to 4.5 hours north on Highway 65. Door to door, up and back in a day if you need it.",
       ar: "نقل خاص من الرياض إلى بريدة — نحو 360 كم و3.5 إلى 4.5 ساعة شمالًا على طريق 65. من الباب إلى الباب، ذهابًا وعودة في يوم، أو مقارنة صادقة مع القطار.",
     },
   },

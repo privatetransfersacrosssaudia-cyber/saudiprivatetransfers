@@ -90,7 +90,7 @@ export const abha: AbhaContent = {
       ar: "توصيل خاص في أبها وخميس مشيط | المطار والتنقلات",
     },
     description: {
-      en: "Private transfers in Abha and Khamis Mushait with our local drivers, including pickups and drop-offs at Abha International Airport. Send your addresses for a written quotation.",
+      en: "Private transfers in Abha and Khamis Mushait with local drivers, including Abha International Airport pickups. Send your addresses for a quote.",
       ar: "توصيل خاص في أبها وخميس مشيط مع سائقينا المحليين، ويشمل الاستقبال والتوصيل في مطار أبها الدولي. أرسل عنوان الانطلاق والوجهة واحصل على عرض سعر مكتوب.",
     },
   },

@@ -32,7 +32,7 @@ export const riyadhToTaif: RoutePageContent = {
       ar: "نقل خاص من الرياض إلى الطائف | اطلب عرض سعر",
     },
     description: {
-      en: "Private transfer from Riyadh to Taif — about 790 km and 8 to 9 hours west, climbing from the Najd plateau to the Hejaz highlands. Door to door for families and summer travel.",
+      en: "Private transfer from Riyadh to Taif — about 790 km and 8 to 9 hours west, climbing from the Najd plateau to the Hejaz highlands. Door to door.",
       ar: "نقل خاص من الرياض إلى الطائف — نحو 790 كم و8 إلى 9 ساعات غربًا، صعودًا من هضبة نجد إلى مرتفعات الحجاز. من الباب إلى الباب للعائلات وسفر الصيف.",
     },
   },

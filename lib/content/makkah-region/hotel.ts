@@ -57,7 +57,7 @@ export const makkahHotel = {
       ar: "النقل إلى فنادق مكة المكرمة | سيارة خاصة إلى فندقك",
     },
     description: {
-      en: "Private transfers to and from Makkah hotels — arrivals from Jeddah or Taif, the Haramain station, and hotel-to-hotel moves. Drop-off point confirmed before you travel.",
+      en: "Private transfers to and from Makkah hotels — arrivals from Jeddah or Taif, the Haramain station, and hotel-to-hotel moves. Drop-off confirmed first.",
       ar: "نقل خاص من وإلى فنادق مكة المكرمة — الوصول من جدة أو الطائف، ومحطة قطار الحرمين، والانتقال بين الفنادق. ويُؤكَّد مكان النزول قبل سفرك.",
     },
   },

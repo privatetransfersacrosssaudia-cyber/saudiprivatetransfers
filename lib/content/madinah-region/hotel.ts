@@ -38,7 +38,7 @@ export const madinahHotel = {
   seo: {
     title: {
       en: "Madinah Hotel Transfers | Private Car to the Central Area",
-      ar: "النقل إلى فنادق المدينة المنورة | سيارة خاصة إلى المنطقة المركزية",
+      ar: "فنادق المدينة المنورة | نقل خاص إلى المنطقة المركزية",
     },
     description: {
       en: "Private transfers to and from Madinah hotels — airport and Haramain station arrivals, central-area drop-off and hotel moves. Written quotation before booking.",

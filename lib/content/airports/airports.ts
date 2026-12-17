@@ -502,7 +502,7 @@ export const airports: AirportPage[] = [
     iata: "YNB",
     seo: {
       title: {
-        en: "Yanbu Airport Transfers (YNB) | Yanbu Al-Bahr & Industrial City",
+        en: "Yanbu Airport Transfers (YNB) | Al-Bahr, Industrial City",
         ar: "النقل من مطار ينبع (YNB) | ينبع البحر والمدينة الصناعية",
       },
       description: {

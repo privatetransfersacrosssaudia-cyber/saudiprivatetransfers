@@ -80,7 +80,7 @@ export const dayTrips = {
       ar: "رحلات يومية خاصة في السعودية مع سائق",
     },
     description: {
-      en: "Arrange a private car and driver for a planned day out in Saudi Arabia — your own destinations, agreed stops and a return to where you started. Written quotation before anything is confirmed.",
+      en: "A private car and driver for a planned day out in Saudi Arabia — your own destinations, agreed stops, and a return to where you started.",
       ar: "رتّب سيارة خاصة مع سائق ليوم مخطَّط في السعودية — وجهاتك أنت، ومحطات متفق عليها، وعودة إلى حيث بدأت. عرض سعر مكتوب قبل أي تأكيد.",
     },
   },

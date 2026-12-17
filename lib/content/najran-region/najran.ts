@@ -66,8 +66,8 @@ export const najran: NajranContent = {
       ar: "توصيل خاص في نجران | المطار والتنقل داخل المدينة",
     },
     description: {
-      en: "Private transfers within Najran city with our local drivers, on both sides of the Najran Valley, including pickups and drop-offs at Najran's airport. Send your addresses for a written quotation.",
-      ar: "توصيل خاص داخل مدينة نجران مع سائقينا المحليين، على ضفتي وادي نجران، ويشمل الاستقبال والتوصيل في مطار نجران. أرسل عنوان الانطلاق والوجهة واحصل على عرض سعر مكتوب.",
+      en: "Private transfers within Najran city with local drivers, on both sides of the Najran Valley, including Najran airport. Send your addresses for a quote.",
+      ar: "توصيل خاص داخل مدينة نجران مع سائقينا المحليين، على ضفتي وادي نجران، ويشمل مطار نجران. أرسل عنوان الانطلاق والوجهة واحصل على عرض سعر.",
     },
   },
 

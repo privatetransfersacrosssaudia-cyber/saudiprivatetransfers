@@ -34,8 +34,8 @@ export const riyadhToJeddah: LongHaulPage = {
       ar: "نقل خاص من الرياض إلى جدة | من 1,500 ريال",
     },
     description: {
-      en: "Private sedan, SUV or van from Riyadh to Jeddah — 950 km and 9.5–10.5 hours on Highway 40. Starting prices from 1,500 SAR per vehicle, one way. Door to door, your own car, stops when you want them. Book on WhatsApp.",
-      ar: "سيدان أو دفع رباعي أو ڤان خاص من الرياض إلى جدة — 950 كم و9.5–10.5 ساعة عبر طريق 40. أسعار تبدأ من 1,500 ريال للمركبة للاتجاه الواحد. من الباب إلى الباب وتوقف متى شئت. احجز عبر واتساب.",
+      en: "From 1,500 SAR per vehicle, one way: private sedan, SUV or van from Riyadh to Jeddah, 950 km and 9.5–10.5 hours on Highway 40. Door to door.",
+      ar: "من 1,500 ريال للمركبة ذهابًا: سيدان أو دفع رباعي أو ڤان خاص من الرياض إلى جدة، 950 كم و9.5–10.5 ساعة عبر طريق 40. من الباب إلى الباب.",
     },
   },
 

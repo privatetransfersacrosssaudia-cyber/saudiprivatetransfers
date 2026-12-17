@@ -60,7 +60,7 @@ export const jeddahHotel = {
       ar: "النقل من فنادق جدة — المطار والمدينة والرحلة التالية",
     },
     description: {
-      en: "Private car to and from your Jeddah hotel: the arrival from the airport, journeys around a city that runs for kilometres, and the leg on to Makkah or Madinah. Quoted on your address.",
+      en: "Private car to and from your Jeddah hotel — the airport arrival, journeys across a city that runs for kilometres, and the leg on to Makkah or Madinah.",
       ar: "سيارة خاصة من فندقك في جدة وإليه: الوصول من المطار، والتنقل في مدينة تمتد كيلومترات، والرحلة التالية إلى مكة أو المدينة. ويُسعَّر وفق عنوانك.",
     },
   },

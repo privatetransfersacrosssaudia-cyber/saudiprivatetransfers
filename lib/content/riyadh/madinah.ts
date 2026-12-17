@@ -61,7 +61,7 @@ export const riyadhToMadinah: RoutePageContent = {
       ar: "من الرياض إلى المدينة المنورة برًّا — سيارة خاصة، نحو 850 كم",
     },
     description: {
-      en: "The drive from Riyadh to Madinah through Qassim: about 850 km in two legs of roughly 360 and 510 km, eight to nine hours, and why the train only covers the first half.",
+      en: "Riyadh to Madinah through Qassim — about 850 km in two legs, eight to nine hours, and why the train covers only the first half of the road.",
       ar: "الرحلة البرية من الرياض إلى المدينة المنورة عبر القصيم: نحو 850 كم في مرحلتين قرابة 360 و510 كم، وثماني إلى تسع ساعات، ولماذا لا يغطي القطار إلا نصفها الأول.",
     },
   },

@@ -36,8 +36,8 @@ export const jeddahToRiyadh: LongHaulPage = {
       ar: "نقل خاص من جدة إلى الرياض | من 1,500 ريال",
     },
     description: {
-      en: "Private sedan, SUV or van from Jeddah to Riyadh — 950 km east on Highway 40. Starting prices from 1,500 SAR per vehicle, one way. Makkah pickups at the same price, overnight departures and airport drop-offs. Book on WhatsApp.",
-      ar: "سيدان أو دفع رباعي أو ڤان خاص من جدة إلى الرياض — 950 كم شرقًا عبر طريق 40. أسعار تبدأ من 1,500 ريال للمركبة للاتجاه الواحد. استقبال من مكة بالسعر نفسه، ومغادرة ليلية، وتوصيل للمطار. احجز عبر واتساب.",
+      en: "From 1,500 SAR per vehicle, one way: private sedan, SUV or van from Jeddah to Riyadh, 950 km east on Highway 40. Makkah pickups at the same price.",
+      ar: "من 1,500 ريال للمركبة ذهابًا: سيدان أو دفع رباعي أو ڤان خاص من جدة إلى الرياض، 950 كم شرقًا عبر طريق 40. استقبال من مكة بالسعر نفسه.",
     },
   },
 

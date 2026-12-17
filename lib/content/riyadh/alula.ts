@@ -35,7 +35,7 @@ export const riyadhToAlUla: RoutePageContent = {
       ar: "نقل خاص من الرياض إلى العُلا | اطلب عرض سعر",
     },
     description: {
-      en: "Private transfer from Riyadh to AlUla — about 1,050 km and 10 to 12 hours via Qassim and Hail. When the drive makes sense, when flying is better, and how to book either.",
+      en: "Private transfer from Riyadh to AlUla — about 1,050 km and 10 to 12 hours via Qassim and Hail. When the drive makes sense, and when flying is better.",
       ar: "نقل خاص من الرياض إلى العُلا — نحو 1,050 كم و10 إلى 12 ساعة عبر القصيم وحائل. متى تكون الرحلة البرية منطقية، ومتى يكون الطيران أفضل، وكيف تحجز أيًّا منهما.",
     },
   },

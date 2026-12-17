@@ -85,7 +85,7 @@ export const crossBorder = {
       ar: "النقل عبر الحدود من السعودية | سيارة خاصة",
     },
     description: {
-      en: "Private cross-border transfers from cities across Saudi Arabia to the UAE, Bahrain, Qatar, Kuwait, Oman and Jordan. Driver and border arrangements are confirmed in writing before anything is booked.",
+      en: "Private cross-border transfers from Saudi Arabia to the UAE, Bahrain, Qatar, Kuwait, Oman and Jordan. Driver and crossing confirmed in writing.",
       ar: "نقل خاص عبر الحدود من مدن السعودية إلى الإمارات والبحرين وقطر والكويت وعُمان والأردن. وتُؤكَّد ترتيبات السائق والحدود كتابةً قبل أي حجز.",
     },
   },

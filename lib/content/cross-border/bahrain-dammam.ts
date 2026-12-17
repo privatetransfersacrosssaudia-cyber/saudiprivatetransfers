@@ -112,8 +112,8 @@ export const bahrainToDammam: BahrainDammamPage = {
       ar: "سيارة خاصة من البحرين إلى الدمام | من 500 ريال",
     },
     description: {
-      en: "Private car and driver from Manama or Bahrain Airport across the King Fahd Causeway to Dammam, King Fahd International Airport, Al Khobar or onward. About 80 km, an hour of driving. From 500 SAR per vehicle, one way.",
-      ar: "سيارة خاصة وسائق من المنامة أو مطار البحرين عبر جسر الملك فهد إلى الدمام أو مطار الملك فهد الدولي أو الخبر أو ما بعدها. نحو 80 كم وساعة قيادة. من 500 ريال للمركبة ذهابًا.",
+      en: "From 500 SAR per vehicle: private car from Manama or Bahrain Airport across the King Fahd Causeway to Dammam, Al Khobar or the airport. About 80 km.",
+      ar: "من 500 ريال للمركبة: سيارة خاصة من المنامة أو مطار البحرين عبر جسر الملك فهد إلى الدمام أو الخبر. نحو 80 كم وساعة قيادة.",
     },
   },
   crumbLabel: { en: "Bahrain to Dammam", ar: "من البحرين إلى الدمام" },

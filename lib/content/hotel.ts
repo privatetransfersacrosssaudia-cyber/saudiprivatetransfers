@@ -87,8 +87,8 @@ export const hotel = {
       ar: "النقل من الفنادق في السعودية | سيارة خاصة مع سائق",
     },
     description: {
-      en: "Private transfers to, from and between Saudi hotels — the airport run, the departure pickup, a move to another property, or the start of a longer journey. Send the hotel and the destination for a written quotation.",
-      ar: "نقل خاص من فنادق السعودية وإليها وبينها — رحلة المطار، واستقبال المغادرة، والانتقال إلى فندق آخر، أو بداية رحلة أطول. أرسل الفندق والوجهة واحصل على عرض سعر مكتوب.",
+      en: "Private transfers to, from and between Saudi hotels — the airport run, the departure pickup, or a move to another property. Send the hotel for a quote.",
+      ar: "نقل خاص من فنادق السعودية وإليها وبينها — رحلة المطار، واستقبال المغادرة، والانتقال إلى فندق آخر. أرسل الفندق والوجهة واحصل على عرض سعر.",
     },
   },
 

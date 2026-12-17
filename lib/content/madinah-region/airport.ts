@@ -72,12 +72,12 @@ export const madinahAirport = {
 
   seo: {
     title: {
-      en: "Madinah airport transfers — Prince Mohammad bin Abdulaziz (MED)",
-      ar: "النقل من مطار المدينة المنورة — الأمير محمد بن عبدالعزيز (MED)",
+      en: "Madinah Airport Transfers (MED) | Private Car to Your Hotel",
+      ar: "النقل من مطار المدينة المنورة (MED) إلى فندقك بسيارة خاصة",
     },
     description: {
-      en: "Private car between Madinah airport and your hotel, about 20 km. Arrivals timed to your flight number, departures worked back from check-in, and an honest note on who does not need us.",
-      ar: "سيارة خاصة بين مطار المدينة المنورة وفندقك، نحو 20 كم. استقبال مضبوط على رقم رحلتك، ومغادرة محسوبة تراجعيًا من موعد إجراءات السفر، وملاحظة صادقة عمّن لا يحتاج إلينا.",
+      en: "Private car between Madinah airport and your hotel, about 20 km. Arrivals timed to your flight number, departures worked back from check-in.",
+      ar: "سيارة خاصة بين مطار المدينة المنورة وفندقك، نحو 20 كم. استقبال مضبوط على رقم رحلتك، ومغادرة محسوبة من موعد إجراءات السفر.",
     },
   },
 

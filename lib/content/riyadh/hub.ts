@@ -33,8 +33,8 @@ export const riyadhHub = {
       ar: "نقل خاص في الرياض: المطار وبين المدن | اطلب عرض سعر",
     } satisfies B,
     description: {
-      en: "Private car, SUV and van transfers in and from Riyadh — King Khalid International Airport, hotels, railway stations and seven intercity routes from Jeddah and Dammam to Qassim, Taif, Hail and AlUla.",
-      ar: "نقل خاص بالسيارات والدفع الرباعي والڤانات داخل الرياض ومنها — مطار الملك خالد الدولي والفنادق ومحطات القطار وسبعة مسارات بين المدن من جدة والدمام إلى القصيم والطائف وحائل والعُلا.",
+      en: "Private car, SUV and van transfers in and from Riyadh — King Khalid airport, hotels, railway stations, and seven intercity routes. Request a quotation.",
+      ar: "نقل خاص بالسيارات والدفع الرباعي والڤانات داخل الرياض ومنها — مطار الملك خالد الدولي والفنادق ومحطات القطار وسبعة مسارات بين المدن.",
     } satisfies B,
   },
 

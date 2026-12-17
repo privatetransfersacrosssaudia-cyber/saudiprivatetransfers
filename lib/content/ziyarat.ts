@@ -75,8 +75,8 @@ export const ziyarat = {
       ar: "النقل للزيارة في السعودية | سيارة خاصة مع سائق",
     },
     description: {
-      en: "Private Ziyarat transport in Makkah, Madinah and beyond — a vehicle reserved for your party, the sites you choose, at your own pace. Send your list and your pickup for a written quotation.",
-      ar: "نقل خاص للزيارة في مكة المكرمة والمدينة المنورة وغيرهما — مركبة محجوزة لمجموعتك، والمواضع التي تختارها، وعلى مهلك. أرسل قائمتك ونقطة انطلاقك واحصل على عرض سعر مكتوب.",
+      en: "Private Ziyarat transport in Makkah, Madinah and beyond — a vehicle reserved for your party, the sites you choose, at your own pace. Send your list.",
+      ar: "نقل خاص للزيارة في مكة المكرمة والمدينة المنورة وغيرهما — مركبة محجوزة لمجموعتك، والمواضع التي تختارها، وعلى مهلك. أرسل قائمتك.",
     },
   },
 

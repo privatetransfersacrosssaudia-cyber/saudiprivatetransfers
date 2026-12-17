@@ -105,7 +105,7 @@ export const dammamToBahrain: DammamBahrainPage = {
       ar: "سيارة خاصة من الدمام إلى البحرين | من 500 ريال",
     },
     description: {
-      en: "Private car and driver from Dammam across the King Fahd Causeway to Manama and other Bahrain addresses. About 80 km, an hour of driving. From 500 SAR per vehicle, one way.",
+      en: "From 500 SAR per vehicle: private car from Dammam across the King Fahd Causeway to Manama and other Bahrain addresses. About 80 km, an hour's drive.",
       ar: "سيارة خاصة وسائق من الدمام عبر جسر الملك فهد إلى المنامة وعناوين البحرين. نحو 80 كم وساعة قيادة. من 500 ريال للمركبة ذهابًا.",
     },
   },

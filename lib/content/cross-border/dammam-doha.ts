@@ -143,7 +143,7 @@ export const dammamToDoha: DammamDohaPage = {
       ar: "سيارة خاصة من الدمام إلى الدوحة | من 1000 ريال",
     },
     description: {
-      en: "Private car and driver from Dammam or Al Khobar to Doha by the Salwa crossing. 420 km, about five hours plus the border. Dammam and Al Khobar are priced separately — both figures published.",
+      en: "Private car from Dammam or Al Khobar to Doha by the Salwa crossing — 420 km, about five hours plus the border. Both cities priced separately.",
       ar: "سيارة خاصة وسائق من الدمام أو الخبر إلى الدوحة عبر منفذ سلوى. 420 كم، نحو خمس ساعات إضافة إلى المعبر. والدمام والخبر مُسعَّرتان على حدة — والرقمان منشوران.",
     },
   },
