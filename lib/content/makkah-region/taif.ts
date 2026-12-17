@@ -69,7 +69,7 @@ export const taif: TaifContent = {
     },
     description: {
       en: "Private transfers to and around Taif: up from Makkah via Al Hada or Al Sail, from Jeddah, Taif airport pickups and Al Hada or Al Shafa stays. Get a quote.",
-      ar: "توصيل خاص إلى الطائف وداخلها: من مكة عبر طريق الهدا أو طريق السيل، ومن جدة، واستقبال من مطار الطائف الدولي، والتوصيل إلى الهدا والشفا. اطلب عرض سعر مكتوبًا.",
+      ar: "توصيل خاص إلى الطائف وداخلها — من مكة عبر طريق الهدا أو السيل، ومن جدة، واستقبال من مطار الطائف الدولي، والتوصيل إلى الهدا والشفا.",
     },
   },
 

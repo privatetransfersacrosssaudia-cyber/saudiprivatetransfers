@@ -56,7 +56,7 @@ export const diriyah: DiriyahContent = {
       ar: "توصيل إلى الدرعية | حي الطريف والبجيري من الرياض والمطار",
     },
     description: {
-      en: "Private car to Diriyah from anywhere in Riyadh or King Khalid airport — At-Turaif, Bujairi Terrace or Wadi Hanifah, and the return planned. Get a written quote.",
+      en: "Private car to Diriyah from anywhere in Riyadh or King Khalid airport — At-Turaif, Bujairi Terrace or Wadi Hanifah, with the return planned.",
       ar: "سيارة خاصة إلى الدرعية من أي مكان في الرياض أو من مطار الملك خالد، إلى حي الطريف أو مطل البجيري أو وادي حنيفة، مع ترتيب رحلة العودة. اطلب عرض سعر مكتوبًا.",
     },
   },

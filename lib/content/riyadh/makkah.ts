@@ -61,7 +61,7 @@ export const riyadhToMakkah: RoutePageContent = {
       ar: "من الرياض إلى مكة برًّا — سيارة خاصة، نحو 870 كم",
     },
     description: {
-      en: "The drive from Riyadh to Makkah on Highway 40: about 870 km and nine to ten hours, who it suits, when flying is the better answer, and what we need to quote it.",
+      en: "Riyadh to Makkah on Highway 40 — about 870 km and nine to ten hours. Who the drive suits, when flying is better, and how to get a quote.",
       ar: "الرحلة البرية من الرياض إلى مكة المكرمة على الطريق 40: نحو 870 كم وتسع إلى عشر ساعات، ولمن تناسب، ومتى يكون الطيران أفضل، وما نحتاجه للتسعير.",
     },
   },

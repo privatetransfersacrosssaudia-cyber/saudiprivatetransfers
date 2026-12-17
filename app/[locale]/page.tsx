@@ -44,9 +44,9 @@ const title: Bilingual<string> = {
 
 const description: Bilingual<string> = {
   en:
-    "Private car, van and minibus transfers across Saudi Arabia: airport " +
-    "pickups, intercity routes, hotels, and Hajj, Umrah and Ziyarat " +
-    "journeys. Request a quote.",
+    "Private car, van and minibus transfers across Saudi Arabia — airport " +
+    "pickups, intercity routes, hotels, Hajj, Umrah and Ziyarat. " +
+    "Get a quote.",
   ar:
     "نقل خاص بالسيارة والڤان والحافلة الصغيرة في أنحاء السعودية: الاستقبال " +
     "من المطارات، والرحلات بين المدن، والفنادق، والحج والعمرة والزيارة. " +

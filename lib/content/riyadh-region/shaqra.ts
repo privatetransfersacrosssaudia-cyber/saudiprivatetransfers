@@ -67,7 +67,7 @@ export const shaqra: ShaqraContent = {
       ar: "توصيل من الرياض إلى شقراء وأشيقر | نقل خاص بسيارة",
     },
     description: {
-      en: "Private car from Riyadh to Shaqra, 180 km north-west on Road No. 50, and on to Ushaiqer heritage village — university, family or day trips. Get a written quote.",
+      en: "Private car from Riyadh to Shaqra — 180 km north-west on Road No. 50, and on to Ushaiqer heritage village. Quoted in writing first.",
       ar: "نقل خاص من الرياض إلى شقراء على بعد 180 كم شمال غرب العاصمة، ثم إلى قرية أشيقر التراثية: رحلات الجامعة والزيارات العائلية والتراثية. اطلب عرض سعر مكتوبًا.",
     },
   },

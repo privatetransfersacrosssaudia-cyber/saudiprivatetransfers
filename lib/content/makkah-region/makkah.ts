@@ -68,8 +68,8 @@ export const makkah: MakkahContent = {
       ar: "نقل خاص في مكة المكرمة | الفنادق ومحطة القطار والطائف",
     },
     description: {
-      en: "Private transfers in and from Makkah: arrivals via Jeddah or Taif airport, the Haramain station, hotel runs and onward to Taif or Madinah. Get a written quote.",
-      ar: "توصيل خاص داخل مكة المكرمة ومنها: الوصول عبر مطار جدة أو الطائف، ومحطة قطار الحرمين في الرصيفة، والتنقل بين الفنادق، والسفر إلى الطائف أو المدينة. اطلب عرض سعر.",
+      en: "Private transfers in and from Makkah — arrivals via Jeddah or Taif airport, the Haramain station, hotel runs, and onward to Madinah. Quoted first.",
+      ar: "توصيل خاص داخل مكة المكرمة ومنها — الوصول عبر مطار جدة أو الطائف، ومحطة قطار الحرمين بالرصيفة، والتنقل بين الفنادق، والسفر إلى المدينة.",
     },
   },
 

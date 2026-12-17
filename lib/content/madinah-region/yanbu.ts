@@ -66,7 +66,7 @@ export const yanbu: YanbuContent = {
       ar: "التوصيل في ينبع | ينبع البحر والمطار والمدينة الصناعية",
     },
     description: {
-      en: "Private transfers in Yanbu: Yanbu Al-Bahr, Yanbu airport and public addresses in the Industrial City, plus journeys from Madinah. Request a written quotation.",
+      en: "Private transfers in Yanbu — Yanbu Al-Bahr, Yanbu airport, and public addresses in the Industrial City, plus journeys from Madinah. Quoted first.",
       ar: "توصيل خاص في ينبع: ينبع البحر ومطار ينبع والعناوين العامة في ينبع الصناعية، والرحلات من المدينة المنورة إلى ساحل البحر الأحمر. اطلب عرض سعر مكتوبًا.",
     },
   },

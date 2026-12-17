@@ -146,7 +146,7 @@ export const jeddahMakkah: JeddahMakkahContent = {
       ar: "توصيل من جدة إلى مكة بسيارة خاصة | من المطار أو المدينة",
     },
     description: {
-      en: "Private car from Jeddah airport or any Jeddah address to your hotel in Makkah, about 80–100 km. Read the entry rules first, then request a written quotation.",
+      en: "Private car from Jeddah airport or any Jeddah address to your hotel in Makkah, about 80–100 km. Read the entry rules before you book.",
       ar: "نقل خاص من مطار جدة أو أي عنوان في جدة إلى فندقك في مكة المكرمة، نحو 80 إلى 100 كم. اطّلع على شروط الدخول وقيود موسم الحج أولًا، ثم اطلب عرض سعر مكتوبًا.",
     },
   },

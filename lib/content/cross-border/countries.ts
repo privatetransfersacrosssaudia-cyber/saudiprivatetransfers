@@ -752,7 +752,7 @@ export const qatar: CountryPage = {
       ar: "نقل خاص من السعودية إلى قطر | سيارة وسائق",
     },
     description: {
-      en: "Private car and driver from anywhere in Saudi Arabia to Doha and other Qatar addresses, by the Salwa crossing. Written quotation before anything is confirmed.",
+      en: "Private car and driver from anywhere in Saudi Arabia to Doha and other Qatar addresses by the Salwa crossing. Quoted in writing first.",
       ar: "سيارة خاصة وسائق من أي مكان في السعودية إلى الدوحة وعناوين قطر، عبر منفذ سلوى. عرض سعر مكتوب قبل أي تأكيد.",
     },
   },

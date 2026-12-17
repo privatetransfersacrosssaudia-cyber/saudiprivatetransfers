@@ -52,7 +52,7 @@ export const jeddahHub: JeddahHubContent = {
       ar: "نقل خاص في جدة: المطار ومكة وبين المدن | عرض سعر",
     },
     description: {
-      en: "Private car and van transfers in and from Jeddah — King Abdulaziz airport arrivals, the road to Makkah, and intercity journeys. Request a written quotation.",
+      en: "Private car and van transfers in and from Jeddah — King Abdulaziz airport arrivals, the road to Makkah, and intercity journeys. Get a quote.",
       ar: "نقل خاص بالسيارات والڤانات في جدة ومنها — استقبال القادمين في مطار الملك عبدالعزيز، والطريق إلى مكة المكرمة، والرحلات بين المدن. اطلب عرض سعر مكتوبًا.",
     },
   },

@@ -32,7 +32,7 @@ export const riyadhToHail: RoutePageContent = {
       ar: "نقل خاص من الرياض إلى حائل | اطلب عرض سعر",
     },
     description: {
-      en: "Private transfer from Riyadh to Hail — about 630 km and 5.5 to 6.5 hours north via Qassim on Highway 65. How to plan the day, which route, and onward to AlUla.",
+      en: "Private transfer from Riyadh to Hail — about 630 km and 5.5 to 6.5 hours north via Qassim on Highway 65. Onward to AlUla quoted too.",
       ar: "نقل خاص من الرياض إلى حائل — نحو 630 كم و5.5 إلى 6.5 ساعة شمالًا عبر القصيم على طريق 65. كيف تخطط اليوم، وأي مسار، والمتابعة إلى العُلا.",
     },
   },

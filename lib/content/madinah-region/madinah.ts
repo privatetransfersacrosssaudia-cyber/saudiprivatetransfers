@@ -67,7 +67,7 @@ export const madinah: MadinahContent = {
       ar: "توصيل خاص في المدينة المنورة | المطار والقطار والفنادق",
     },
     description: {
-      en: "Private transfers in Madinah: airport and Haramain station pickups, hotel runs, Ziyarat, and journeys to Makkah, Jeddah, AlUla and Yanbu. Get a written quote.",
+      en: "Private transfers in Madinah — airport and Haramain station pickups, hotel runs, Ziyarat, and journeys to Makkah, Jeddah, AlUla and Yanbu.",
       ar: "توصيل خاص في المدينة المنورة: الاستقبال من المطار ومحطة قطار الحرمين، والتنقل بين الفنادق، والمزارات، والسفر إلى مكة وجدة والعلا وينبع. اطلب عرض سعر.",
     },
   },

@@ -36,7 +36,7 @@ export const riyadhToDubai: LongHaulPage = {
     },
     description: {
       en: "From 3,500 SAR per vehicle: private car from Riyadh to Dubai through the Al Batha crossing, 1,000–1,060 km and about 10 hours plus the border.",
-      ar: "سيارة خاصة بسائق من الرياض إلى دبي عبر منفذ البطحاء — 1,000–1,060 كم و10–10.5 ساعة قيادة إضافة إلى المعبر. أسعار تبدأ من 3,500 ريال للمركبة. احجز عبر واتساب.",
+      ar: "من 3,500 ريال للمركبة: سيارة خاصة من الرياض إلى دبي عبر منفذ البطحاء، 1,000–1,060 كم ونحو 10 ساعات إضافة إلى المعبر.",
     },
   },
 

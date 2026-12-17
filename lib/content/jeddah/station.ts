@@ -94,7 +94,7 @@ export const jeddahStation = {
     },
     description: {
       en: "Jeddah has two Haramain stations 20 km apart — Al-Sulaymaniyah, and one inside King Abdulaziz airport. Your ticket names which. Private car to either.",
-      ar: "لجدة محطتان لقطار الحرمين تفصل بينهما نحو 20 كم — إحداهما بالسليمانية والأخرى داخل مطار الملك عبدالعزيز. وتذكرتك تحدد أيّهما. سيارة خاصة من أيّ منهما أو إليها.",
+      ar: "لجدة محطتان لقطار الحرمين تفصل بينهما نحو 20 كم: إحداهما بالسليمانية والأخرى داخل مطار الملك عبدالعزيز، وتذكرتك تحدد أيّهما.",
     },
   },
 

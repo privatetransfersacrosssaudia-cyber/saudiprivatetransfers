@@ -69,7 +69,7 @@ export const alKharj: AlKharjContent = {
       ar: "نقل خاص بين الرياض والخرج | من المطار أو أي عنوان",
     },
     description: {
-      en: "Private car between Riyadh and Al Kharj, about 80 km south-east of the capital — from any address or King Khalid airport, either way. Request a written quote.",
+      en: "Private car between Riyadh and Al Kharj, about 80 km south-east of the capital — from any address or King Khalid airport, either way. Quoted first.",
       ar: "توصيل بسيارة خاصة بين الرياض والخرج التي تبعد نحو 80 كم جنوب شرق العاصمة: من أي عنوان أو من مطار الملك خالد، ذهابًا أو عودة. اطلب عرض سعر مكتوبًا.",
     },
   },

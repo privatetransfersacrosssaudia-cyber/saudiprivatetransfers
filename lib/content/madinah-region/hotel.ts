@@ -41,7 +41,7 @@ export const madinahHotel = {
       ar: "فنادق المدينة المنورة | نقل خاص إلى المنطقة المركزية",
     },
     description: {
-      en: "Private transfers to and from Madinah hotels — airport and Haramain station arrivals, central-area drop-off and hotel moves. Written quotation before booking.",
+      en: "Private transfers to and from Madinah hotels — airport and Haramain station arrivals, central-area drop-off, and hotel moves. Quoted in writing.",
       ar: "نقل خاص من وإلى فنادق المدينة المنورة — الوصول من المطار ومحطة قطار الحرمين، والنزول في المنطقة المركزية، وتغيير الفنادق. عرض سعر مكتوب قبل الحجز.",
     },
   },
