@@ -2,17 +2,27 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { ArrowRightIcon, ArrowUpRightIcon } from "lucide-react";
+import {
+  ArrowRightIcon,
+  ArrowUpRightIcon,
+  CloudSunIcon,
+  MessageCircleIcon,
+  PhoneIcon,
+  SunIcon,
+  SunsetIcon,
+} from "lucide-react";
 
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
+import { RiyadhPrayerTimes } from "@/components/riyadh/prayer-times";
 import { riyadhHub, type HubBranch } from "@/lib/content/riyadh/hub";
 import { href } from "@/lib/i18n/routes";
 import { isLocale, locales } from "@/lib/i18n/config";
 import { ui } from "@/lib/i18n/dictionary";
 import { altText } from "@/lib/images";
 import { image } from "@/lib/site-images";
+import { whatsappUrl } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 import { clusterPageJsonLd, jsonLdScript, type Crumb } from "@/lib/structured-data";
 import type { Locale } from "@/lib/i18n/config";
@@ -57,6 +67,9 @@ export default async function RiyadhHubPage({
   if (!isLocale(locale)) notFound();
 
   const photo = image("dest-riyadh");
+  const heroWhatsapp = whatsappUrl(ui.whatsappPrefill[locale]);
+  const visitor = riyadhHub.visitorInfo;
+  const mosque = image("riyadh-hilla-mosque");
   // Widened to the declared type on purpose. The content file uses
   // `satisfies HubBranch[]`, which checks the data but keeps the narrow
   // inferred type — so now that every branch has a page and none carries a
@@ -108,16 +121,37 @@ export default async function RiyadhHubPage({
               {riyadhHub.hero.lead[locale]}
             </p>
 
-            <Link
-              href={href(locale, "getQuote")}
-              className="group mt-9 inline-flex h-12 items-center gap-2 rounded-lg bg-brass px-6 text-sm font-semibold text-ink transition-colors hover:bg-brass-deep"
-            >
-              {riyadhHub.cta.button[locale]}
-              <ArrowRightIcon
-                aria-hidden
-                className="size-4 transition-transform group-hover:translate-x-0.5 rtl:-scale-x-100"
-              />
-            </Link>
+            {/*
+              Two ways out of the hero, not one. The brass button is still the
+              primary action — a written quotation is the thing that gets a
+              price — and WhatsApp sits beside it for the visitor who would
+              rather type a sentence than fill in a form. They wrap onto
+              separate lines on a narrow screen rather than shrinking.
+            */}
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <Link
+                href={href(locale, "getQuote")}
+                className="group inline-flex h-12 items-center gap-2 rounded-lg bg-brass px-6 text-sm font-semibold text-ink transition-colors hover:bg-brass-deep"
+              >
+                {riyadhHub.cta.button[locale]}
+                <ArrowRightIcon
+                  aria-hidden
+                  className="size-4 transition-transform group-hover:translate-x-0.5 rtl:-scale-x-100"
+                />
+              </Link>
+
+              {heroWhatsapp ? (
+                <a
+                  href={heroWhatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-12 items-center gap-2 rounded-lg bg-[#25D366] px-6 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
+                >
+                  <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+                  {ui.bookOnWhatsapp[locale]}
+                </a>
+              ) : null}
+            </div>
           </div>
 
           <div className="relative aspect-4/3 overflow-hidden rounded-3xl lg:aspect-4/5">
@@ -151,6 +185,24 @@ export default async function RiyadhHubPage({
                 </p>
               ))}
             </div>
+
+            {/* The three city services the paragraph above names in passing. */}
+            <ul className="mt-7 flex flex-wrap gap-x-6 gap-y-3">
+              {riyadhHub.introLinks.map((entry) => (
+                <li key={entry.routeKey}>
+                  <Link
+                    href={href(locale, entry.routeKey)}
+                    className="group inline-flex items-center gap-1.5 text-sm font-semibold text-palm-deep underline-offset-4 hover:underline"
+                  >
+                    {entry.label[locale]}
+                    <ArrowUpRightIcon
+                      aria-hidden
+                      className="size-3.5 transition-transform group-hover:-translate-y-0.5 rtl:-scale-x-100"
+                    />
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
@@ -278,6 +330,208 @@ export default async function RiyadhHubPage({
                 ))}
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/*
+        Three things a visitor otherwise leaves the page to look up. Grouped
+        as one band so they read as reference rather than as more selling,
+        and placed after the practical notes because that is where someone
+        who has decided to travel has got to.
+      */}
+      {/*
+        A short band rather than a full section, with the minaret of a Riyadh
+        mosque behind it.
+
+        The photograph is decorative: it is dimmed almost to a texture, and
+        every word of meaning is in the markup above it, so `alt` is empty
+        and the image is hidden from assistive technology. Giving it the
+        manifest's description here would make a screen reader announce a
+        building nobody is being told about.
+
+        `py-12` and a single row keep it short, as asked. The times are the
+        point of the band, so they sit at the reading-end edge where the eye
+        lands last and stays.
+      */}
+      <section
+        className="relative isolate overflow-hidden bg-ink"
+        aria-labelledby="riyadh-prayer"
+      >
+        <Image
+          src={mosque.src}
+          alt=""
+          aria-hidden
+          width={mosque.width}
+          height={mosque.height}
+          placeholder="blur"
+          blurDataURL={mosque.blurDataURL}
+          sizes="100vw"
+          className="absolute inset-0 -z-20 size-full object-cover object-center"
+        />
+        {/*
+          Two layers: a flat dim so the text passes contrast wherever it
+          falls, and a gradient from the reading-start edge so the heading
+          side is darker still without flattening the sky on the other.
+        */}
+        <div
+          aria-hidden
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/90 via-ink/75 to-ink/55 rtl:bg-gradient-to-l"
+        />
+
+        <div className="site-container py-12 lg:py-14">
+          <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between lg:gap-14">
+            <div className="max-w-sm">
+              <h2
+                id="riyadh-prayer"
+                className="text-h3 text-balance text-white"
+              >
+                {visitor.prayer.heading[locale]}
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-white/75">
+                {visitor.prayer.lead[locale]}
+              </p>
+            </div>
+
+            <div className="lg:min-w-0 lg:flex-1">
+              <RiyadhPrayerTimes locale={locale} tone="invert" />
+            </div>
+          </div>
+
+          <p className="mt-8 max-w-3xl border-t border-white/15 pt-5 text-xs leading-relaxed text-white/60">
+            {visitor.prayer.note[locale]}
+          </p>
+        </div>
+      </section>
+
+      <section className="section-y bg-sand" aria-labelledby="riyadh-weather">
+        <div className="site-container">
+          <div className="flex items-start gap-4">
+            <CloudSunIcon
+              aria-hidden
+              className="mt-1 size-7 shrink-0 text-brass-deep"
+            />
+            <div className="max-w-2xl">
+              <h2
+                id="riyadh-weather"
+                className="text-h2 text-balance text-ink"
+              >
+                {visitor.weather.heading[locale]}
+              </h2>
+              <p className="mt-4 leading-relaxed text-ink/75">
+                {visitor.weather.lead[locale]}
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {visitor.weather.seasons.map((season, index) => {
+              /*
+                An icon rather than a photograph on each card. A photograph
+                here would have to be captioned as a particular season, and
+                no stock image of Riyadh can honestly carry that label — the
+                sky looks the same in March and in July. A symbol says "hot"
+                without pretending to be evidence of it.
+              */
+              const SeasonIcon = [SunsetIcon, CloudSunIcon, SunIcon, SunsetIcon][
+                index
+              ];
+              return (
+              <div
+                key={season.period.en}
+                className="rounded-2xl border border-border bg-card p-6"
+              >
+                <SeasonIcon
+                  aria-hidden
+                  className="size-6 text-brass-deep"
+                />
+                <p className="numeric mt-4 text-xs font-semibold tracking-[0.08em] text-brass-deep uppercase">
+                  {season.period[locale]}
+                </p>
+                <h3 className="mt-2 font-semibold text-ink">
+                  {season.summary[locale]}
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                  {season.detail[locale]}
+                </p>
+              </div>
+              );
+            })}
+          </div>
+
+          <p className="mt-8 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+            {visitor.weather.note[locale]}
+          </p>
+        </div>
+      </section>
+
+      {/*
+        Dark, because it is the one section here nobody reads for pleasure and
+        it should be findable by scrolling fast.
+      */}
+      <section className="bg-ink" aria-labelledby="riyadh-emergency">
+        <div className="site-container py-14 lg:py-16">
+          <div className="flex items-start gap-4">
+            <PhoneIcon
+              aria-hidden
+              className="mt-1 size-7 shrink-0 text-brass"
+            />
+            <div className="max-w-2xl">
+              <h2
+                id="riyadh-emergency"
+                className="text-h2 text-balance text-white"
+              >
+                {visitor.emergency.heading[locale]}
+              </h2>
+              <p className="mt-4 leading-relaxed text-white/75">
+                {visitor.emergency.lead[locale]}
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
+            {visitor.emergency.numbers.map((entry) => (
+              <div
+                key={entry.number}
+                className="rounded-2xl border border-white/15 bg-white/5 p-6"
+              >
+                {/*
+                  `dir="ltr"` on the digits: a short number is a Latin string
+                  and must not be reordered on the Arabic page, the same
+                  treatment the footer gives the phone number.
+                */}
+                <p
+                  dir="ltr"
+                  className="numeric text-4xl font-semibold text-brass tabular-nums"
+                >
+                  {entry.number}
+                </p>
+                <h3 className="mt-3 font-semibold text-white">
+                  {entry.label[locale]}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-white/70">
+                  {entry.detail[locale]}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-9 flex flex-col gap-5 border-t border-white/15 pt-8 lg:flex-row lg:items-center lg:justify-between">
+            <p className="max-w-2xl text-sm leading-relaxed text-white/70">
+              {visitor.emergency.note[locale]}
+            </p>
+
+            {heroWhatsapp ? (
+              <a
+                href={heroWhatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-11 shrink-0 items-center justify-center gap-2 rounded-lg bg-[#25D366] px-5 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
+              >
+                <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+                {ui.bookOnWhatsapp[locale]}
+              </a>
+            ) : null}
           </div>
         </div>
       </section>

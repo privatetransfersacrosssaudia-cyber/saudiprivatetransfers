@@ -132,7 +132,22 @@ async function encode(entry, sourceUrl) {
   const original = await download(sourceUrl);
 
   const [width, height] = entry.shape;
-  const pipeline = sharp(original).resize({
+  /*
+    `.rotate()` with no argument applies the source's EXIF orientation and
+    then strips the tag.
+
+    Without it sharp works on the raw pixel buffer and ignores the tag, so a
+    photograph taken on a phone held upright — stored landscape with "rotate
+    me" recorded beside it — is cropped on its side. The first image this
+    bit, a portrait shot of a Riyadh minaret, came out of a "top" crop lying
+    horizontally across the frame. Every viewer that honours EXIF, including
+    the one used to pick the image, had shown it the right way up, so the
+    source looked fine and only the output was wrong.
+
+    It must come before `.resize()`: the crop has to be taken in the
+    orientation a reader will see, not the one the file happens to store.
+  */
+  const pipeline = sharp(original).rotate().resize({
     width,
     height,
     fit: "cover",

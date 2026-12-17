@@ -73,6 +73,37 @@ export const riyadhHub = {
     ],
   } satisfies ClusterBlock,
 
+  /**
+   * The three city services named in the prose above, as links.
+   *
+   * The paragraph mentions the airport, the stations and hotel pickups in
+   * passing, and a reader who wants one of them should not have to scroll to
+   * a card to find it. Kept as a separate list rather than spliced into the
+   * sentence: a link built out of fragments of a translated sentence breaks
+   * the moment either language is reworded, and Arabic does not put the
+   * words in the same order anyway.
+   *
+   * The label is the destination page's own subject, so the anchor text says
+   * where it goes rather than "click here".
+   */
+  introLinks: [
+    {
+      routeKey: "riyadhAirport",
+      label: { en: "Riyadh airport transfers", ar: "النقل من مطار الرياض وإليه" },
+    },
+    {
+      routeKey: "riyadhRailway",
+      label: {
+        en: "Riyadh railway station transfers",
+        ar: "النقل من محطات قطار الرياض وإليها",
+      },
+    },
+    {
+      routeKey: "riyadhHotel",
+      label: { en: "Riyadh hotel transfers", ar: "النقل من فنادق الرياض وإليها" },
+    },
+  ] satisfies { routeKey: RouteKey; label: B }[],
+
   branchesHeading: {
     en: "Four ways we move people in Riyadh",
     ar: "أربع طرق لنقل الناس في الرياض",
@@ -300,6 +331,145 @@ export const riyadhHub = {
         ],
       },
     ] satisfies ClusterBlock[],
+  },
+
+  /**
+   * Three things a visitor looks up elsewhere and then has to come back from:
+   * who to call in an emergency, what the heat will be like, and when the
+   * prayers fall today.
+   *
+   * ## What is and is not claimed here
+   *
+   * The emergency numbers are national, published by the authorities, and
+   * repeated here only as a convenience. Nothing on this page offers an
+   * emergency service of our own, and the note says so plainly: a transfer
+   * company answering a message is not an ambulance.
+   *
+   * Only two sources were good enough to publish from. The emergency numbers
+   * are those the UK Foreign Office states for Saudi Arabia; several widely
+   * repeated numbers (993, 940, 930, 937) were left out because the sources
+   * that list them disagree with each other. The weather figures are
+   * long-term normals for Riyadh. Rainfall totals are not given at all,
+   * because the datasets conflict by an order of magnitude, and no claim is
+   * made about a dust season because no climatological source for one was
+   * found. An approximate fact is published as approximate; a disputed one
+   * is not published.
+   */
+  visitorInfo: {
+    emergency: {
+      heading: { en: "Emergency numbers", ar: "أرقام الطوارئ" } satisfies B,
+      lead: {
+        en: "Saudi emergency services answer on short numbers that work from any phone, and they are the same across the country rather than particular to Riyadh. Worth saving before you travel.",
+        ar: "تُطلب خدمات الطوارئ في السعودية بأرقام قصيرة تعمل من أي هاتف، وهي واحدة في أنحاء المملكة لا في الرياض وحدها. ويحسن حفظها قبل السفر.",
+      } satisfies B,
+      numbers: [
+        {
+          number: "911",
+          label: { en: "Ambulance, fire and police", ar: "الإسعاف والإطفاء والشرطة" },
+          detail: {
+            en: "One number for all three. This is the number to call first.",
+            ar: "رقم واحد للثلاثة جميعًا، وهو أول ما تطلبه.",
+          },
+        },
+        {
+          number: "112",
+          label: { en: "From a non-Saudi SIM", ar: "من شريحة غير سعودية" },
+          detail: {
+            en: "Dial this instead if your phone has no Saudi SIM card in it.",
+            ar: "اطلب هذا الرقم بدلًا منه إن لم تكن في هاتفك شريحة سعودية.",
+          },
+        },
+        {
+          number: "998",
+          label: { en: "Civil Defence", ar: "الدفاع المدني" },
+          detail: {
+            en: "Fires, flooding and rescue.",
+            ar: "الحرائق والسيول وعمليات الإنقاذ.",
+          },
+        },
+      ],
+      note: {
+        en: "We are a transfer company, not an emergency service. If anyone is hurt or in danger, call the numbers above first — then tell us. Anything about a journey booked with us, message us and we will deal with it.",
+        ar: "نحن شركة نقل لا جهة طوارئ. فإن أُصيب أحد أو كان في خطر فاتصل بالأرقام أعلاه أولًا، ثم أخبرنا. وأما ما يخص رحلة حجزتها معنا فراسلنا وسنتولاه.",
+      } satisfies B,
+    },
+
+    weather: {
+      heading: {
+        en: "Riyadh through the year",
+        ar: "الرياض على مدار السنة",
+      } satisfies B,
+      lead: {
+        en: "A desert city: a long hot summer, a mild winter, and very little rain at any point. It changes what a transfer should be timed around more than it changes the driving.",
+        ar: "مدينة صحراوية: صيف طويل حار، وشتاء معتدل، ومطر قليل في كل الأحوال. وهو يغيّر ما يُبنى عليه توقيت الرحلة أكثر مما يغيّر القيادة نفسها.",
+      } satisfies B,
+      seasons: [
+        {
+          period: { en: "November – February", ar: "نوفمبر – فبراير" },
+          summary: { en: "The cool season", ar: "الموسم المعتدل" },
+          detail: {
+            en: "January averages about 21°C by day and falls to around 7°C at night. The easiest months to be outside a car, and the ones to pick if the trip is flexible.",
+            ar: "يبلغ متوسط يناير نحو 21 درجة نهارًا، وينزل إلى قرابة 7 درجات ليلًا. وهي أيسر الشهور للبقاء خارج السيارة، وأولاها بالاختيار إن كان الموعد مرنًا.",
+          },
+        },
+        {
+          period: { en: "March – May", ar: "مارس – مايو" },
+          summary: { en: "Warming quickly", ar: "يزداد حرًّا" },
+          detail: {
+            en: "Pleasant early in the day and hot by mid-afternoon. The gap between a morning pickup and an afternoon one starts to matter here.",
+            ar: "لطيف أول النهار، حار بعد الظهر. وهنا يبدأ الفرق بين استقبال صباحي وآخر بعد الظهر في أن يكون له وزن.",
+          },
+        },
+        {
+          period: { en: "June – September", ar: "يونيو – سبتمبر" },
+          summary: { en: "The hot season", ar: "الموسم الحار" },
+          detail: {
+            en: "July averages about 36°C taken across the whole day, and the hottest afternoons pass 45°C. Humidity is very low, which makes the shade a real difference rather than a small one.",
+            ar: "متوسط يوليو نحو 36 درجة محسوبًا على اليوم كله، وتتجاوز أشد الأصائل 45 درجة. والرطوبة منخفضة جدًا، مما يجعل للظل فرقًا حقيقيًا لا هيّنًا.",
+          },
+        },
+        {
+          period: { en: "October", ar: "أكتوبر" },
+          summary: { en: "Cooling again", ar: "يعود إلى الاعتدال" },
+          detail: {
+            en: "Drops back steadily and is pleasant again by the end of the month.",
+            ar: "يبرد تدريجيًا ويصير لطيفًا في آخر الشهر.",
+          },
+        },
+      ],
+      note: {
+        en: "Rain is scarce all year and effectively absent in June and July. These are long-term averages for Riyadh, not a forecast — check the forecast near your travel date. In the hot months tell us the pickup address rather than a landmark, so nobody is left standing in the sun looking for the car.",
+        ar: "المطر نادر طوال السنة ويكاد ينعدم في يونيو ويوليو. وهذه معدلات طويلة الأمد للرياض لا نشرة جوية — فراجع التوقعات قرب موعد سفرك. وفي الشهور الحارة أعطنا عنوان الاستقبال لا معلمًا قريبًا، حتى لا يقف أحد في الشمس باحثًا عن السيارة.",
+      } satisfies B,
+    },
+
+    prayer: {
+      heading: {
+        en: "Prayer times in Riyadh today",
+        ar: "أوقات الصلاة اليوم في الرياض",
+      } satisfies B,
+      lead: {
+        en: "The five daily prayers move the traffic as much as rush hour does, and they move by a few minutes every day. These are today's, for Riyadh.",
+        ar: "تحرّك الصلوات الخمس حركة المرور كما تحرّكها ساعة الذروة، وهي تتقدم وتتأخر دقائق كل يوم. وهذه أوقات اليوم في الرياض.",
+      } satisfies B,
+      labels: {
+        fajr: { en: "Fajr", ar: "الفجر" },
+        sunrise: { en: "Sunrise", ar: "الشروق" },
+        dhuhr: { en: "Dhuhr", ar: "الظهر" },
+        asr: { en: "Asr", ar: "العصر" },
+        maghrib: { en: "Maghrib", ar: "المغرب" },
+        isha: { en: "Isha", ar: "العشاء" },
+      },
+      loading: { en: "Calculating…", ar: "جارٍ الحساب…" } satisfies B,
+      method: {
+        en: "Calculated for Riyadh using the Umm al-Qura convention, shown in Riyadh local time.",
+        ar: "محسوبة للرياض بطريقة أم القرى، ومعروضة بتوقيت الرياض المحلي.",
+      } satisfies B,
+      note: {
+        en: "Indicative rather than authoritative — confirm with the mosque nearest you. On a long journey a prayer stop belongs in the quotation, so mention it when you enquire and the timing is built around it rather than argued about on the road.",
+        ar: "الأوقات استرشادية لا مرجعية، فتحقق من أقرب مسجد إليك. وفي الرحلات الطويلة يكون التوقف للصلاة جزءًا من عرض السعر، فاذكره عند استفسارك ليُبنى التوقيت عليه بدل أن يُناقَش في الطريق.",
+      } satisfies B,
+    },
   },
 
   faqHeading: {

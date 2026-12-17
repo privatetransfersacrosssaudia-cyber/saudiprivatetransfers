@@ -485,6 +485,21 @@ export const siteImages = {
       "page": "https://commons.wikimedia.org/wiki/File:Riyadh_East_station_interior,_Riyadh,_Saudi_Arabia_January_2024.jpg"
     }
   },
+  "riyadh-hilla-mosque": {
+    "src": "/images/riyadh-hilla-mosque.webp",
+    "width": 1800,
+    "height": 760,
+    "alt": "The square mud-brick minaret of Hilla Mosque in Riyadh against a clear sky",
+    "altAr": "مئذنة مسجد الحلة المربعة الطينية في الرياض أمام سماء صافية",
+    "subject": "Hilla Mosque in Riyadh",
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoUAAgAPwFqrE6rJiQiMAgBYCAJYgCdMoACbh095JFw2gAA/e4TmJ6nKcCWjiNhKu9GXpDEBzkDo1PfHiullDnCxFAfk9lDMWcAAA==",
+    "credit": {
+      "author": "Hamza A. Durrani",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hilla_Mosque_Riyadh_2026.jpg"
+    }
+  },
   "jeddah-corniche": {
     "src": "/images/jeddah-corniche.webp",
     "width": 1920,

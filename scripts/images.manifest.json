@@ -590,6 +590,26 @@
     }
   },
   {
+    "key": "riyadh-hilla-mosque",
+    "commons": "Hilla Mosque Riyadh 2026.jpg",
+    "out": "riyadh-hilla-mosque.webp",
+    "shape": [
+      1800,
+      760
+    ],
+    "focus": "top",
+    "subject": "Hilla Mosque in Riyadh",
+    "alt": "The square mud-brick minaret of Hilla Mosque in Riyadh against a clear sky",
+    "altAr": "مئذنة مسجد الحلة المربعة الطينية في الرياض أمام سماء صافية",
+    "modifications": "cropped, resized and converted to WebP; this modified version is shared under CC BY-SA 4.0",
+    "credit": {
+      "author": "Hamza A. Durrani",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Hilla_Mosque_Riyadh_2026.jpg"
+    }
+  },
+  {
     "key": "jeddah-corniche",
     "commons": "Jeddah Corniche Photo.jpg",
     "out": "jeddah-corniche.webp",
