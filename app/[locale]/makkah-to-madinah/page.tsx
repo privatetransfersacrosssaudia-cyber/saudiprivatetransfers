@@ -342,19 +342,33 @@ export default async function MakkahToMadinahPage({
             so nothing is lost on a narrow screen where the strip is hidden.
           */}
           <div aria-hidden className="relative mt-12 hidden h-16 md:block">
-            <div className="absolute inset-x-0 top-2 h-0.5 rounded-full bg-gradient-to-r from-brass via-border to-palm" />
-            {content.road.stages.map((stage) => (
-              <div
-                key={stage.name.en}
-                className="absolute top-0"
-                style={{ insetInlineStart: `${((stage.km ?? 0) / 445) * 100}%` }}
-              >
-                <span className="block size-[18px] -translate-x-1/2 rounded-full border-2 border-palm bg-background rtl:translate-x-1/2" />
-                <span className="numeric mt-2 block -translate-x-1/2 text-xs font-semibold whitespace-nowrap text-muted-foreground rtl:translate-x-1/2">
-                  {stage.km} km
-                </span>
-              </div>
-            ))}
+            {/*
+              The markers measure their percentage against this inner
+              track rather than the container. Each label is centred on
+              its own dot, so the one at 100% hung half its width — 21px
+              of "445 km" — past the container's content edge. Between
+              768px and 900px the container's padding is narrower than
+              that, so the page gained 19px of horizontal scroll, and in
+              Arabic the same 19px on the left. Insetting the track by
+              more than half the widest label keeps both end labels
+              inside the page at every width, and the strip still reads
+              as spanning the section because the rule is inset with it.
+            */}
+            <div className="relative mx-7 h-full">
+              <div className="absolute inset-x-0 top-2 h-0.5 rounded-full bg-gradient-to-r from-brass via-border to-palm" />
+              {content.road.stages.map((stage) => (
+                <div
+                  key={stage.name.en}
+                  className="absolute top-0"
+                  style={{ insetInlineStart: `${((stage.km ?? 0) / 445) * 100}%` }}
+                >
+                  <span className="block size-[18px] -translate-x-1/2 rounded-full border-2 border-palm bg-background rtl:translate-x-1/2" />
+                  <span className="numeric mt-2 block -translate-x-1/2 text-xs font-semibold whitespace-nowrap text-muted-foreground rtl:translate-x-1/2">
+                    {stage.km} km
+                  </span>
+                </div>
+              ))}
+            </div>
           </div>
 
           <ol className="mt-8 grid gap-6 md:mt-6 md:grid-cols-2 lg:grid-cols-4">

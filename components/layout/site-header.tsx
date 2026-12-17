@@ -73,7 +73,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           : "border-b border-border/70 bg-background/85 text-ink backdrop-blur-md supports-backdrop-filter:bg-background/70"
       )}
     >
-      <div className="site-container flex h-16 items-center justify-between gap-4 md:h-18">
+      <div className="site-container flex h-16 items-center justify-between gap-4 md:h-18 lg:gap-3 xl:gap-4">
         <SiteLogo locale={locale} tone={overHero ? "invert" : "default"} />
 
         {/* The nav triggers set no colour of their own, so they inherit the
@@ -101,10 +101,25 @@ export function SiteHeader({ locale }: { locale: Locale }) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={ui.bookOnWhatsapp[locale]}
-              className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#25D366] px-3 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855] sm:px-4"
+              className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#25D366] px-3 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855] sm:px-4 lg:px-3 xl:px-4"
             >
               <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
-              <span className="hidden sm:inline">
+              {/*
+                The label steps aside between `lg` and `xl`. `DesktopNav`
+                appears at `lg`, and from there to about 1180px the row
+                was 95px wider than the page: logo, full navigation and
+                two labelled buttons do not fit. Every English page
+                scrolled sideways in that band — 1024px is iPad landscape,
+                so this was not a rare width. Arabic never showed it
+                because its labels are shorter.
+
+                Dropping the label rather than the button keeps WhatsApp
+                present at every width, which is the point of it being
+                here: the icon is the recognisable part, and `aria-label`
+                on the anchor already names the action for anyone who
+                cannot see it.
+              */}
+              <span className="hidden sm:inline lg:hidden xl:inline">
                 {ui.bookOnWhatsapp[locale]}
               </span>
             </a>
@@ -113,7 +128,7 @@ export function SiteHeader({ locale }: { locale: Locale }) {
           <Link
             href={cta.href}
             className={cn(
-              "group hidden h-10 items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors md:inline-flex",
+              "group hidden h-10 items-center gap-2 rounded-lg px-4 text-sm font-semibold transition-colors md:inline-flex lg:px-3 xl:px-4",
               overHero
                 ? // Brass on the dark hero: the palm green button loses too
                   // much separation against the dimmed photograph.

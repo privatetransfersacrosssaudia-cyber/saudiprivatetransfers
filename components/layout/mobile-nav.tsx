@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { ChevronDownIcon, MenuIcon } from "lucide-react";
+import { ChevronDownIcon, MenuIcon, MessageCircleIcon } from "lucide-react";
 
 import { cn } from "cn";
 import { buttonVariants } from "@/components/ui/button";
@@ -16,6 +16,7 @@ import {
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { primaryNav, quoteCta, type NavGroup } from "@/lib/content/navigation";
 import { ui } from "@/lib/i18n/dictionary";
+import { whatsappUrl } from "@/lib/site";
 import { direction, type Locale } from "@/lib/i18n/config";
 
 /**
@@ -49,6 +50,7 @@ export function MobileNav({
 
   const groups = primaryNav(locale);
   const cta = quoteCta(locale);
+  const whatsapp = whatsappUrl(ui.whatsappPrefill[locale]);
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
@@ -96,15 +98,37 @@ export function MobileNav({
           </ul>
         </nav>
 
-        <div className="flex items-center gap-2 border-t px-5 py-4">
-          <Link
-            href={cta.href}
-            onClick={close}
-            className="flex h-11 flex-1 items-center justify-center rounded-lg bg-palm px-5 text-sm font-semibold text-white transition-colors hover:bg-palm-deep"
-          >
-            {cta.label}
-          </Link>
-          <LanguageSwitcher locale={locale} className="h-11 shrink-0" />
+        <div className="border-t px-5 py-4">
+          <div className="flex items-center gap-2">
+            <Link
+              href={cta.href}
+              onClick={close}
+              className="flex h-11 flex-1 items-center justify-center rounded-lg bg-palm px-5 text-sm font-semibold text-white transition-colors hover:bg-palm-deep"
+            >
+              {cta.label}
+            </Link>
+            <LanguageSwitcher locale={locale} className="h-11 shrink-0" />
+          </div>
+
+          {/*
+            Full width on its own line rather than squeezed in beside the
+            switcher. The menu is open over the whole screen when this is
+            read, so there is room, and a visitor who opened the menu looking
+            for a way to reach us should not have to close it again to find
+            the floating button underneath.
+          */}
+          {whatsapp ? (
+            <a
+              href={whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={close}
+              className="mt-2 flex h-11 items-center justify-center gap-2 rounded-lg bg-[#25D366] px-5 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
+            >
+              <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+              {ui.bookOnWhatsapp[locale]}
+            </a>
+          ) : null}
         </div>
       </SheetContent>
     </Sheet>

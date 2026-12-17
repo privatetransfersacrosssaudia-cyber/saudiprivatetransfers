@@ -2,9 +2,11 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { ArrowRightIcon, MapPinIcon } from "lucide-react";
+import { ArrowRightIcon, MapPinIcon, MessageCircleIcon } from "lucide-react";
 
 import { cn } from "cn";
+import { ui } from "@/lib/i18n/dictionary";
+import { whatsappUrl } from "@/lib/site";
 import type { Locale } from "@/lib/i18n/config";
 import { href, type RouteKey } from "@/lib/i18n/routes";
 
@@ -64,6 +66,7 @@ export function JourneyPicker({
   /** Locale-aware path to the quote form, resolved on the server. */
   quotePath: string;
 }) {
+  const whatsapp = whatsappUrl(ui.whatsappPrefill[locale]);
   const [from, setFrom] = React.useState("riyadh");
   const [to, setTo] = React.useState("jeddah");
 
@@ -191,6 +194,24 @@ export function JourneyPicker({
                 >
                   {copy.routeCta}
                 </Link>
+              ) : null}
+
+              {/*
+                The picker's own WhatsApp link. It carries the generic prefill
+                rather than the chosen pair: the thread opens with a greeting
+                the visitor can edit, and naming a journey we have not quoted
+                would read as a confirmation of one.
+              */}
+              {whatsapp ? (
+                <a
+                  href={whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-[#25D366] px-5 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
+                >
+                  <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+                  {ui.bookOnWhatsapp[locale]}
+                </a>
               ) : null}
             </div>
           </>

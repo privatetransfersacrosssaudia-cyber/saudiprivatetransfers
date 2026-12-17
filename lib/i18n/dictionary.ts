@@ -138,6 +138,16 @@ export const ui = {
     en: "Tell us your journey, get a price",
     ar: "أخبرنا بتفاصيل رحلتك واحصل على السعر",
   },
+  /**
+   * The WhatsApp link that now sits beside every quote button. Worded as an
+   * alternative rather than a competing instruction: the quote form is still
+   * the way to get a price in writing, and this is for the visitor who would
+   * rather type a message than fill in fields.
+   */
+  askOnWhatsapp: {
+    en: "Or ask on WhatsApp",
+    ar: "أو اسأل عبر واتساب",
+  },
   whatsappAria: {
     en: "Message us on WhatsApp",
     ar: "راسلنا على واتساب",

@@ -1,9 +1,17 @@
-import { ArrowRightIcon, CalendarIcon, MapPinIcon, NavigationIcon } from "lucide-react";
+import {
+  ArrowRightIcon,
+  CalendarIcon,
+  MapPinIcon,
+  MessageCircleIcon,
+  NavigationIcon,
+} from "lucide-react";
 
 import { cn } from "cn";
 import { locationOptions } from "@/lib/content/destinations";
 import { homeCopy } from "@/lib/content/home-copy";
+import { ui } from "@/lib/i18n/dictionary";
 import { href } from "@/lib/i18n/routes";
+import { whatsappUrl } from "@/lib/site";
 import type { Locale } from "@/lib/i18n/config";
 
 /**
@@ -34,6 +42,7 @@ export function QuoteStartForm({
   className?: string;
 }) {
   const copy = homeCopy.starter;
+  const whatsapp = whatsappUrl(ui.whatsappPrefill[locale]);
   const p = idPrefix ? `${idPrefix}-` : "";
   const listId = `quote-start-locations-${idPrefix || "hero"}-${locale}`;
 
@@ -111,9 +120,35 @@ export function QuoteStartForm({
         </button>
       </div>
 
-      <p className="mt-3.5 text-center text-xs text-muted-foreground lg:text-start">
-        {copy.note[locale]}
-      </p>
+      {/*
+        The note and the WhatsApp alternative share the last row.
+
+        This form is the one call to action on every page — the hero renders
+        it and so does the band above the footer — so it is the single most
+        valuable place to offer the other channel. A visitor who will not
+        fill in three fields is not lost here; they get a thread instead.
+
+        It is an anchor, not a second submit, so it cannot post the form by
+        accident, and it is deliberately quieter than the primary button:
+        the written quotation is still the better answer for a price.
+      */}
+      <div className="mt-3.5 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
+        <p className="text-center text-xs text-muted-foreground sm:text-start">
+          {copy.note[locale]}
+        </p>
+
+        {whatsapp ? (
+          <a
+            href={whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-9 shrink-0 items-center gap-2 rounded-lg bg-[#25D366] px-3.5 text-xs font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+          >
+            <MessageCircleIcon aria-hidden className="size-3.5 shrink-0" />
+            {ui.askOnWhatsapp[locale]}
+          </a>
+        ) : null}
+      </div>
     </form>
   );
 }
