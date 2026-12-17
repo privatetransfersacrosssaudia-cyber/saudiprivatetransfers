@@ -363,3 +363,28 @@ the nine regional airport pages and all four return legs.
 /en/yanbu-airport-transfers/
 /en/ziyarat-transfers/
 ```
+
+## 2026-12-17 — 18 URLs
+
+`www.bing.com` → 200 · `api.indexnow.org` → 200
+
+```
+/en/
+/en/riyadh-to-makkah/
+/en/diriyah/
+/en/shaqra/
+/en/riyadh-to-hail/
+/en/makkah/
+/en/saudi-arabia-to-qatar/
+/en/madinah-hotel-transfers/
+/en/al-kharj/
+/en/madinah/
+/en/yanbu/
+/en/jeddah-to-makkah/
+/en/jeddah/
+/ar/makkah/
+/ar/jeddah-haramain-station-transfers/
+/ar/riyadh-to-dubai/
+/ar/riyadh-to-madinah/
+/ar/taif/
+```
