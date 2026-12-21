@@ -1,5 +1,28 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Use npm 10, not npm 11
+
+`package.json` pins `"packageManager": "npm@10.9.2"`, because that is the npm
+on the Cloudflare builder that installs this project for real.
+
+This matters more than it looks. npm 10 and npm 11 disagree about whether
+some optional peer dependencies belong in the lockfile. Running `npm install`
+under npm 11 pruned `diff@9.0.0` from `package-lock.json`, npm 10 then refused
+the lockfile as out of sync, and every deploy failed for four days before
+anyone read the build log.
+
+So:
+
+- If your npm is 11.x, either `corepack enable` (which honours the pin) or run
+  installs as `npx npm@10.9.2 install`.
+- After changing dependencies, verify with **`npx npm@10.9.2 ci --dry-run`**.
+  Plain `npm ci --dry-run` under npm 11 proves nothing: it is the resolver
+  that drops the entry, so it will never object to its own output.
+
+Note that npm does not enforce `packageManager` by itself — only corepack
+does. The pin tells the Cloudflare builder and anyone reading this file; it
+cannot stop a local npm 11 from rewriting the lockfile.
+
 ## Getting Started
 
 First, run the development server:
