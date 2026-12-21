@@ -13,10 +13,12 @@ import type { RoutePageContent } from "@/lib/content/riyadh/types";
  * where you are going, this page says how the day goes.
  *
  * It is also the first route page on the site that departs from Madinah. The
- * other twenty-six all set off from Riyadh, Dammam, Jeddah, Makkah or an
- * inbound foreign city, which left the second holiest city in Islam with a
- * hub, an airport page, a station page, a ziyarat page and a hotel page, and
- * no intercity route at all.
+ * other twenty-five city-pair routes all set off from Riyadh, Dammam, Jeddah,
+ * Makkah or an inbound foreign city, which left the second holiest city in
+ * Islam with a hub, an airport page, a station page, a ziyarat page and a
+ * hotel page, and no intercity route at all. (Twenty-five is the count of
+ * directories under app/[locale] matching `*-to-*`, less this page, the
+ * city-to-city index and the country-level cross-border pages.)
  *
  * ## The distance, and why it is not the rate card's
  *
