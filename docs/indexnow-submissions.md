@@ -388,3 +388,14 @@ the nine regional airport pages and all four return legs.
 /ar/riyadh-to-madinah/
 /ar/taif/
 ```
+
+## 2026-12-21 — 4 URLs
+
+`www.bing.com` → 200 · `api.indexnow.org` → 200
+
+```
+/en/riyadh/
+/ar/riyadh/
+/en/madinah-to-alula/
+/ar/madinah-to-alula/
+```
