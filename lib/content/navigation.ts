@@ -399,6 +399,10 @@ export function footerNav(
           href: href(locale, "alula"),
         },
         {
+          label: t({ en: "Madinah to AlUla", ar: "المدينة المنورة إلى العُلا" }, locale),
+          href: href(locale, "madinahToAlUla"),
+        },
+        {
           label: t({ en: "Yanbu transfers", ar: "التوصيل في ينبع" }, locale),
           href: href(locale, "yanbu"),
         },

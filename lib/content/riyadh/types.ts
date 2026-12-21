@@ -362,6 +362,44 @@ export type Midpoint = {
   footnote: Bilingual<string>;
 };
 
+/**
+ * The destination's daylight, worked out live, against the length of the
+ * drive. Only the Madinah–AlUla page carries one.
+ *
+ * It exists because this is the one approved route whose planning question is
+ * not "which road" or "drive or fly" but *what time to leave*. Almost
+ * everything a visitor goes to AlUla for is outdoors and unlit — a rock
+ * formation, a tomb facade, an oasis valley — and the drive is four to five
+ * hours. Leave Madinah after lunch in December and you arrive to a car park
+ * in the dark.
+ *
+ * The figures are astronomical, not commercial: sunrise and sunset for
+ * AlUla's own coordinates. That matters, because it is the one kind of timing
+ * claim this site can make without a source it would have to keep checking —
+ * opening hours change and are not ours to publish, but sunset is arithmetic.
+ *
+ * `driveHours` is the upper bound of the published driving range, and the
+ * component subtracts it from sunset to get the latest sensible departure.
+ * Keep it the upper bound: a reader who leaves at the time this page gives
+ * should arrive before dark on a slow day, not only on a fast one.
+ */
+export type Daylight = {
+  heading: Bilingual<string>;
+  lead: Bilingual<string>;
+  labels: {
+    sunrise: Bilingual<string>;
+    sunset: Bilingual<string>;
+    leaveBy: Bilingual<string>;
+  };
+  /** Shown until the visitor's own device has worked the times out. */
+  loading: Bilingual<string>;
+  /** How the departure time was arrived at, stated rather than implied. */
+  method: Bilingual<string>;
+  footnote: Bilingual<string>;
+  /** Upper bound of the published driving range, in hours. */
+  driveHours: number;
+};
+
 /** A journey split across days. Only the AlUla page carries one. */
 export type Itinerary = {
   heading: Bilingual<string>;
@@ -414,6 +452,7 @@ export type RoutePageContent = {
   itinerary?: Itinerary;
   wayNames?: WayNames;
   midpoint?: Midpoint;
+  daylight?: Daylight;
   faqHeading: Bilingual<string>;
   faqs: ClusterFaq[];
   related: RelatedLink[];

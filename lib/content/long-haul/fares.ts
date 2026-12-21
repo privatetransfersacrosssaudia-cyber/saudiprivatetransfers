@@ -192,6 +192,34 @@ export const rates = {
     fares: { sedan: 350, midSuv: 600, fullSuv: 1000, van: 450 },
   },
 
+  /**
+   * Sheet row 13, ⇄.
+   *
+   * The distance and duration below are the sheet's own cells, transcribed
+   * unchanged as this file's rule requires. They are **not** rendered on the
+   * Madinah–AlUla page, and that is deliberate rather than an oversight.
+   *
+   * The sheet says 330 km and 3 hours 30 min. The site's researched position
+   * for this road, set out in lib/content/madinah-region/alula.ts and already
+   * published on the AlUla hub, is about 383 km and four to five hours — the
+   * Saudi Press Agency's figure of August 2026, as reported by Arab News.
+   * Published figures for the road run from roughly 290 km to 383 km because
+   * they measure between different points.
+   *
+   * Two pages that link to each other must not state different distances for
+   * the same drive, so the route page carries the sourced figure and leaves
+   * these two cells unread. The price is unaffected: the sheet prices the
+   * journey, not the kilometre, and 800 SAR is 800 SAR whichever figure is
+   * nearer the truth. The owner has been told the sheet's distance column
+   * disagrees with the research; if the sheet is corrected, this record and
+   * the page's stat band should be re-checked together.
+   */
+  madinahAlUla: {
+    distance: { en: "330 km", ar: "330 كم" },
+    duration: { en: "3 hours 30 min", ar: "3 ساعات و30 دقيقة" },
+    fares: { sedan: 800, midSuv: "ask", fullSuv: "ask", van: "ask" },
+  },
+
   /** Sheet row 37, ⇄. Cross-border: driving time excludes the crossing. */
   riyadhDubai: {
     distance: { en: "1,000–1,060 km", ar: "1,000–1,060 كم" },

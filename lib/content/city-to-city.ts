@@ -162,6 +162,7 @@ export const cityToCity = {
       { cities: ["jeddah", "makkah"], routeKey: "jeddahToMakkah" },
       { cities: ["jeddah", "madinah"], routeKey: "jeddahToMadinah" },
       { cities: ["makkah", "madinah"], routeKey: "makkahToMadinah" },
+      { cities: ["madinah", "alula"], routeKey: "madinahToAlUla" },
       { cities: ["dammam", "bahrain"], routeKey: "dammamToBahrain" },
       { cities: ["bahrain", "dammam"], routeKey: "bahrainToDammam" },
       { cities: ["dammam", "kuwait"], routeKey: "dammamToKuwait" },
@@ -196,8 +197,8 @@ export const cityToCity = {
   board: {
     heading: { en: "Journeys with a page of their own", ar: "رحلات لها صفحاتها" },
     lead: {
-      en: "Twelve so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
-      ar: "اثنتا عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
+      en: "Fourteen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
+      ar: "أربع عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
     },
     groups: [
       {
@@ -238,6 +239,16 @@ export const cityToCity = {
         },
         journeys: [
           { to: { en: "Makkah ↔ Madinah", ar: "مكة ↔ المدينة" }, routeKey: "makkahToMadinah" },
+        ],
+      },
+      {
+        city: { en: "From Madinah", ar: "من المدينة المنورة" },
+        note: {
+          en: "The north-west, and the first journey on this site that sets off from Madinah rather than arriving there. AlUla is in the same province, so this long drive never leaves the region.",
+          ar: "الشمال الغربي، وأول رحلة في هذا الموقع تنطلق من المدينة المنورة لا تصل إليها. والعُلا في المنطقة نفسها، فهذه الرحلة الطويلة لا تغادر المنطقة.",
+        },
+        journeys: [
+          { to: { en: "AlUla", ar: "العُلا" }, routeKey: "madinahToAlUla" },
         ],
       },
     ] as DepartureGroup[],

@@ -167,6 +167,10 @@ export const alula: AlUlaContent = {
         en: "It is a long single leg through open country, so tell us if you want stops, and give us the return date if you are coming back by road.",
         ar: "وهي مرحلة طويلة واحدة عبر أرض مفتوحة، فأخبرنا إن أردت التوقف، وبتاريخ العودة إن كنت راجعًا برًّا.",
       },
+      {
+        en: "The journey now has a page of its own, which works out what time to leave Madinah so you arrive while there is still light to see anything by.",
+        ar: "وللرحلة الآن صفحة خاصة بها، تحسب متى تنطلق من المدينة المنورة لتصل والضوء ما يزال كافيًا لرؤية شيء.",
+      },
     ],
   },
 
@@ -251,6 +255,14 @@ export const alula: AlUlaContent = {
       note: {
         en: "The starting point for the road to AlUla: airport, station and hotels.",
         ar: "نقطة البداية لطريق العلا: المطار ومحطة القطار والفنادق.",
+      },
+    },
+    {
+      routeKey: "madinahToAlUla",
+      label: { en: "Madinah to AlUla", ar: "المدينة المنورة إلى العُلا" },
+      note: {
+        en: "The road from Madinah in full, and what time to set off to arrive in daylight.",
+        ar: "طريق المدينة المنورة كاملًا، ومتى تنطلق لتصل والنهار باقٍ.",
       },
     },
     {

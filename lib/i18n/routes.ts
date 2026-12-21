@@ -41,6 +41,9 @@ export const route = {
   jeddahToMakkah: "jeddah-to-makkah",
   jeddahToMadinah: "jeddah-to-madinah",
   makkahToMadinah: "makkah-to-madinah",
+  // The Madinah Region's own intercity run. AlUla sits inside the same
+  // province, so this is a long drive that never leaves it.
+  madinahToAlUla: "madinah-to-alula",
   umrahTransfers: "umrah-transfers",
   airportTransfers: "airport-transfers",
   cityToCity: "city-to-city-transfers",
@@ -171,6 +174,7 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   // The pilgrimage corridor, and the most requested intercity journey on the
   // site — ranked with the established Jeddah route rather than below it.
   makkahToMadinah: { priority: 0.8, changeFrequency: "monthly" },
+  madinahToAlUla: { priority: 0.7, changeFrequency: "monthly" },
   // The one page organised around a trip rather than a place or a road, and
   // the entry point for the journey set this cluster exists to serve. Level
   // with the city hubs rather than with a single route page: it is the parent

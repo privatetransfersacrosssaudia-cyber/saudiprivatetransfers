@@ -355,6 +355,14 @@ export const madinah: MadinahContent = {
       },
     },
     {
+      routeKey: "madinahToAlUla",
+      label: { en: "Madinah to AlUla", ar: "المدينة المنورة إلى العُلا" },
+      note: {
+        en: "Four to five hours north-west through Khaybar, and the one journey here where the hour you leave decides what is left of the day.",
+        ar: "أربع إلى خمس ساعات شمالًا غربًا عبر خيبر، وهي الرحلة الوحيدة هنا التي تحدد ساعةُ انطلاقك ما يبقى من نهارها.",
+      },
+    },
+    {
       routeKey: "riyadhToMadinah",
       label: { en: "Riyadh to Madinah", ar: "الرياض إلى المدينة" },
       note: {
