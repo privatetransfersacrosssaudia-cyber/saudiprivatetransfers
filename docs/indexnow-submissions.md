@@ -399,3 +399,22 @@ the nine regional airport pages and all four return legs.
 /en/madinah-to-alula/
 /ar/madinah-to-alula/
 ```
+
+## 2026-12-22 — 12 URLs
+
+`www.bing.com` → 200 · `api.indexnow.org` → 200
+
+```
+/en/makkah-to-taif/
+/ar/makkah-to-taif/
+/en/taif-to-makkah/
+/ar/taif-to-makkah/
+/en/contact/
+/ar/contact/
+/en/taif/
+/ar/taif/
+/en/makkah/
+/ar/makkah/
+/en/city-to-city-transfers/
+/ar/city-to-city-transfers/
+```
