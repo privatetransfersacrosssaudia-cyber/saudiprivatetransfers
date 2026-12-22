@@ -103,8 +103,17 @@ export type Checklist = {
 };
 
 /**
- * Two roads to the same destination. Only the Hail page carries one, where
- * "which way" is a real question with a published answer.
+ * Two roads to the same destination, where "which way" is a real question
+ * with a published answer rather than a dispatcher's preference.
+ *
+ * Two pages carry one, and they are not interchangeable. On `/riyadh-to-hail/`
+ * the choice is between two desert highways of different length. On
+ * `/makkah-to-taif/` it is between a mountain road that bans trucks and large
+ * buses outright and closes in fog, and the longer road that does not — so
+ * the answer there depends on the vehicle and the weather, not on taste.
+ * `/taif-to-makkah/` deliberately does **not** carry one: the same two roads
+ * exist in that direction, but they are not what the reader of that page is
+ * deciding.
  */
 export type RouteChoice = {
   heading: Bilingual<string>;
@@ -400,6 +409,123 @@ export type Daylight = {
   driveHours: number;
 };
 
+/**
+ * Today's five prayer times at one named place, worked out on the reader's
+ * own device.
+ *
+ * A board, not a calculator: it states the times and nothing else. The
+ * Makkah–Taif page carries one for Taif, because the useful fact there is
+ * what hour it will be at the top when you arrive — on a mountain the sun
+ * goes behind the ridge well before maghrib, and people planning an evening
+ * in Al Hada ask about it.
+ *
+ * The times are indicative. Every copy block that uses this type has to say
+ * so: the authority is the mosque in front of you, not a page.
+ */
+export type PrayerBoard = {
+  heading: Bilingual<string>;
+  lead: Bilingual<string>;
+  labels: {
+    fajr: Bilingual<string>;
+    sunrise: Bilingual<string>;
+    dhuhr: Bilingual<string>;
+    asr: Bilingual<string>;
+    maghrib: Bilingual<string>;
+    isha: Bilingual<string>;
+  };
+  loading: Bilingual<string>;
+  method: Bilingual<string>;
+  footnote: Bilingual<string>;
+};
+
+/**
+ * Today's prayer times at the destination, and the hour they imply for
+ * leaving. Only the Taif–Makkah page carries one.
+ *
+ * It is the mirror of `Daylight` and exists for the same reason: the one
+ * question that page's reader is actually asking is *what time to set off*,
+ * and the answer moves every day. But where AlUla's constraint is the light,
+ * Makkah's is the prayer. Almost nobody drives down from Taif to arrive at a
+ * neutral hour — they are coming for Umrah, and they want to be at the Haram
+ * for a particular prayer rather than arriving as one ends.
+ *
+ * So the band shows today's five times for Makkah's own coordinates and
+ * subtracts the upper bound of the published driving range from each, giving
+ * the latest hour to leave Taif and still be there. `driveHours` is the upper
+ * bound deliberately: a reader who leaves when this page says should arrive
+ * in time on a slow day, not only on a fast one.
+ *
+ * The times are astronomical arithmetic for a fixed point, not a claim about
+ * traffic, parking or how long it takes to reach the mataf from a drop-off
+ * point. The copy says so rather than letting a precise clock time imply it.
+ */
+export type PrayerArrival = {
+  heading: Bilingual<string>;
+  lead: Bilingual<string>;
+  /** Column headers for the table: the prayer, its time, and the departure. */
+  columns: {
+    prayer: Bilingual<string>;
+    at: Bilingual<string>;
+    leaveBy: Bilingual<string>;
+  };
+  /** The five names, in order. Sunrise is not a prayer and is not listed. */
+  prayers: {
+    fajr: Bilingual<string>;
+    dhuhr: Bilingual<string>;
+    asr: Bilingual<string>;
+    maghrib: Bilingual<string>;
+    isha: Bilingual<string>;
+  };
+  /** Shown until the visitor's own device has worked the times out. */
+  loading: Bilingual<string>;
+  /**
+   * Marks a row that has rolled over to the following day.
+   *
+   * Once today's departure for a prayer has passed, showing it struck
+   * through tells a reader nothing they can act on — and by the evening that
+   * is every row in the table. Those rows show tomorrow's figures instead
+   * and carry this label, so the band is useful at every hour rather than
+   * only in the morning.
+   */
+  nextDayLabel: Bilingual<string>;
+  /** How the departure times were arrived at, stated rather than implied. */
+  method: Bilingual<string>;
+  footnote: Bilingual<string>;
+  /** Upper bound of the published driving range, in hours. */
+  driveHours: number;
+};
+
+/**
+ * The same journey at two elevations, and what the climb or the descent does
+ * to the air. Only the Makkah–Taif pair carries one, in opposite directions.
+ *
+ * It earns a place because on this route the temperature is not background
+ * colour — it is the reason the journey exists. Taif is the hill station
+ * Makkah empties into in summer, and the gap between the two is wide enough
+ * to change what a traveller should be wearing when they get out of the car.
+ *
+ * Figures are long-term normals, and only the ones every source agrees on
+ * are given: a daytime figure for the coolest month and one for the hottest,
+ * rounded, at each end. Rainfall is omitted entirely — the datasets for both
+ * cities conflict badly enough that publishing a number would be inventing
+ * precision. The same rule the Riyadh page's climate section runs on.
+ */
+export type ClimateContrast = {
+  heading: Bilingual<string>;
+  lead: Bilingual<string>;
+  /** Low end first, high end second — the order the journey travels in. */
+  ends: {
+    name: Bilingual<string>;
+    elevation: Bilingual<string>;
+    /** Two labelled day-temperature figures: coolest month, hottest month. */
+    readings: { season: Bilingual<string>; value: Bilingual<string> }[];
+  }[];
+  /** The gap itself, stated once as the thing the reader came for. */
+  gap: { value: Bilingual<string>; label: Bilingual<string> };
+  advice: { title: Bilingual<string>; detail: Bilingual<string> }[];
+  footnote: Bilingual<string>;
+};
+
 /** A journey split across days. Only the AlUla page carries one. */
 export type Itinerary = {
   heading: Bilingual<string>;
@@ -453,6 +579,14 @@ export type RoutePageContent = {
   wayNames?: WayNames;
   midpoint?: Midpoint;
   daylight?: Daylight;
+  prayerArrival?: PrayerArrival;
+  prayerBoard?: PrayerBoard;
+  /**
+   * Not a signature element — the two escarpment pages both carry one, in
+   * opposite directions, because the climb and the descent are the same fact
+   * read two ways. Kept out of the one-per-page rule above deliberately.
+   */
+  climate?: ClimateContrast;
   faqHeading: Bilingual<string>;
   faqs: ClusterFaq[];
   related: RelatedLink[];

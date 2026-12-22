@@ -86,6 +86,9 @@ credit data, so attribution travels with each image in code.
 | `causeway-approach` | [King Fahd Causeway](https://commons.wikimedia.org/wiki/File:King_fahd_causeway_(8467829330).jpg) | marviikad from Al Khobar, Saudi Arabia | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) |
 | `dest-manama` | [Manama skyline](https://commons.wikimedia.org/wiki/File:Manama_Manama_Skyline_11.jpg) | Zairon | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | `kuwait-towers` | [Kuwait City landmarks](https://commons.wikimedia.org/wiki/File:Kuwait_City%27s_popular_landmarks_Liberty_Tower_%26_Kuwait_Towers.jpg) | Mahrs Multiverse | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| `taif-al-hada-viaduct` | [The Al Hada road on viaducts below the escarpment, Taif](https://commons.wikimedia.org/wiki/File:Al-Hada_mountain_road,_al-Taif,_Saudi_Arabia_(1).jpg) | Richard Mortel | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| `taif-al-hada-descent` | [The Al Hada road switchbacks seen from above, Taif](https://commons.wikimedia.org/wiki/File:Al-Hada_mountain_road,_al-Taif,_Saudi_Arabia_(3).jpg) | Richard Mortel | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| `taif-al-hada-climb` | [The Al Hada road between granite mountains, Taif](https://commons.wikimedia.org/wiki/File:Al-Hada_mountain_road,_al-Taif,_Saudi_Arabia_(5).jpg) | Richard Mortel | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 
 <!-- credits:end -->
 

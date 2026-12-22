@@ -1114,6 +1114,51 @@ export const siteImages = {
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "page": "https://commons.wikimedia.org/wiki/File:Kuwait_City%27s_popular_landmarks_Liberty_Tower_%26_Kuwait_Towers.jpg"
     }
+  },
+  "taif-al-hada-viaduct": {
+    "src": "/images/taif-al-hada-viaduct.webp",
+    "width": 1500,
+    "height": 1000,
+    "alt": "The Al Hada road carried on concrete viaducts across a sheer rock face below the Taif escarpment, with traffic on both carriageways",
+    "altAr": "طريق الهدا محمولًا على جسور خرسانية عبر جرف صخري شاهق أسفل حافة الطائف، والسيارات تسير في الاتجاهين",
+    "subject": "The Al Hada road on viaducts below the escarpment, Taif",
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAwCdASoUAA0APwFqrU8rJiQiMAgBYCAJQBOgAkI+uv2Iga9GAP5b1a3ZV0MihVd9ftWOagjYhbrH9mP8r+TXJ41EUHaNi5zoIlndju73TNtT8xk7I9OxBTXKuAAA",
+    "credit": {
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Al-Hada_mountain_road,_al-Taif,_Saudi_Arabia_(1).jpg"
+    }
+  },
+  "taif-al-hada-descent": {
+    "src": "/images/taif-al-hada-descent.webp",
+    "width": 1500,
+    "height": 1000,
+    "alt": "The Al Hada road doubling back on itself in switchbacks down the mountainside, with the hazy plain toward Makkah in the distance",
+    "altAr": "طريق الهدا ينعطف على نفسه في منعطفات متتالية هابطًا سفح الجبل، ويلوح السهل الضبابي باتجاه مكة في البعيد",
+    "subject": "The Al Hada road switchbacks seen from above, Taif",
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAwCdASoUAA0APwFqrk8rJiQiMAgBYCAJZQC06CHpg7c9/moV3NKQAP7fVwDzQEYPeR11JngluY3yDdlZ06yJ7ZiJUwAA",
+    "credit": {
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Al-Hada_mountain_road,_al-Taif,_Saudi_Arabia_(3).jpg"
+    }
+  },
+  "taif-al-hada-climb": {
+    "src": "/images/taif-al-hada-climb.webp",
+    "width": 1500,
+    "height": 1000,
+    "alt": "A wide divided road curving between bare granite mountains on the Al Hada climb, a single car on the carriageway",
+    "altAr": "طريق مزدوج عريض ينعطف بين جبال جرانيتية جرداء في صعود الهدا، وسيارة واحدة على المسار",
+    "subject": "The Al Hada road between granite mountains, Taif",
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoUAA0APwFqrU6rJiQiMAgBYCAJQBOkGQA5+YLzl1IY/MAAzW3SPmyu97y0x1TTxqyGY2+WnWina7Aa/GUJefdnPPGnyj7xowkwih5Zr5lFDW+IRYxbVxmruPVc8AAA",
+    "credit": {
+      "author": "Richard Mortel",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Al-Hada_mountain_road,_al-Taif,_Saudi_Arabia_(5).jpg"
+    }
   }
 } as const satisfies Record<string, SiteImage>;
 

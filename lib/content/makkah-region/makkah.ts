@@ -365,6 +365,14 @@ export const makkah: MakkahContent = {
       },
     },
     {
+      routeKey: "makkahToTaif",
+      label: { en: "Makkah to Taif", ar: "مكة المكرمة إلى الطائف" },
+      note: {
+        en: "Eighty-eight kilometres east and about 1,500 metres up, in a little over an hour — and the one journey out of Makkah where the road is chosen for you by the vehicle and the weather.",
+        ar: "ثمانية وثمانون كيلومترًا شرقًا ونحو 1,500 متر صعودًا في ما يزيد قليلًا على الساعة — وهي الرحلة الوحيدة من مكة التي تختار المركبةُ والطقسُ طريقَها عنك.",
+      },
+    },
+    {
       routeKey: "makkahZiyarat",
       label: { en: "Makkah Ziyarat transfers", ar: "النقل للزيارة في مكة" },
       note: {

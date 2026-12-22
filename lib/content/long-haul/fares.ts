@@ -193,6 +193,21 @@ export const rates = {
   },
 
   /**
+   * Sheet row 11, ⇄ — the shortest priced route on the card, and the one
+   * where the sheet's own note matters: "Same price as from Jeddah". Makkah
+   * is not priced independently of Jeddah anywhere on this card, so the two
+   * Taif rows carry identical figures by design rather than by coincidence.
+   *
+   * Read by both `/makkah-to-taif/` and `/taif-to-makkah/`: a `⇄` row is one
+   * price in both directions, so one record serves both pages.
+   */
+  makkahTaif: {
+    distance: { en: "88 km", ar: "88 كم" },
+    duration: { en: "1¼–1½ hours", ar: "ساعة و15 دقيقة إلى ساعة ونصف" },
+    fares: { sedan: 500, midSuv: 600, fullSuv: "ask", van: 500 },
+  },
+
+  /**
    * Sheet row 13, ⇄.
    *
    * The distance and duration below are the sheet's own cells, transcribed

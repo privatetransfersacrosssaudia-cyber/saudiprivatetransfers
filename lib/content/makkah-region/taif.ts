@@ -6,10 +6,20 @@ import type { ClusterCta, ClusterFaq, RelatedLink } from "@/lib/content/riyadh/t
 /**
  * Taif — destination hub.
  *
- * Intent: private transfers to, from and around Taif. This hub owns the
- * Makkah↔Taif and Jeddah↔Taif journeys (no separate route pages), Taif
- * airport, and the Al Hada and Al Shafa highlands. Riyadh→Taif keeps its own
- * page and is linked, not repeated.
+ * Intent: private transfers to, from and around Taif — Taif airport, the Al
+ * Hada and Al Shafa highlands, and the Jeddah↔Taif journey, which has no
+ * route page of its own.
+ *
+ * **The Makkah↔Taif journey no longer lives here.** It has a page per
+ * direction — `/makkah-to-taif/` and `/taif-to-makkah/` — and those own the
+ * journey: the stages, the fare, the departure timing, the climate contrast
+ * and the Makkah entry restriction. What stays here is the short account of
+ * the two roads below, because a reader who arrived at the *destination*
+ * still needs to know that Al Hada bans large buses and closes in fog before
+ * they get as far as a route page. The two must not grow into each other:
+ * anything about the journey itself belongs there, and this hub links to it.
+ *
+ * Riyadh→Taif likewise keeps its own page and is linked, not repeated.
  *
  * Facts (local research folder, makkah-region/01), Saudipedia unless noted:
  * - Largest governorate in Makkah Province; ~1,800 m; ~913,374 people (2022);
@@ -114,8 +124,8 @@ export const taif: TaifContent = {
   roads: {
     heading: { en: "From Makkah: two roads up", ar: "من مكة: طريقان إلى الطائف" },
     lead: {
-      en: "The Makkah–Taif journey is the one people ask about most. There are two ways up, and which one we use depends on the weather, the vehicle and where in Taif you are going.",
-      ar: "رحلة مكة والطائف هي الأكثر سؤالًا. وهناك طريقان للصعود، ويعتمد اختيارنا بينهما على الطقس والمركبة والوجهة داخل الطائف.",
+      en: "The Makkah–Taif journey is the one people ask about most, and it has a page of its own in each direction. In short: there are two ways up, and which one we use depends on the weather, the vehicle and where in Taif you are going.",
+      ar: "رحلة مكة والطائف هي الأكثر سؤالًا، ولها صفحة خاصة في كل اتجاه. وباختصار: هناك طريقان للصعود، ويعتمد اختيارنا بينهما على الطقس والمركبة والوجهة داخل الطائف.",
     },
     hada: {
       name: { en: "Al Hada road (Aqabat al-Kurr)", ar: "طريق الهدا (عقبة الكر)" },
@@ -134,8 +144,8 @@ export const taif: TaifContent = {
       ],
     },
     note: {
-      en: "If Al Hada is temporarily closed on the day, the journey goes via Al Sail. Want a stop on the way, at the miqat or anywhere else? Put it in the enquiry.",
-      ar: "وإن أُغلق طريق الهدا مؤقتًا يوم الرحلة فتكون عبر السيل. وإن أردت التوقف في الطريق، عند الميقات أو في أي مكان آخر، فاذكر ذلك في الاستفسار.",
+      en: "If Al Hada is temporarily closed on the day, the journey goes via Al Sail. Want a stop on the way, at the miqat or anywhere else? Put it in the enquiry. The full account of the journey — the stages, the fare, the climb and what the altitude does to the temperature — is on the Makkah to Taif page, and the return has its own.",
+      ar: "وإن أُغلق طريق الهدا مؤقتًا يوم الرحلة فتكون عبر السيل. وإن أردت التوقف في الطريق، عند الميقات أو في أي مكان آخر، فاذكر ذلك في الاستفسار. وأما تفصيل الرحلة — مراحلها وسعرها والصعود وما يصنعه الارتفاع بالحرارة — ففي صفحة «من مكة إلى الطائف»، وللعودة صفحتها.",
     },
   },
 
@@ -219,8 +229,8 @@ export const taif: TaifContent = {
     {
       question: { en: "How far is Taif from Makkah?", ar: "من مكة إلى الطائف كم كيلو؟" },
       answer: {
-        en: "About 90 km via the Al Hada road, which is 87 km end to end. The alternative via Al Sail is longer. Which one we use depends on the weather, the vehicle and your address in Taif.",
-        ar: "نحو 90 كم عبر طريق الهدا الذي يبلغ طوله 87 كم، والطريق البديل عبر السيل أطول. ويعتمد اختيارنا على الطقس والمركبة وعنوانك في الطائف.",
+        en: "About 90 km via the Al Hada road, which is 87 km end to end; the rate card measures the door-to-door journey at 88 km and prices it from 500 SAR per vehicle. The alternative via Al Sail is longer. Which one we use depends on the weather, the vehicle and your address in Taif — the Makkah to Taif page sets that out in full.",
+        ar: "نحو 90 كم عبر طريق الهدا الذي يبلغ طوله 87 كم؛ وتقيس قائمة الأسعار الرحلة من الباب إلى الباب بـ88 كم وتسعّرها من 500 ريال للمركبة. والطريق البديل عبر السيل أطول. ويعتمد اختيارنا على الطقس والمركبة وعنوانك في الطائف — وصفحة «من مكة إلى الطائف» تبسط ذلك كله.",
       },
     },
     {
@@ -254,6 +264,22 @@ export const taif: TaifContent = {
   ],
 
   related: [
+    {
+      routeKey: "makkahToTaif",
+      label: { en: "Makkah to Taif", ar: "مكة المكرمة إلى الطائف" },
+      note: {
+        en: "The climb in full: 88 km, the choice between Al Hada and Al Sail, and the ten degrees you gain on the way up.",
+        ar: "الصعود بتمامه: 88 كم، والاختيار بين الهدا والسيل، والعشر درجات التي تكسبها صاعدًا.",
+      },
+    },
+    {
+      routeKey: "taifToMakkah",
+      label: { en: "Taif to Makkah", ar: "الطائف إلى مكة المكرمة" },
+      note: {
+        en: "The descent: what time to leave to arrive for a particular prayer, and who may enter the city.",
+        ar: "النزول: متى تنطلق لتصل في وقت صلاة بعينها، ومن يجوز له دخول المدينة.",
+      },
+    },
     {
       routeKey: "taifAirport",
       label: { en: "Taif airport transfers", ar: "النقل من مطار الطائف" },

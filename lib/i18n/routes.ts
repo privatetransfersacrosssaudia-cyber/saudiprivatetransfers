@@ -44,6 +44,11 @@ export const route = {
   // The Madinah Region's own intercity run. AlUla sits inside the same
   // province, so this is a long drive that never leaves it.
   madinahToAlUla: "madinah-to-alula",
+  // The escarpment pair. One road, two genuinely different journeys: the
+  // climb out of the heat and the descent into a city not everyone may
+  // enter, so they are separate URLs rather than one page read twice.
+  makkahToTaif: "makkah-to-taif",
+  taifToMakkah: "taif-to-makkah",
   umrahTransfers: "umrah-transfers",
   airportTransfers: "airport-transfers",
   cityToCity: "city-to-city-transfers",
@@ -175,6 +180,10 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   // site — ranked with the established Jeddah route rather than below it.
   makkahToMadinah: { priority: 0.8, changeFrequency: "monthly" },
   madinahToAlUla: { priority: 0.7, changeFrequency: "monthly" },
+  // Short, priced and heavily searched in summer — ranked with the other
+  // Makkah-region corridors rather than with the long desert runs.
+  makkahToTaif: { priority: 0.8, changeFrequency: "monthly" },
+  taifToMakkah: { priority: 0.8, changeFrequency: "monthly" },
   // The one page organised around a trip rather than a place or a road, and
   // the entry point for the journey set this cluster exists to serve. Level
   // with the city hubs rather than with a single route page: it is the parent

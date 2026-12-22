@@ -162,6 +162,11 @@ export const cityToCity = {
       { cities: ["jeddah", "makkah"], routeKey: "jeddahToMakkah" },
       { cities: ["jeddah", "madinah"], routeKey: "jeddahToMadinah" },
       { cities: ["makkah", "madinah"], routeKey: "makkahToMadinah" },
+      // A page per direction: the climb and the descent ask different
+      // questions, so the picker sends each traveller to the one written
+      // for them rather than to a single page read backwards.
+      { cities: ["makkah", "taif"], routeKey: "makkahToTaif" },
+      { cities: ["taif", "makkah"], routeKey: "taifToMakkah" },
       { cities: ["madinah", "alula"], routeKey: "madinahToAlUla" },
       { cities: ["dammam", "bahrain"], routeKey: "dammamToBahrain" },
       { cities: ["bahrain", "dammam"], routeKey: "bahrainToDammam" },
@@ -197,8 +202,8 @@ export const cityToCity = {
   board: {
     heading: { en: "Journeys with a page of their own", ar: "رحلات لها صفحاتها" },
     lead: {
-      en: "Fourteen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
-      ar: "أربع عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
+      en: "Sixteen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
+      ar: "ست عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
     },
     groups: [
       {
@@ -239,6 +244,26 @@ export const cityToCity = {
         },
         journeys: [
           { to: { en: "Makkah ↔ Madinah", ar: "مكة ↔ المدينة" }, routeKey: "makkahToMadinah" },
+        ],
+      },
+      {
+        city: { en: "From Makkah", ar: "من مكة المكرمة" },
+        note: {
+          en: "The short climb east, out of the valley and up the escarpment to the cool. Eighty-eight kilometres and about 1,500 metres, which is why half of Makkah seems to make it in August.",
+          ar: "الصعود القصير شرقًا، خروجًا من الوادي وارتقاءً للحافة الجبلية إلى الاعتدال. ثمانية وثمانون كيلومترًا ونحو 1,500 متر، ولهذا يبدو نصف مكة قاطعًا لها في أغسطس.",
+        },
+        journeys: [
+          { to: { en: "Taif", ar: "الطائف" }, routeKey: "makkahToTaif" },
+        ],
+      },
+      {
+        city: { en: "From Taif", ar: "من الطائف" },
+        note: {
+          en: "The same road the other way, and a different set of questions: what time to leave so as to arrive for a particular prayer, and who in the party may enter Makkah at all.",
+          ar: "الطريق نفسه في الاتجاه الآخر، وأسئلة أخرى: متى تنطلق لتصل في وقت صلاة بعينها، ومن في المجموعة يجوز له دخول مكة أصلًا.",
+        },
+        journeys: [
+          { to: { en: "Makkah", ar: "مكة المكرمة" }, routeKey: "taifToMakkah" },
         ],
       },
       {
