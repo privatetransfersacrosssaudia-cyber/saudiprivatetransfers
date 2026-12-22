@@ -311,6 +311,7 @@ export function sitePageJsonLd({
   description,
   imageUrl,
   pageType = "WebPage",
+  faqEntries = [],
 }: {
   locale: Locale;
   routeKey: RouteKey;
@@ -318,6 +319,13 @@ export function sitePageJsonLd({
   description: string;
   imageUrl?: string;
   pageType?: "WebPage" | "AboutPage" | "ContactPage";
+  /**
+   * Questions the page actually renders. Same rule as the cluster pages:
+   * the FAQPage node is emitted only when there is a visible accordion
+   * carrying the identical text, so the markup never describes a page the
+   * reader is not looking at.
+   */
+  faqEntries?: { question: string; answer: string }[];
 }) {
   const url = absoluteUrl(href(locale, routeKey));
 
@@ -337,6 +345,7 @@ export function sitePageJsonLd({
         about: { "@id": organizationId },
         ...(imageUrl ? { primaryImageOfPage: absoluteUrl(imageUrl) } : {}),
       },
+      ...(faqEntries.length ? [faqJsonLd(locale, routeKey, faqEntries)] : []),
     ],
   };
 }

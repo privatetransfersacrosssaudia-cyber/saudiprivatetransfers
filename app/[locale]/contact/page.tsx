@@ -4,12 +4,18 @@ import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRightIcon,
+  BanIcon,
+  CarFrontIcon,
   ClipboardListIcon,
   MailIcon,
   MessageCircleIcon,
+  PhoneIcon,
+  TriangleAlertIcon,
 } from "lucide-react";
 
 import { BookingSteps } from "@/components/border/conversion";
+import { emergencyNumbers } from "@/lib/content/emergency";
+import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { BookingForm } from "@/components/home/booking-form";
 import { HeroSentinel } from "@/components/layout/site-header";
 import { contact } from "@/lib/content/contact";
@@ -41,6 +47,25 @@ export function generateStaticParams() {
  * Nothing invented, per the same rule as the About page: no address, no
  * office, no landline, no registration, and deliberately no response-time
  * promise. The page says so out loud rather than quietly omitting it.
+ *
+ * ## Why the triage band comes before the channels
+ *
+ * Most people who open a contact page are not browsing — something has
+ * happened. Three situations arrive at the same inbox and only one belongs
+ * there: a medical or safety emergency, which is a national number and not
+ * us; a journey already under way, which is WhatsApp and a reference; and a
+ * new enquiry, which is the form. Answering that before explaining the
+ * channels means the reader who needs an ambulance does not read three
+ * paragraphs about quotation detail first.
+ *
+ * The scope section is the mirror image: enquiries we cannot answer, said
+ * here so they are not sent. Every line is the negative of a claim the site
+ * already makes positively, so it narrows nothing.
+ *
+ * The questions are about *contacting* us, not about the service. The About
+ * page already answers what we arrange and how quoting works; two pages
+ * answering the same question split one answer across two URLs and earn
+ * neither.
  */
 export async function generateMetadata({
   params,
@@ -84,6 +109,10 @@ export default async function ContactPage({
               description: contact.metaDescription[locale],
               imageUrl: photo.src,
               pageType: "ContactPage",
+              faqEntries: contact.faqs.map((faq) => ({
+                question: faq.question[locale],
+                answer: faq.answer[locale],
+              })),
             }),
           ),
         }}
@@ -145,6 +174,84 @@ export default async function ContactPage({
         </div>
       </section>
 
+      {/*
+        Triage. Deliberately the first thing under the hero: a reader who
+        needs 911 should not have to scroll past the quotation guidance to
+        find it. `tel:` on the emergency numbers so a phone can dial them
+        from the page, and `dir="ltr"` on each so they do not reorder on the
+        Arabic side.
+      */}
+      <section className="border-b border-border bg-ink py-14 md:py-16">
+        <div className="site-container">
+          <div className="mx-auto max-w-4xl">
+            <h2 className="text-h3 text-balance text-white">
+              {contact.urgentHeading[locale]}
+            </h2>
+            <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white/80">
+              {contact.urgentIntro[locale]}
+            </p>
+
+            <ul className="mt-8 grid gap-4 md:grid-cols-3">
+              {contact.urgentRows.map((row, index) => {
+                const RowIcon = [TriangleAlertIcon, CarFrontIcon, ClipboardListIcon][
+                  index
+                ]!;
+                return (
+                  <li
+                    key={row.situation.en}
+                    className="flex flex-col rounded-xl bg-white/8 p-5 ring-1 ring-white/15"
+                  >
+                    <RowIcon aria-hidden className="size-5 text-brass" />
+                    <h3 className="mt-3 font-semibold text-white">
+                      {row.situation[locale]}
+                    </h3>
+                    <p className="mt-1 text-sm font-semibold text-brass">
+                      {row.action[locale]}
+                    </p>
+                    <p className="mt-2.5 flex-1 text-sm leading-relaxed text-white/75">
+                      {row.body[locale]}
+                    </p>
+                  </li>
+                );
+              })}
+            </ul>
+
+            {/* The three numbers, dialable, separate from the prose above. */}
+            <div className="mt-6 flex flex-wrap items-center gap-2.5">
+              {emergencyNumbers.map((entry) => (
+                <a
+                  key={entry.number}
+                  href={`tel:${entry.number}`}
+                  className="inline-flex items-center gap-2 rounded-lg border border-white/25 px-3.5 py-2 text-sm text-white transition-colors hover:bg-white/10"
+                >
+                  <PhoneIcon aria-hidden className="size-3.5 shrink-0 text-brass" />
+                  <span dir="ltr" className="numeric font-semibold">
+                    {entry.number}
+                  </span>
+                  <span className="text-white/65">{entry.label[locale]}</span>
+                </a>
+              ))}
+            </div>
+
+            <p className="mt-5 max-w-2xl text-sm leading-relaxed text-white/60">
+              {contact.urgentNote[locale]}
+            </p>
+
+            {whatsapp ? (
+              <a
+                href={whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-7 inline-flex h-12 items-center gap-2 rounded-lg bg-[#25D366] px-6 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
+              >
+                <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+                {ui.bookOnWhatsapp[locale]}
+              </a>
+            ) : null}
+          </div>
+        </div>
+      </section>
+
       {/* Channels */}
       <section className="section-y">
         <div className="site-container">
@@ -156,7 +263,7 @@ export default async function ContactPage({
               {contact.channelsIntro[locale]}
             </p>
 
-            <div className="mt-8 grid gap-4 md:grid-cols-3">
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {/* The form, marked as the default route */}
               <div className="flex flex-col rounded-xl border border-palm/30 bg-palm-soft/50 p-5">
                 <ClipboardListIcon
@@ -179,6 +286,26 @@ export default async function ContactPage({
                     className="size-3.5 rtl:-scale-x-100"
                   />
                 </a>
+              </div>
+
+              {/* Phone — the number already published in the contact bar */}
+              <div className="flex flex-col rounded-xl border border-border bg-card p-5">
+                <PhoneIcon aria-hidden className="size-5 text-brass-deep" />
+                <h3 className="mt-3 font-semibold text-ink">
+                  {contact.channelPhone.title[locale]}
+                </h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-ink/75">
+                  {contact.channelPhone.body[locale]}
+                </p>
+                {site.contact.phone ? (
+                  <a
+                    href={`tel:${site.contact.phone}`}
+                    dir="ltr"
+                    className="numeric mt-4 inline-block text-sm font-medium text-palm underline-offset-4 hover:underline"
+                  >
+                    {site.contact.phone}
+                  </a>
+                ) : null}
               </div>
 
               {/* Email */}
@@ -314,6 +441,60 @@ export default async function ContactPage({
               {contact.nextNote[locale]}
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* What we cannot help with */}
+      <section className="section-y border-t border-border">
+        <div className="site-container">
+          <div className="mx-auto max-w-4xl">
+            <div className="flex items-start gap-3">
+              <BanIcon
+                aria-hidden
+                className="mt-1 size-6 shrink-0 text-brass-deep"
+              />
+              <div>
+                <h2 className="text-h3 text-balance text-ink">
+                  {contact.scopeHeading[locale]}
+                </h2>
+                <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ink/80">
+                  {contact.scopeIntro[locale]}
+                </p>
+              </div>
+            </div>
+
+            <dl className="mt-8 grid gap-x-10 gap-y-7 sm:grid-cols-2">
+              {contact.scopePoints.map((point) => (
+                <div
+                  key={point.title.en}
+                  className="border-s-2 border-brass/40 ps-5"
+                >
+                  <dt className="font-semibold text-ink">
+                    {point.title[locale]}
+                  </dt>
+                  <dd className="mt-1.5 leading-relaxed text-ink/75">
+                    {point.body[locale]}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      {/* Questions about getting in touch */}
+      <section
+        aria-labelledby="contact-faq"
+        className="section-y border-t border-border bg-sand"
+      >
+        <div className="site-container">
+          <ClusterFaqList
+            locale={locale}
+            heading={contact.faqHeading[locale]}
+            headingId="contact-faq"
+            faqs={[...contact.faqs]}
+            layout="split"
+          />
         </div>
       </section>
 
