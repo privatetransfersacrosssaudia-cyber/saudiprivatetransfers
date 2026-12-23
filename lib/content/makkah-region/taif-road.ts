@@ -203,6 +203,78 @@ export const makkahToTaif: RoutePageContent = {
     },
   },
 
+  /**
+   * The climb, drawn from published elevations.
+   *
+   * Three sourced points and no fourth: Makkah's valley floor, the Al Hada
+   * pass, and Taif. The foot of the escarpment would make a better-shaped
+   * chart and is left out because no elevation for it was found, and a point
+   * placed by eye in a diagram captioned "to scale" is a lie with a ruler
+   * next to it.
+   *
+   * The horizontal axis is sequence, not distance — the footnote says so.
+   * `/riyadh-to-taif/` carries a profile too, and the two are not the same
+   * chart: that one climbs 612 m to 1,879 m across 740 km of desert, where
+   * this one goes 277 m to 2,177 m and back down to 1,800 m in 88. The same
+   * destination from two directions, and the shape of the data says which
+   * is which without a word.
+   */
+  elevation: {
+    heading: { en: "Eighty-eight kilometres, straight up", ar: "ثمانية وثمانون كيلومترًا صعودًا" },
+    lead: {
+      en: "Drawn from the published elevations. The road does not arrive at Taif — it climbs over the top of it, crests at the Al Hada pass, and comes back down a few hundred metres into the city.",
+      ar: "مرسوم من الارتفاعات المنشورة. فالطريق لا يصل إلى الطائف وحسب، بل يعلو فوقها، ويبلغ ذروته عند ممر الهدا، ثم يعود فيهبط بضع مئات من الأمتار إلى المدينة.",
+    },
+    points: [
+      {
+        name: { en: "Makkah", ar: "مكة المكرمة" },
+        metres: 277,
+        note: {
+          en: "A narrow valley floor. Every road out of the city climbs from the first minute.",
+          ar: "قاع وادٍ ضيق. وكل طريق يخرج من المدينة يصعد من الدقيقة الأولى.",
+        },
+      },
+      {
+        name: { en: "Al Hada pass", ar: "ممر الهدا" },
+        metres: 2177,
+        note: {
+          en: "The highest point on the road, at the top of the Aqabat al-Kurr. Where the cloud sits, and where the closures happen.",
+          ar: "أعلى نقطة في الطريق، في أعلى عقبة الكر. وحيث يجثم السحاب، وحيث تقع الإغلاقات.",
+        },
+      },
+      {
+        name: { en: "Taif", ar: "الطائف" },
+        metres: 1800,
+        note: {
+          en: "Below the pass, not above it. The last few minutes of the drive are a descent.",
+          ar: "دون الممر لا فوقه. فآخر دقائق الرحلة نزول.",
+        },
+      },
+    ],
+    footnote: {
+      en: "Heights are published figures: Makkah about 277 m, the Al Hada peak about 2,177 m, Taif about 1,800 m — some references put Taif as high as about 1,880 m, and we give the lower, better-sourced figure. The horizontal axis is the order of the journey, not its distances, because no published per-section distances exist for this road and spacing them by eye would make the chart look more precise than it is.",
+      ar: "الارتفاعات أرقام منشورة: مكة نحو 277 مترًا، وقمة الهدا نحو 2,177 مترًا، والطائف نحو 1,800 متر — وبعض المراجع ترفع الطائف إلى نحو 1,880 مترًا، ونحن نثبت الرقم الأدنى الأوثق. والمحور الأفقي ترتيب الرحلة لا مسافاتها، إذ لا توجد مسافات منشورة لأقسام هذا الطريق، وتوزيعها بالتقدير يجعل الرسم أدق مظهرًا مما هو حقيقة.",
+    },
+  },
+
+  /*
+    The switchback photograph, full width, placed where the reader has just
+    been told what the climb does to the temperature and is about to be
+    walked through it stage by stage. One sentence, because the picture is
+    doing the talking.
+  */
+  interlude: {
+    imageKey: "taif-al-hada-descent",
+    quote: {
+      en: "Twenty minutes of switchbacks, and you arrive somewhere that does not feel like the country you left.",
+      ar: "عشرون دقيقة من المنعطفات، ثم تصل إلى مكان لا يشبه المكان الذي غادرته.",
+    },
+    support: {
+      en: "The Al Hada road is the one people photograph. It is also the one a driver who does not know it should not be learning on at night.",
+      ar: "طريق الهدا هو الطريق الذي يصوّره الناس. وهو أيضًا الطريق الذي لا ينبغي لسائق لا يعرفه أن يتعلمه ليلًا.",
+    },
+  },
+
   climate: {
     heading: { en: "What 1,500 metres does to the air", ar: "ماذا يصنع 1,500 متر بالهواء" },
     lead: {

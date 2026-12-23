@@ -82,11 +82,19 @@ export type RegionBlock = {
 };
 
 /**
- * Labelled points on an elevation profile, drawn as a simple SVG band.
+ * Labelled points on an elevation profile, drawn as an SVG band with a
+ * vehicle climbing it. Rendered by components/motion/climb-profile.tsx.
  *
- * Only the Taif page has one, because it is the only approved route where
- * the terrain is the story. `metres` are real published elevations, not
- * drawing coordinates — the component scales them.
+ * Carried by the two routes where the terrain is the story, and they tell
+ * different ones: `/riyadh-to-taif/` climbs 612 m to about 1,879 m across
+ * 740 km of desert, while `/makkah-to-taif/` goes 277 m to 2,177 m and back
+ * down to 1,800 m in 88. Same destination, two directions of approach, and
+ * the shape of the data says which is which without a caption.
+ *
+ * `metres` are real published elevations, not drawing coordinates — the
+ * component scales them against the highest point on the route. The
+ * horizontal axis is sequence rather than distance, and every page using
+ * this must say so in its `footnote`.
  */
 export type ElevationProfile = {
   heading: Bilingual<string>;
@@ -510,6 +518,20 @@ export type PrayerArrival = {
  * cities conflict badly enough that publishing a number would be inventing
  * precision. The same rule the Riyadh page's climate section runs on.
  */
+/**
+ * A full-bleed photograph with one sentence over it.
+ *
+ * `quote` is the sentence. Keep it short: it is set at display size over a
+ * photograph, and a paragraph there is a wall. `support` is the one line of
+ * ordinary prose allowed under it. Both are white type over a scrim — see
+ * components/layout/photo-band.tsx for why there is no light variant.
+ */
+export type PhotoInterlude = {
+  imageKey: SiteImageKey;
+  quote: Bilingual<string>;
+  support?: Bilingual<string>;
+};
+
 export type ClimateContrast = {
   heading: Bilingual<string>;
   lead: Bilingual<string>;
@@ -587,6 +609,12 @@ export type RoutePageContent = {
    * read two ways. Kept out of the one-per-page rule above deliberately.
    */
   climate?: ClimateContrast;
+  /**
+   * One full-bleed photograph partway down the page, carrying a single line
+   * of type and a booking button. Not a signature element either: it is a
+   * breath between two dense sections, and any page may have one.
+   */
+  interlude?: PhotoInterlude;
   faqHeading: Bilingual<string>;
   faqs: ClusterFaq[];
   related: RelatedLink[];

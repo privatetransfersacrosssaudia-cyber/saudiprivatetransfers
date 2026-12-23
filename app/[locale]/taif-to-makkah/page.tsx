@@ -6,6 +6,7 @@ import {
   ArrowRightIcon,
   CloudSunIcon,
   MessageCircleIcon,
+  MountainIcon,
   ShieldAlertIcon,
   TimerIcon,
 } from "lucide-react";
@@ -15,8 +16,12 @@ import { RelatedLinks } from "@/components/cluster/related-links";
 import { FarePanel } from "@/components/fares/fare-panel";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { HeroQuote } from "@/components/layout/hero-quote";
+import { PhotoBand } from "@/components/layout/photo-band";
+import { RoadDivider } from "@/components/layout/road-divider";
 import { ClimateContrastBand } from "@/components/makkah/climate-contrast";
 import { MakkahArrivalTable } from "@/components/makkah/escarpment-bands";
+import { ClimbProfile } from "@/components/motion/climb-profile";
+import { Reveal, RevealGroup } from "@/components/motion/reveal";
 import { HelplineBand } from "@/components/shared/helpline-band";
 import { taifToMakkah as content } from "@/lib/content/makkah-region/makkah-road";
 import { taif as taifHub } from "@/lib/content/makkah-region/taif";
@@ -103,7 +108,6 @@ export default async function TaifToMakkahPage({
 
   const photo = image(content.imageKey);
   const haramPhoto = image("dest-makkah");
-  const nightPhoto = image("makkah-region-night");
   const whatsapp = whatsappUrl(ui.whatsappPrefill[locale]);
 
   return (
@@ -178,7 +182,7 @@ export default async function TaifToMakkahPage({
           </div>
         </div>
 
-        <figure className="relative">
+        <figure className="relative overflow-hidden">
           <Image
             src={photo.src}
             alt={altText(photo, locale)}
@@ -188,7 +192,7 @@ export default async function TaifToMakkahPage({
             blurDataURL={photo.blurDataURL}
             priority
             sizes="100vw"
-            className="aspect-21/9 w-full object-cover sm:aspect-3/1"
+            className="drift aspect-21/9 w-full object-cover sm:aspect-3/1"
           />
         </figure>
 
@@ -196,9 +200,15 @@ export default async function TaifToMakkahPage({
       </section>
 
       {/* Figures */}
-      <section aria-label={content.hero.h1[locale]} className="bg-sand-deep">
+      <section
+        aria-label={content.hero.h1[locale]}
+        className="dune-texture bg-sand-deep"
+      >
         <div className="site-container">
-          <dl className="grid gap-x-8 gap-y-7 py-10 sm:grid-cols-2 lg:grid-cols-4">
+          <RevealGroup
+            as="dl"
+            className="grid gap-x-8 gap-y-7 py-10 sm:grid-cols-2 lg:grid-cols-4"
+          >
             {content.stats.map((stat) => (
               <div key={stat.label.en}>
                 <dt className="text-eyebrow text-palm-deep">
@@ -214,7 +224,7 @@ export default async function TaifToMakkahPage({
                 ) : null}
               </div>
             ))}
-          </dl>
+          </RevealGroup>
           <p className="-mt-3 pb-10 text-xs text-muted-foreground">
             {content.statsChecked[locale]}
           </p>
@@ -226,18 +236,58 @@ export default async function TaifToMakkahPage({
         aria-labelledby="route-overview"
       >
         <div className="site-container max-w-3xl">
-          <h2 id="route-overview" className="text-h2 text-balance text-ink">
-            {content.overview.heading[locale]}
-          </h2>
-          <div className="mt-6 flex flex-col gap-5">
-            {content.overview.paragraphs.map((paragraph) => (
-              <p key={paragraph.en} className="text-body text-muted-foreground">
-                {paragraph[locale]}
-              </p>
-            ))}
-          </div>
+          <Reveal>
+            <h2 id="route-overview" className="text-h2 text-balance text-ink">
+              {content.overview.heading[locale]}
+            </h2>
+            <div className="mt-6 flex flex-col gap-5">
+              {content.overview.paragraphs.map((paragraph) => (
+                <p
+                  key={paragraph.en}
+                  className="text-body text-muted-foreground"
+                >
+                  {paragraph[locale]}
+                </p>
+              ))}
+            </div>
+          </Reveal>
         </div>
       </section>
+
+      <RoadDivider />
+
+      {/*
+        The same profile as the uphill page, driven the other way. It belongs
+        here rather than lower down because the arrival-time argument that
+        follows only makes sense once the reader has seen that the first part
+        of a drive "down" to Makkah is a climb.
+      */}
+      {content.elevation ? (
+        <section className="section-y bg-background" aria-labelledby="route-descent">
+          <div className="site-container">
+            <Reveal className="max-w-2xl">
+              <span
+                aria-hidden
+                className="grid size-11 place-items-center rounded-xl bg-palm-soft text-palm-deep"
+              >
+                <MountainIcon className="size-5" />
+              </span>
+              <h2 id="route-descent" className="text-h2 mt-5 text-balance text-ink">
+                {content.elevation.heading[locale]}
+              </h2>
+              <p className="text-lead mt-4 text-pretty text-muted-foreground">
+                {content.elevation.lead[locale]}
+              </p>
+            </Reveal>
+
+            <ClimbProfile
+              locale={locale}
+              profile={content.elevation}
+              className="mt-12"
+            />
+          </div>
+        </section>
+      ) : null}
 
       {/*
         The signature element, placed high and on the page's strongest
@@ -250,7 +300,7 @@ export default async function TaifToMakkahPage({
           aria-labelledby="route-arrival"
         >
           <div className="site-container">
-            <div className="max-w-2xl">
+            <Reveal className="max-w-2xl">
               <span
                 aria-hidden
                 className="grid size-11 place-items-center rounded-xl bg-palm text-white"
@@ -266,11 +316,11 @@ export default async function TaifToMakkahPage({
               <p className="text-lead mt-4 text-pretty text-ink/75">
                 {content.prayerArrival.lead[locale]}
               </p>
-            </div>
+            </Reveal>
 
-            <div className="mt-10 rounded-3xl bg-card p-6 ring-1 ring-ink/8 lg:p-9">
+            <Reveal className="mt-10 rounded-3xl bg-card p-6 ring-1 ring-ink/8 lg:p-9">
               <MakkahArrivalTable locale={locale} />
-            </div>
+            </Reveal>
 
             <p className="mt-7 max-w-3xl text-sm leading-relaxed text-ink/70">
               {content.prayerArrival.footnote[locale]}
@@ -298,9 +348,12 @@ export default async function TaifToMakkahPage({
 
       {/* What the descent does to the air */}
       {content.climate ? (
-        <section className="section-y bg-sand" aria-labelledby="route-climate">
+        <section
+          className="dune-texture section-y bg-sand"
+          aria-labelledby="route-climate"
+        >
           <div className="site-container">
-            <div className="max-w-2xl">
+            <Reveal className="max-w-2xl">
               <span
                 aria-hidden
                 className="grid size-11 place-items-center rounded-xl bg-palm-soft text-palm-deep"
@@ -316,11 +369,11 @@ export default async function TaifToMakkahPage({
               <p className="text-lead mt-4 text-pretty text-muted-foreground">
                 {content.climate.lead[locale]}
               </p>
-            </div>
+            </Reveal>
 
-            <div className="mt-10">
+            <Reveal className="mt-10">
               <ClimateContrastBand locale={locale} content={content.climate} />
-            </div>
+            </Reveal>
           </div>
         </section>
       ) : null}
@@ -330,21 +383,24 @@ export default async function TaifToMakkahPage({
         aria-labelledby="route-stages"
       >
         <div className="site-container">
-          <h2 id="route-stages" className="text-h2 text-balance text-ink">
-            {content.stages.heading[locale]}
-          </h2>
-          <p className="text-lead mt-4 max-w-2xl text-pretty text-muted-foreground">
-            {content.stages.lead[locale]}
-          </p>
+          <Reveal>
+            <h2 id="route-stages" className="text-h2 text-balance text-ink">
+              {content.stages.heading[locale]}
+            </h2>
+            <p className="text-lead mt-4 max-w-2xl text-pretty text-muted-foreground">
+              {content.stages.lead[locale]}
+            </p>
+          </Reveal>
 
-          <ol
+          <RevealGroup
+            as="ol"
             role="list"
             className="mt-10 flex flex-col gap-4 lg:gap-5"
           >
             {content.stages.items.map((stage, index) => (
               <li
                 key={stage.name.en}
-                className="grid gap-3 rounded-xl bg-sand p-5 ring-1 ring-ink/8 sm:grid-cols-[auto_minmax(0,16rem)_minmax(0,1fr)] sm:items-baseline sm:gap-6"
+                className="lift grid gap-3 rounded-xl bg-sand p-5 ring-1 ring-ink/8 sm:grid-cols-[auto_minmax(0,16rem)_minmax(0,1fr)] sm:items-baseline sm:gap-6"
               >
                 <span
                   aria-hidden
@@ -358,30 +414,50 @@ export default async function TaifToMakkahPage({
                 </p>
               </li>
             ))}
-          </ol>
-
-          <figure className="mt-12 overflow-hidden rounded-3xl">
-            <Image
-              src={nightPhoto.src}
-              alt={altText(nightPhoto, locale)}
-              width={nightPhoto.width}
-              height={nightPhoto.height}
-              placeholder="blur"
-              blurDataURL={nightPhoto.blurDataURL}
-              sizes="(min-width: 1280px) 1200px, 100vw"
-              className="aspect-21/9 w-full object-cover"
-            />
-            <figcaption className="mt-3 text-xs leading-relaxed text-muted-foreground">
-              {locale === "ar"
-                ? "جدة ومكة المكرمة والطائف ليلًا من محطة الفضاء الدولية. الطائف إلى اليمين على الحافة الجبلية، ومكة في الوسط، والساحل إلى اليسار."
-                : "Jeddah, Makkah and Taif at night from the International Space Station. Taif is the light on the escarpment, Makkah the one in the middle, and the coast is away to the west."}
-            </figcaption>
-          </figure>
+          </RevealGroup>
         </div>
       </section>
 
+      {/*
+        The orbital photograph, full width rather than boxed: it is the only
+        image on the site that contains the whole journey, and a rounded
+        rectangle was the wrong frame for it. Its orientation note moved into
+        the band's supporting line — see the content file.
+      */}
+      {content.interlude ? (
+        <PhotoBand
+          locale={locale}
+          imageKey={content.interlude.imageKey}
+          align="center"
+          height="short"
+        >
+          <p className="text-h2 text-balance text-white">
+            {content.interlude.quote[locale]}
+          </p>
+          {content.interlude.support ? (
+            <p className="mt-5 text-pretty text-sm leading-relaxed text-white/80">
+              {content.interlude.support[locale]}
+            </p>
+          ) : null}
+          {whatsapp ? (
+            <a
+              href={whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-7 inline-flex h-12 items-center justify-center gap-2 rounded-lg bg-[#25D366] px-6 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
+            >
+              <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+              {ui.bookOnWhatsapp[locale]}
+            </a>
+          ) : null}
+        </PhotoBand>
+      ) : null}
+
       {/* Pickup and drop-off, with the Haram photograph beside them */}
-      <section className="section-y bg-sand" aria-labelledby="route-ends">
+      <section
+        className="dune-texture section-y bg-sand"
+        aria-labelledby="route-ends"
+      >
         <div className="site-container">
           <h2 id="route-ends" className="sr-only">
             {locale === "ar" ? "طرفا الرحلة" : "Both ends of the journey"}
@@ -403,7 +479,7 @@ export default async function TaifToMakkahPage({
               ))}
             </div>
 
-            <figure className="overflow-hidden rounded-3xl">
+            <Reveal as="figure" className="overflow-hidden rounded-3xl">
               <Image
                 src={haramPhoto.src}
                 alt={altText(haramPhoto, locale)}
@@ -419,7 +495,7 @@ export default async function TaifToMakkahPage({
                   ? "المسجد الحرام. وحركة السير في محيطه تتبع جدول الصلاة، وهي أقل أجزاء هذه الرحلة قابلية للتنبؤ."
                   : "The Great Mosque. Traffic in the streets around it follows the prayer timetable, and it is the least predictable part of this journey."}
               </figcaption>
-            </figure>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -432,7 +508,7 @@ export default async function TaifToMakkahPage({
           <h2 id="route-practical" className="text-h2 text-balance text-ink">
             {content.practical.heading[locale]}
           </h2>
-          <div className="mt-8 grid gap-x-10 gap-y-9 sm:grid-cols-2">
+          <RevealGroup className="mt-8 grid gap-x-10 gap-y-9 sm:grid-cols-2">
             {content.practical.items.map((item, index) => (
               <div
                 key={item.heading.en}
@@ -463,7 +539,9 @@ export default async function TaifToMakkahPage({
                 ))}
               </div>
             ))}
-          </div>
+          </RevealGroup>
+
+          <RoadDivider className="mt-14 px-0" />
 
           <div className="mt-14 flex flex-col gap-5 rounded-2xl border border-palm/20 bg-palm-soft/50 p-7 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-2xl">
@@ -508,7 +586,10 @@ export default async function TaifToMakkahPage({
       </section>
 
       {/* The numbers that are not ours */}
-      <section className="section-y bg-ink" aria-labelledby="route-helpline">
+      <section
+        className="dune-texture section-y bg-ink"
+        aria-labelledby="route-helpline"
+      >
         <div className="site-container">
           <span
             aria-hidden

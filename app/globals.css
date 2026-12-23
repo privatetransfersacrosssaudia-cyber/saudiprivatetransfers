@@ -347,23 +347,184 @@ body:has([data-full-enquiry-form]) [data-quote-band] {
   display: none;
 }
 
+
+/* ===========================================================================
+   Motion and texture
+   ===========================================================================
+   The brief this answers: the site read as a well-set document rather than as
+   a product. Everything was a flat fill, the photography sat in boxes instead
+   of ever becoming the page, and nothing on screen acknowledged the reader.
+
+   The organising idea is the one thing this business actually sells: a road.
+   A dashed centre line divides sections, a vehicle travels it, photographs go
+   full-bleed behind tinted glass, and content rises into place as you reach
+   it. Used together they give the pages a spine that no competitor's
+   template has.
+
+   ## Why this is CSS and not a JavaScript library
+
+   Every page here is prerendered and served from a Worker. A scroll library
+   would mean shipping JavaScript, hydrating it, and running a handler on
+   every frame of every scroll, on pages whose whole value is that they load
+   instantly on a phone on mobile data. Scroll-driven CSS animations do the
+   same work on the compositor, cost nothing to download, and cannot cause a
+   layout shift.
+
+   ## Why everything is gated behind @supports
+
+   `animation-timeline: view()` is a progressive enhancement. Where it is
+   unsupported the declarations inside the gate are never parsed at all, so
+   content is simply visible and static — the correct, readable page. Nothing
+   here is load-bearing: no fact, no link and no control lives inside an
+   animation.
+
+   ## Reduced motion
+
+   The global reduced-motion block above collapses durations, which is the
+   right answer for time-based animation and the wrong one for scroll-driven
+   animation, where duration is not what drives progress. So each class below
+   is also switched off explicitly at the end of this section.
+--------------------------------------------------------------------------- */
+
+/* --- 1. Reveal on scroll ------------------------------------------------- */
+
 /*
-  The travelling car on /riyadh-to-bahrain/.
+  Transform only — deliberately no fade from zero opacity.
 
-  That page's argument is a proportion: almost all of the journey is a Saudi
-  road and the stretch that makes it international is a sliver at the end.
-  The legs are already laid out to scale, so this just walks a marker along
-  them at a constant speed — the car spends as long on each leg as that leg
-  is wide, which is the same claim the numbers make, shown rather than said.
+  The obvious way to write this is `opacity: 0` at the start. It looks
+  better and it is a trap. A scroll-driven animation that begins at
+  `entry 0%` with `both` fill holds every element below the fold at its
+  start value until the reader scrolls to it, so anything that renders the
+  page without scrolling it sees a blank page: a print, a PDF, a social
+  preview grab, a search engine's screenshot, an answer engine's renderer.
+  This site is built to be read by those as much as by people, so the rule
+  here is that motion may move content but may never hide it. The text is
+  at full opacity from the first paint whatever happens to the animation.
+*/
+@keyframes rise-in {
+  from {
+    transform: translateY(1.25rem);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
 
-  `inset-inline-start` rather than `translateX` so the direction follows the
-  document: in Arabic the journey runs right to left with no extra rule. The
-  element is decorative and `aria-hidden`, so a browser that declines to
-  interpolate a logical inset simply parks it at the start and the page is
-  unharmed.
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: rise-in linear both;
+    animation-timeline: view();
+    /*
+      Start as the element's top edge comes into the viewport and finish
+      well before the middle, so the content has settled by the time a
+      reader's eye arrives at it. A reveal still moving while it is being
+      read is a reveal that is in the way.
+    */
+    animation-range: entry 0% cover 28%;
+  }
 
-  The reduced-motion block above already reduces this to a single static
-  frame; it is not repeated here.
+  /*
+    Children of a staggered group each start slightly later than the one
+    before. Six steps is the most any grid on this site needs; a seventh
+    child simply shares the sixth's timing rather than falling out of the
+    pattern.
+  */
+  .reveal-group > * {
+    animation: rise-in linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+
+  .reveal-group > *:nth-child(2) { animation-range: entry 0% cover 34%; }
+  .reveal-group > *:nth-child(3) { animation-range: entry 0% cover 38%; }
+  .reveal-group > *:nth-child(4) { animation-range: entry 0% cover 42%; }
+  .reveal-group > *:nth-child(5) { animation-range: entry 0% cover 46%; }
+  .reveal-group > *:nth-child(n + 6) { animation-range: entry 0% cover 50%; }
+}
+
+/* --- 2. The hero photograph, slowly closing in --------------------------- */
+
+@keyframes ken-burns {
+  from {
+    transform: scale(1.085);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/*
+  Time-based rather than scroll-driven, and deliberately slow enough that it
+  is felt rather than seen. It runs once and settles; a hero that never stops
+  moving is a hero that fights the headline on top of it.
+*/
+.ken-burns {
+  animation: ken-burns 2600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/*
+  Parallax on a full-bleed photograph: the image drifts upward more slowly
+  than the section scrolls past it. Scroll-driven, so it is exact at any
+  scroll position and costs nothing when the page is still.
+*/
+@keyframes drift-up {
+  from {
+    transform: translateY(4%) scale(1.09);
+  }
+  to {
+    transform: translateY(-4%) scale(1.09);
+  }
+}
+
+@supports (animation-timeline: view()) {
+  .drift {
+    animation: drift-up linear both;
+    animation-timeline: view();
+    animation-range: cover 0% cover 100%;
+  }
+}
+
+/* --- 3. The road ---------------------------------------------------------- */
+
+/*
+  A dashed centre line, seen from above. Used as a divider between sections
+  and as the track a vehicle travels. Drawn with a gradient rather than a
+  border so the dash length is in our hands and scales with the viewport.
+*/
+.road-line {
+  background-image: repeating-linear-gradient(
+    to right,
+    currentColor 0 1.25rem,
+    transparent 1.25rem 2.5rem
+  );
+  height: 2px;
+}
+
+/*
+  The dashes crawl, so a static divider reads as a road rather than as a
+  dotted rule. One dash period per cycle, which makes the loop seamless.
+*/
+@keyframes road-crawl {
+  from {
+    background-position-x: 0;
+  }
+  to {
+    background-position-x: 2.5rem;
+  }
+}
+
+.road-line-live {
+  animation: road-crawl 1600ms linear infinite;
+}
+
+/*
+  The vehicle, walking a track from one end to the other.
+
+  `inset-inline-start` rather than a transform so the direction follows the
+  document: in Arabic the journey runs right to left with no extra rule.
+  Both variants are decorative and sit behind `aria-hidden`, so a browser
+  that declines to interpolate a logical inset simply parks the marker at the
+  start and the page is unharmed.
 */
 @keyframes journey-run {
   from {
@@ -374,6 +535,130 @@ body:has([data-full-enquiry-form]) [data-quote-band] {
   }
 }
 
+/*
+  Looping, for a track that illustrates a proportion rather than progress.
+
+  This is what `/riyadh-to-bahrain/` uses. That page's argument is a ratio:
+  almost all of the journey is a Saudi road and the stretch that makes it
+  international is a sliver at the end. Its legs are laid out to scale, so
+  the car spends as long on each leg as that leg is wide — the same claim the
+  numbers make, shown rather than said. A loop suits it because there is no
+  progress to track; there is only a proportion to see.
+*/
 .journey-car {
   animation: journey-run 14s linear infinite;
+}
+
+/*
+  The vehicle on an elevation profile, climbing and then resting.
+
+  `offset-distance` reaches 100% at two thirds of the cycle and holds, so the
+  loop reads as a journey followed by a pause rather than as something
+  spinning. See components/motion/climb-profile.tsx for why this one is on a
+  timer when the rest of the site's motion is scroll-driven.
+*/
+@keyframes climb-run {
+  0% {
+    offset-distance: 0%;
+  }
+  66% {
+    offset-distance: 100%;
+  }
+  100% {
+    offset-distance: 100%;
+  }
+}
+
+.climb-car {
+  animation: climb-run 11s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+}
+
+/* --- 4. Texture ----------------------------------------------------------- */
+
+/*
+  Contour lines, for sand-coloured sections that would otherwise be a large
+  flat fill. Two offset repeating gradients at a shallow angle read as dunes
+  seen from altitude at the opacity used here; at any higher opacity they
+  read as a pattern and start competing with the type, which is why the
+  values are this low.
+*/
+.dune-texture {
+  position: relative;
+  isolation: isolate;
+}
+
+.dune-texture::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    repeating-linear-gradient(
+      -24deg,
+      var(--brass) 0 1px,
+      transparent 1px 44px
+    ),
+    repeating-linear-gradient(
+      -24deg,
+      var(--palm) 0 1px,
+      transparent 1px 112px
+    );
+  opacity: 0.055;
+}
+
+/* --- 5. Lift -------------------------------------------------------------- */
+
+/*
+  Cards that respond to a pointer. Scoped to `hover: hover` so a touch device
+  never gets stuck showing a hovered card after a tap, and the shadow is
+  tinted with the brand ink rather than neutral black, which on a warm sand
+  background is the difference between depth and grime.
+*/
+@media (hover: hover) {
+  .lift {
+    transition:
+      transform 260ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .lift:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 34px -12px color-mix(in oklab, var(--ink) 28%, transparent);
+  }
+}
+
+/* --- 6. Reduced motion ---------------------------------------------------- */
+
+/*
+  Explicit, because the global block at the top of this file collapses
+  animation *durations*, and a scroll-driven animation does not take its
+  progress from its duration. Without these rules a reader who has asked for
+  less motion would still get a car driving across the screen.
+*/
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-group > *,
+  .ken-burns,
+  .drift,
+  .road-line-live,
+  .journey-car {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /*
+    Separately, and without `transform: none`. A motion-path offset is
+    applied through the same transform channel, so zeroing the transform
+    here would not park the vehicle at the start of the road — it would drop
+    it at the SVG's origin, outside the chart.
+  */
+  .climb-car {
+    animation: none !important;
+  }
+
+  .lift:hover {
+    transform: none;
+  }
 }

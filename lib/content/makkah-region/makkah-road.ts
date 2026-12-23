@@ -154,6 +154,72 @@ export const taifToMakkah: RoutePageContent = {
     driveHours: 1.5,
   },
 
+  /*
+    The same three published heights as the sibling page, read the other way
+    round, because downhill they are a different fact. Uphill the number that
+    matters is 2,177 — can the vehicle do it. Downhill the number that matters
+    is 1,900, the drop, which is what a brake fade warning is actually about.
+    The sources are listed on the sibling page; nothing new is claimed here.
+  */
+  elevation: {
+    heading: {
+      en: "Up to the pass, then nineteen hundred metres down",
+      ar: "صعود إلى الممر، ثم هبوط تسعمئة وألف متر",
+    },
+    lead: {
+      en: "Drawn from the published elevations. The first stretch out of Taif goes up, not down — the pass is above the city — and the nineteen hundred metres of descent all come after it. Net, Makkah is about 1,500 m below Taif.",
+      ar: "مرسوم من الارتفاعات المنشورة. فالمرحلة الأولى بعد الخروج من الطائف صعود لا نزول — إذ الممر أعلى من المدينة — وتسعمئة وألف متر من الهبوط تأتي كلها بعده. وصافي الفرق أن مكة أخفض من الطائف بنحو 1,500 متر.",
+    },
+    points: [
+      {
+        name: { en: "Taif", ar: "الطائف" },
+        metres: 1800,
+        note: {
+          en: "You start high and you still climb for the first stretch. Many visitors assume the descent begins at the city limit; it does not.",
+          ar: "تبدأ من ارتفاع، ومع ذلك تواصل الصعود في المرحلة الأولى. ويظن كثير من الزوار أن الهبوط يبدأ من حدود المدينة، وليس كذلك.",
+        },
+      },
+      {
+        name: { en: "Al Hada pass", ar: "ممر الهدا" },
+        metres: 2177,
+        note: {
+          en: "The top. From here the road gives back nineteen hundred metres, and the hard part of the drive begins rather than ends.",
+          ar: "القمة. ومن هنا يردّ الطريق تسعمئة وألفًا من الأمتار، ويبدأ الجزء الصعب من الرحلة لا ينتهي.",
+        },
+      },
+      {
+        name: { en: "Makkah", ar: "مكة المكرمة" },
+        metres: 277,
+        note: {
+          en: "The valley floor, and about ten degrees warmer than where you got in.",
+          ar: "قاع الوادي، وأدفأ بنحو عشر درجات من المكان الذي ركبت فيه.",
+        },
+      },
+    ],
+    footnote: {
+      en: "Heights are published figures: Taif about 1,800 m, the Al Hada peak about 2,177 m, Makkah about 277 m. The horizontal axis is the order of the journey, not its distances — no published per-section distances exist for this road, and spacing them by eye would make the chart look more precise than it is.",
+      ar: "الارتفاعات أرقام منشورة: الطائف نحو 1,800 متر، وقمة الهدا نحو 2,177 مترًا، ومكة نحو 277 مترًا. والمحور الأفقي ترتيب الرحلة لا مسافاتها — إذ لا توجد مسافات منشورة لأقسام هذا الطريق، وتوزيعها بالتقدير يجعل الرسم أدق مظهرًا مما هو حقيقة.",
+    },
+  },
+
+  /*
+    Downhill, the photograph that belongs here is the one taken from above —
+    the plain the descent is heading for, seen before you are in it. The ISS
+    night frame shows Jeddah, Makkah and Taif in one image, which is the
+    whole geography of this page in a single picture.
+  */
+  interlude: {
+    imageKey: "makkah-region-night",
+    quote: {
+      en: "From up here the plain is a smudge of light. An hour and a half later you are in it.",
+      ar: "من هنا في الأعلى يبدو السهل لطخة من الضوء. وبعد ساعة ونصف تكون بداخله.",
+    },
+    support: {
+      en: "Jeddah, Makkah and Taif at night from the International Space Station. Taif is the light on the escarpment, Makkah the one in the middle, and the coast is away to the west.",
+      ar: "جدة ومكة المكرمة والطائف ليلًا من محطة الفضاء الدولية. الطائف هي الضوء على الحافة الجبلية، ومكة في الوسط، والساحل بعيدًا إلى الغرب.",
+    },
+  },
+
   climate: {
     heading: { en: "Dress for where you are going", ar: "البس لما أنت ذاهب إليه" },
     lead: {
