@@ -429,3 +429,22 @@ the nine regional airport pages and all four return legs.
 /en/taif-to-makkah/
 /ar/taif-to-makkah/
 ```
+
+## 2026-12-31 — 12 URLs
+
+`www.bing.com` → 200 · `api.indexnow.org` → 200
+
+```
+/en/jeddah-to-taif/
+/ar/jeddah-to-taif/
+/en/taif/
+/ar/taif/
+/en/jeddah/
+/ar/jeddah/
+/en/makkah-to-taif/
+/ar/makkah-to-taif/
+/en/taif-to-makkah/
+/ar/taif-to-makkah/
+/en/city-to-city-transfers/
+/ar/city-to-city-transfers/
+```
