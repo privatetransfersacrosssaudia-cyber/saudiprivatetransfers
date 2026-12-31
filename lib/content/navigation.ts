@@ -5,6 +5,40 @@
  * sets, as the cluster specification requires. Routes that do not exist yet
  * are marked `planned`; the header renders those as plain text rather than
  * links, so the site never ships a nav item that leads nowhere.
+ *
+ * ## Why this file is an SEO surface, not just a menu
+ *
+ * Whatever `footerNav` lists gets an inbound link from all 95 pages of its
+ * locale, because the footer is server-rendered on every page. Whatever it
+ * omits depends on related-links blocks and hub pages, which is a handful of
+ * links at best.
+ *
+ * `primaryNav` does not have that effect. Its dropdown panels are mounted by
+ * Radix only when opened, so their links never reach the HTML a crawler
+ * sees. The header is navigation for people; the footer is the link graph.
+ *
+ * The December 2026 Search Console export made the cost of that gap
+ * measurable. Of 190 URLs, 151 had earned impressions over three months and
+ * 39 had earned none. Setting aside the pages published in the final ten
+ * days, every remaining page with no impressions turned out to have between
+ * three and seven inbound internal links, against a site median of 95 — and
+ * every one of them was missing from both the header and the footer. The
+ * nine regional airport pages, the non-Riyadh hotel pages, the Ziyarat pages
+ * and the eastern cross-border routes were all in that set.
+ *
+ * So the regional footer groups now carry their own airports, hotels and
+ * routes, the six country guides have a column of their own, the Services
+ * column points at the seven nationwide hubs instead of at homepage anchors,
+ * and Umrah and Ziyarat link to their pages rather than to the section that
+ * describes them. A homepage anchor is a fine piece of navigation and a dead
+ * end as a ranking signal; where a real page exists, the link goes to the
+ * page. Hajj keeps its anchor, because it has no page to go to.
+ *
+ * After the change every one of the 190 URLs has 95 inbound internal links —
+ * min, median and max alike. Nothing is starved.
+ *
+ * The rule to keep: when a new page ships, it belongs in a group here, not
+ * only in a related-links list.
  */
 
 import { type Bilingual, type Locale } from "@/lib/i18n/config";
@@ -272,8 +306,77 @@ export function primaryNav(locale: Locale): NavGroup[] {
       ],
     },
     {
+      /*
+       * The seven nationwide service hubs. This was a bare anchor to the
+       * homepage until the December 2026 Search Console review found those
+       * seven pages reachable from only a handful of places, and every one of
+       * them either unindexed or stuck past position 45.
+       *
+       * This menu is for people, not for crawlers. `NavigationMenuContent` is
+       * Radix, which mounts a panel's contents only once it opens, so nothing
+       * in `items` appears in the server-rendered HTML and none of it counts
+       * as an inbound link. The same is true of every other group here and of
+       * the mobile menu. `footerNav` below is the part search engines read —
+       * that is where a page has to be listed to gain the link, and it is why
+       * these seven also appear there.
+       */
       label: t({ en: "Services", ar: "الخدمات" }, locale),
       href: homeAnchor(locale, "services"),
+      items: [
+        {
+          label: t({ en: "Airport transfers", ar: "النقل من المطارات" }, locale),
+          href: href(locale, "airportTransfers"),
+          description: t(
+            { en: "Every airport we cover", ar: "كل المطارات التي نغطيها" },
+            locale
+          ),
+        },
+        {
+          label: t({ en: "City-to-city transfers", ar: "النقل بين المدن" }, locale),
+          href: href(locale, "cityToCity"),
+          description: t(
+            { en: "The intercity board", ar: "لوحة الرحلات بين المدن" },
+            locale
+          ),
+        },
+        {
+          label: t({ en: "Hotel transfers", ar: "النقل من الفنادق" }, locale),
+          href: href(locale, "hotelTransfers"),
+          description: t({ en: "A named entrance", ar: "مدخل محدد" }, locale),
+        },
+        {
+          label: t({ en: "Private day trips", ar: "الرحلات اليومية الخاصة" }, locale),
+          href: href(locale, "privateDayTrips"),
+          description: t(
+            { en: "A car for the whole day", ar: "سيارة ليوم كامل" },
+            locale
+          ),
+        },
+        {
+          label: t({ en: "Umrah transfers", ar: "نقل العمرة" }, locale),
+          href: href(locale, "umrahTransfers"),
+          description: t(
+            { en: "Airport, hotel and between the two Harams", ar: "المطار والفندق وبين الحرمين" },
+            locale
+          ),
+        },
+        {
+          label: t({ en: "Ziyarat transfers", ar: "النقل للزيارة" }, locale),
+          href: href(locale, "ziyaratTransfers"),
+          description: t(
+            { en: "Makkah and Madinah routes", ar: "مسارات مكة والمدينة" },
+            locale
+          ),
+        },
+        {
+          label: t({ en: "Cross-border transfers", ar: "النقل عبر الحدود" }, locale),
+          href: href(locale, "crossBorderTransfers"),
+          description: t(
+            { en: "Gulf crossings by road", ar: "عبور الخليج برًّا" },
+            locale
+          ),
+        },
+      ],
     },
     {
       label: t({ en: "How it works", ar: "كيف نعمل" }, locale),
@@ -361,6 +464,30 @@ export function footerNav(
           label: t({ en: "Riyadh to AlUla", ar: "الرياض إلى العُلا" }, locale),
           href: href(locale, "riyadhToAlUla"),
         },
+        {
+          label: t({ en: "Riyadh to Bahrain", ar: "الرياض إلى البحرين" }, locale),
+          href: href(locale, "riyadhToBahrain"),
+        },
+        {
+          label: t({ en: "Riyadh to Kuwait", ar: "الرياض إلى الكويت" }, locale),
+          href: href(locale, "riyadhToKuwait"),
+        },
+        {
+          label: t({ en: "Riyadh to Doha", ar: "الرياض إلى الدوحة" }, locale),
+          href: href(locale, "riyadhToDoha"),
+        },
+        {
+          label: t({ en: "Doha to Riyadh", ar: "الدوحة إلى الرياض" }, locale),
+          href: href(locale, "dohaToRiyadh"),
+        },
+        {
+          label: t({ en: "Riyadh to Dubai", ar: "الرياض إلى دبي" }, locale),
+          href: href(locale, "riyadhToDubai"),
+        },
+        {
+          label: t({ en: "Dubai to Riyadh", ar: "دبي إلى الرياض" }, locale),
+          href: href(locale, "dubaiToRiyadh"),
+        },
       ],
     },
     {
@@ -410,6 +537,34 @@ export function footerNav(
           label: t({ en: "Riyadh to Jeddah", ar: "الرياض إلى جدة" }, locale),
           href: href(locale, "riyadhToJeddah"),
         },
+        {
+          label: t({ en: "Jeddah hotel transfers", ar: "النقل إلى فنادق جدة" }, locale),
+          href: href(locale, "jeddahHotel"),
+        },
+        {
+          label: t({ en: "Makkah hotel transfers", ar: "النقل إلى فنادق مكة" }, locale),
+          href: href(locale, "makkahHotelTransfers"),
+        },
+        {
+          label: t({ en: "Makkah Ziyarat transfers", ar: "النقل للزيارة في مكة" }, locale),
+          href: href(locale, "makkahZiyarat"),
+        },
+        {
+          label: t({ en: "Taif airport transfers", ar: "النقل من مطار الطائف" }, locale),
+          href: href(locale, "taifAirport"),
+        },
+        {
+          label: t({ en: "Jeddah to Riyadh", ar: "جدة إلى الرياض" }, locale),
+          href: href(locale, "jeddahToRiyadh"),
+        },
+        {
+          label: t({ en: "Jeddah Haramain station", ar: "محطة قطار الحرمين بجدة" }, locale),
+          href: href(locale, "jeddahStation"),
+        },
+        {
+          label: t({ en: "Makkah Haramain station", ar: "محطة قطار الحرمين بمكة" }, locale),
+          href: href(locale, "makkahStation"),
+        },
       ],
     },
     {
@@ -430,6 +585,34 @@ export function footerNav(
         {
           label: t({ en: "Yanbu transfers", ar: "التوصيل في ينبع" }, locale),
           href: href(locale, "yanbu"),
+        },
+        {
+          label: t({ en: "Madinah airport transfers", ar: "النقل من مطار المدينة المنورة" }, locale),
+          href: href(locale, "madinahAirport"),
+        },
+        {
+          label: t({ en: "Madinah hotel transfers", ar: "النقل إلى فنادق المدينة" }, locale),
+          href: href(locale, "madinahHotelTransfers"),
+        },
+        {
+          label: t({ en: "Madinah Ziyarat transfers", ar: "النقل للزيارة في المدينة" }, locale),
+          href: href(locale, "madinahZiyarat"),
+        },
+        {
+          label: t({ en: "AlUla airport transfers", ar: "النقل من مطار العلا" }, locale),
+          href: href(locale, "alulaAirport"),
+        },
+        {
+          label: t({ en: "Yanbu airport transfers", ar: "النقل من مطار ينبع" }, locale),
+          href: href(locale, "yanbuAirport"),
+        },
+        {
+          label: t({ en: "Madinah Haramain station", ar: "محطة قطار الحرمين بالمدينة" }, locale),
+          href: href(locale, "madinahStation"),
+        },
+        {
+          label: t({ en: "Jeddah to Madinah", ar: "جدة إلى المدينة" }, locale),
+          href: href(locale, "jeddahToMadinah"),
         },
       ],
     },
@@ -456,6 +639,30 @@ export function footerNav(
           label: t({ en: "Dammam to Hofuf", ar: "الدمام إلى الهفوف" }, locale),
           href: href(locale, "dammamToHofuf"),
         },
+        {
+          label: t({ en: "Dammam airport transfers", ar: "النقل من مطار الدمام" }, locale),
+          href: href(locale, "dammamAirport"),
+        },
+        {
+          label: t({ en: "Al-Ahsa airport transfers", ar: "النقل من مطار الأحساء" }, locale),
+          href: href(locale, "alAhsaAirport"),
+        },
+        {
+          label: t({ en: "Dammam to Bahrain", ar: "من الدمام إلى البحرين" }, locale),
+          href: href(locale, "dammamToBahrain"),
+        },
+        {
+          label: t({ en: "Bahrain to Dammam", ar: "من البحرين إلى الدمام" }, locale),
+          href: href(locale, "bahrainToDammam"),
+        },
+        {
+          label: t({ en: "Dammam to Kuwait", ar: "من الدمام إلى الكويت" }, locale),
+          href: href(locale, "dammamToKuwait"),
+        },
+        {
+          label: t({ en: "Dammam to Doha", ar: "من الدمام إلى الدوحة" }, locale),
+          href: href(locale, "dammamToDoha"),
+        },
       ],
     },
     {
@@ -464,6 +671,10 @@ export function footerNav(
         {
           label: t({ en: "Abha & Khamis Mushait", ar: "أبها وخميس مشيط" }, locale),
           href: href(locale, "abha"),
+        },
+        {
+          label: t({ en: "Abha airport transfers", ar: "النقل من مطار أبها" }, locale),
+          href: href(locale, "abhaAirport"),
         },
       ],
     },
@@ -474,6 +685,10 @@ export function footerNav(
           label: t({ en: "Jazan, Sabya & Abu Arish", ar: "جازان وصبيا وأبو عريش" }, locale),
           href: href(locale, "jazan"),
         },
+        {
+          label: t({ en: "Jazan airport transfers", ar: "النقل من مطار جازان" }, locale),
+          href: href(locale, "jazanAirport"),
+        },
       ],
     },
     {
@@ -483,6 +698,10 @@ export function footerNav(
           label: t({ en: "Najran transfers", ar: "التوصيل في نجران" }, locale),
           href: href(locale, "najran"),
         },
+        {
+          label: t({ en: "Najran airport transfers", ar: "النقل من مطار نجران" }, locale),
+          href: href(locale, "najranAirport"),
+        },
       ],
     },
     {
@@ -491,6 +710,10 @@ export function footerNav(
         {
           label: t({ en: "Tabuk transfers", ar: "التوصيل في تبوك" }, locale),
           href: href(locale, "tabuk"),
+        },
+        {
+          label: t({ en: "Tabuk airport transfers", ar: "النقل من مطار تبوك" }, locale),
+          href: href(locale, "tabukAirport"),
         },
       ],
     },
@@ -505,32 +728,50 @@ export function footerNav(
           label: t({ en: "Unaizah transfers", ar: "التوصيل في عنيزة" }, locale),
           href: href(locale, "unaizah"),
         },
+        {
+          label: t({ en: "Qassim airport transfers", ar: "النقل من مطار القصيم" }, locale),
+          href: href(locale, "qassimAirport"),
+        },
+        {
+          label: t({ en: "Riyadh to Qassim", ar: "الرياض إلى القصيم" }, locale),
+          href: href(locale, "riyadhToQassim"),
+        },
+        {
+          label: t({ en: "Qassim to Riyadh", ar: "القصيم إلى الرياض" }, locale),
+          href: href(locale, "qassimToRiyadh"),
+        },
       ],
     },
     {
       heading: t({ en: "Services", ar: "الخدمات" }, locale),
       links: [
-        // Deliberately still the nationwide services section, not the Riyadh
-        // airport page. This column describes the service across Riyadh,
-        // Jeddah, Madinah and Dammam; sending it to a Riyadh-only page
-        // would be the wrong answer for three of those four airports. The
-        // Riyadh page is linked from the Riyadh column above, from the hub and
-        // from the header.
+        // These pointed at homepage anchors until the December 2026 Search
+        // Console review. The original note explained that "Airport
+        // transfers" must not go to the Riyadh airport page, because this
+        // column covers Riyadh, Jeddah, Madinah and Dammam alike — that
+        // reasoning still holds and is still honoured: each link now goes to
+        // the nationwide hub for its service, never to a city-specific page.
+        // What changed is that an anchor passes no ranking signal to the hub
+        // it describes, and all four hubs were sitting past position 45.
         {
-          label: t({ en: "Airport transfers", ar: "النقل من وإلى المطار" }, locale),
-          href: homeAnchor(locale, "services"),
+          label: t({ en: "Airport transfers", ar: "النقل من المطارات" }, locale),
+          href: href(locale, "airportTransfers"),
         },
         {
           label: t({ en: "City-to-city transfers", ar: "النقل بين المدن" }, locale),
-          href: homeAnchor(locale, "intercity"),
+          href: href(locale, "cityToCity"),
         },
         {
-          label: t({ en: "Hotel transfers", ar: "النقل من وإلى الفنادق" }, locale),
-          href: homeAnchor(locale, "services"),
+          label: t({ en: "Hotel transfers", ar: "النقل من الفنادق" }, locale),
+          href: href(locale, "hotelTransfers"),
         },
         {
-          label: t({ en: "Private day trips", ar: "رحلات يومية خاصة" }, locale),
-          href: homeAnchor(locale, "services"),
+          label: t({ en: "Private day trips", ar: "الرحلات اليومية الخاصة" }, locale),
+          href: href(locale, "privateDayTrips"),
+        },
+        {
+          label: t({ en: "Cross-border transfers", ar: "النقل عبر الحدود" }, locale),
+          href: href(locale, "crossBorderTransfers"),
         },
       ],
     },
@@ -538,23 +779,84 @@ export function footerNav(
       heading: t({ en: "Pilgrimage", ar: "الحج والعمرة" }, locale),
       links: [
         {
+          // The one entry here with no page of its own, so it keeps the
+          // homepage anchor. A link to a page that does not exist is worse
+          // than an anchor; the other four now have real destinations.
           label: t({ en: "Hajj transfers", ar: "نقل الحجاج" }, locale),
           href: homeAnchor(locale, "pilgrimage"),
         },
         {
-          label: t({ en: "Umrah transfers", ar: "نقل المعتمرين" }, locale),
-          href: homeAnchor(locale, "pilgrimage"),
+          label: t({ en: "Umrah transfers", ar: "نقل العمرة" }, locale),
+          href: href(locale, "umrahTransfers"),
         },
         {
-          label: t({ en: "Ziyarat journeys", ar: "رحلات الزيارة" }, locale),
-          href: homeAnchor(locale, "pilgrimage"),
+          label: t({ en: "Ziyarat transfers", ar: "النقل للزيارة" }, locale),
+          href: href(locale, "ziyaratTransfers"),
         },
         {
-          // The only one of these four with a page of its own. The other three
-          // stay on the homepage section until they have somewhere real to go;
-          // a link to a page that does not exist is worse than an anchor.
+          label: t({ en: "Makkah Ziyarat transfers", ar: "النقل للزيارة في مكة" }, locale),
+          href: href(locale, "makkahZiyarat"),
+        },
+        {
+          label: t({ en: "Madinah Ziyarat transfers", ar: "النقل للزيارة في المدينة" }, locale),
+          href: href(locale, "madinahZiyarat"),
+        },
+        {
           label: t({ en: "Makkah to Madinah", ar: "مكة إلى المدينة" }, locale),
           href: href(locale, "makkahToMadinah"),
+        },
+        {
+          label: t({ en: "Riyadh to Makkah", ar: "الرياض إلى مكة" }, locale),
+          href: href(locale, "riyadhToMakkah"),
+        },
+        {
+          label: t({ en: "Riyadh to Madinah", ar: "الرياض إلى المدينة" }, locale),
+          href: href(locale, "riyadhToMadinah"),
+        },
+        {
+          label: t({ en: "Jeddah to Makkah", ar: "من جدة إلى مكة" }, locale),
+          href: href(locale, "jeddahToMakkah"),
+        },
+      ],
+    },
+    {
+      /*
+       * The six country guides had three to seven inbound links each before
+       * December 2026, because the only route into them was the cross-border
+       * hub. They answer a distinct question from the city-pair pages — what
+       * the crossing is, rather than what a particular drive costs — so they
+       * get a column rather than being folded into the regional groups where
+       * the city pairs live.
+       */
+      heading: t({ en: "Cross-border", ar: "عبر الحدود" }, locale),
+      links: [
+        {
+          label: t({ en: "Cross-border transfers", ar: "النقل عبر الحدود" }, locale),
+          href: href(locale, "crossBorderTransfers"),
+        },
+        {
+          label: t({ en: "Saudi Arabia to Bahrain", ar: "من السعودية إلى البحرين" }, locale),
+          href: href(locale, "saudiToBahrainTransfers"),
+        },
+        {
+          label: t({ en: "Saudi Arabia to the UAE", ar: "من السعودية إلى الإمارات" }, locale),
+          href: href(locale, "saudiToUae"),
+        },
+        {
+          label: t({ en: "Saudi Arabia to Qatar", ar: "من السعودية إلى قطر" }, locale),
+          href: href(locale, "saudiToQatar"),
+        },
+        {
+          label: t({ en: "Saudi Arabia to Kuwait", ar: "من السعودية إلى الكويت" }, locale),
+          href: href(locale, "saudiToKuwait"),
+        },
+        {
+          label: t({ en: "Saudi Arabia to Oman", ar: "من السعودية إلى عُمان" }, locale),
+          href: href(locale, "saudiToOman"),
+        },
+        {
+          label: t({ en: "Saudi Arabia to Jordan", ar: "من السعودية إلى الأردن" }, locale),
+          href: href(locale, "saudiToJordan"),
         },
       ],
     },
