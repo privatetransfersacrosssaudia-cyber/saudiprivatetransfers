@@ -484,3 +484,20 @@ the nine regional airport pages and all four return legs.
 /en/city-to-city-transfers/
 /ar/city-to-city-transfers/
 ```
+
+## 2026-12-31 — 10 URLs
+
+`www.bing.com` → 200 · `api.indexnow.org` → 200
+
+```
+/en/dammam-to-hofuf/
+/ar/dammam-to-hofuf/
+/en/dammam/
+/ar/dammam/
+/en/al-ahsa/
+/ar/al-ahsa/
+/en/riyadh-to-hofuf/
+/ar/riyadh-to-hofuf/
+/en/city-to-city-transfers/
+/ar/city-to-city-transfers/
+```
