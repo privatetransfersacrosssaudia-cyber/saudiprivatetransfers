@@ -15,6 +15,7 @@ import { RegionAddressPanel } from "@/components/eastern/region-address";
 import { FarePanel } from "@/components/fares/fare-panel";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { HeroQuote } from "@/components/layout/hero-quote";
+import { HeroSentinel } from "@/components/layout/site-header";
 import { PhotoBand } from "@/components/layout/photo-band";
 import { RoadDivider } from "@/components/layout/road-divider";
 import { Reveal, RevealGroup } from "@/components/motion/reveal";
@@ -84,12 +85,18 @@ const helplineCopy = {
  * and before the price, because the price means nothing until the reader has
  * decided which of the three places they are going to.
  *
- * The hero is a fifth distinct treatment on this site: a full-bleed
- * photograph with the copy in a raised card overlapping its lower edge. The
- * four escarpment pages between them use a top-to-bottom wash, a dark block
- * with a banner, a directional scrim and a light split; an overlap is none of
- * those, and it suits an architectural photograph that deserves to be seen
- * whole rather than used as a texture behind text.
+ * The hero puts the copy over the photograph. It first shipped as an overlap
+ * — a full-bleed picture with a raised sand card crossing its lower edge — on
+ * the argument that an architectural subject deserves to be seen whole. The
+ * owner asked for the picture behind the words instead, on this page and on
+ * /dammam-to-hofuf/, and the overlap did have a real cost: the card hid the
+ * lower third of the fort, so the photograph was neither a clean image nor a
+ * background.
+ *
+ * The scrim is side-weighted rather than a flat wash, and deliberately
+ * lighter than the near-opaque treatments on the cross-border pages, so Qasr
+ * Ibrahim still reads as a building. It mirrors for Arabic: the dense end
+ * follows the text, not the viewport.
  *
  * There is no elevation profile and no climate band. The road is flat and
  * both ends are hot; reaching for either component here would be reuse for
@@ -132,72 +139,77 @@ export default async function RiyadhToHofufPage({
       />
 
       {/*
-        The hero: a photograph seen whole, with the copy in a card that
-        overlaps its lower edge. On phones the overlap collapses and the card
-        simply follows the image, so nothing is cropped or stacked over type.
+        The hero: the photograph is the ground, pulled up under the header,
+        with a side-weighted scrim dense behind the copy and thin over the
+        open half of the frame, plus a short bottom fade for the quote card.
       */}
-      <section className="bg-sand" aria-labelledby="route-title">
-        <div className="site-container pt-6">
-          <Breadcrumbs locale={locale} crumbs={crumbs(locale)} />
+      <section
+        className="relative isolate -mt-16 overflow-hidden bg-ink md:-mt-18"
+        aria-labelledby="route-title"
+      >
+        <HeroSentinel />
+
+        <Image
+          src={photo.src}
+          alt={altText(photo, locale)}
+          fill
+          priority
+          sizes="100vw"
+          placeholder="blur"
+          blurDataURL={photo.blurDataURL}
+          className="ken-burns -z-20 object-cover object-center"
+        />
+        <div
+          aria-hidden
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/94 via-ink/78 to-ink/40 rtl:bg-gradient-to-l"
+        />
+        <div
+          aria-hidden
+          className="absolute inset-x-0 bottom-0 -z-10 h-56 bg-gradient-to-t from-ink to-transparent"
+        />
+
+        <div className="site-container pt-24 md:pt-28">
+          <Breadcrumbs locale={locale} crumbs={crumbs(locale)} tone="invert" />
         </div>
 
-        <div className="relative mt-6">
-          <div className="relative h-[16rem] w-full overflow-hidden sm:h-[22rem] lg:h-[30rem]">
-            <Image
-              src={photo.src}
-              alt={altText(photo, locale)}
-              fill
-              priority
-              sizes="100vw"
-              placeholder="blur"
-              blurDataURL={photo.blurDataURL}
-              className="ken-burns object-cover"
-            />
-            <div
-              aria-hidden
-              className="absolute inset-0 bg-gradient-to-t from-ink/55 to-transparent"
-            />
-          </div>
+        <div className="site-container pt-8 pb-12 lg:pb-16">
+          <div className="max-w-3xl">
+            <p className="text-eyebrow text-brass">
+              {content.hero.eyebrow[locale]}
+            </p>
+            <h1
+              id="route-title"
+              className="text-display mt-5 text-balance text-white"
+            >
+              {content.hero.h1[locale]}
+            </h1>
+            <p className="text-lead mt-6 text-pretty text-white/80">
+              {content.hero.lead[locale]}
+            </p>
 
-          <div className="site-container">
-            <div className="dune-texture relative -mt-12 rounded-3xl bg-sand-deep p-7 shadow-xl ring-1 ring-ink/10 lg:-mt-24 lg:p-12">
-              <p className="text-eyebrow text-palm-deep">
-                {content.hero.eyebrow[locale]}
-              </p>
-              <h1
-                id="route-title"
-                className="text-display mt-4 max-w-3xl text-balance text-ink"
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <Link
+                href={href(locale, "getQuote")}
+                className="group inline-flex h-12 items-center gap-2 rounded-lg bg-brass px-6 text-sm font-semibold text-ink transition-colors hover:bg-brass-deep"
               >
-                {content.hero.h1[locale]}
-              </h1>
-              <p className="text-lead mt-6 max-w-3xl text-pretty text-muted-foreground">
-                {content.hero.lead[locale]}
-              </p>
+                {content.cta.button[locale]}
+                <ArrowRightIcon
+                  aria-hidden
+                  className="size-4 transition-transform group-hover:translate-x-0.5 rtl:-scale-x-100"
+                />
+              </Link>
 
-              <div className="mt-9 flex flex-wrap items-center gap-3">
-                <Link
-                  href={href(locale, "getQuote")}
-                  className="group inline-flex h-12 items-center gap-2 rounded-lg bg-palm px-6 text-sm font-semibold text-white transition-colors hover:bg-palm-deep"
+              {whatsapp ? (
+                <a
+                  href={whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-12 items-center gap-2 rounded-lg bg-[#25D366] px-6 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
                 >
-                  {content.cta.button[locale]}
-                  <ArrowRightIcon
-                    aria-hidden
-                    className="size-4 transition-transform group-hover:translate-x-0.5 rtl:-scale-x-100"
-                  />
-                </Link>
-
-                {whatsapp ? (
-                  <a
-                    href={whatsapp}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex h-12 items-center gap-2 rounded-lg bg-[#25D366] px-6 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
-                  >
-                    <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
-                    {ui.bookOnWhatsapp[locale]}
-                  </a>
-                ) : null}
-              </div>
+                  <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+                  {ui.bookOnWhatsapp[locale]}
+                </a>
+              ) : null}
             </div>
           </div>
         </div>

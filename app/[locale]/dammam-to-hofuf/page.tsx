@@ -15,6 +15,7 @@ import { DayReturnShape } from "@/components/eastern/day-return";
 import { FarePanel } from "@/components/fares/fare-panel";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { HeroQuote } from "@/components/layout/hero-quote";
+import { HeroSentinel } from "@/components/layout/site-header";
 import { PhotoBand } from "@/components/layout/photo-band";
 import { RoadDivider } from "@/components/layout/road-divider";
 import { Reveal, RevealGroup } from "@/components/motion/reveal";
@@ -88,12 +89,19 @@ const helplineCopy = {
  * /riyadh-to-hofuf/ puts its naming panel there: on this route the price of
  * one leg is not what the reader is buying.
  *
- * The hero is the plainest on the site and deliberately so. Four of the last
- * five route pages opened on a photographic device of some kind — a wash, a
- * scrim, a split, an overlap — and the sixth in a row would be a mannerism.
- * This journey is ordinary, regional and useful, and a quiet sand hero with
- * the photograph as a wide band beneath the copy suits it better than
- * another flourish.
+ * The hero carries the photograph as its ground. It first shipped as a quiet
+ * sand hero with the picture as a separate full-width band underneath, on the
+ * argument that a sixth photographic hero in a row would be a mannerism. The
+ * owner read that band as a slab of image spanning the page rather than as
+ * restraint, which is fair: a band with nothing over it has no job to do but
+ * take up width. So the picture moved behind the copy, where it frames the
+ * words instead of competing with them.
+ *
+ * The scrim is lighter than the dark-hero pages elsewhere on the site, which
+ * run close to opaque and keep the photograph as texture. Here it is a
+ * side-weighted gradient, heavy where the text sits and thin on the open
+ * side, so the street itself is still legible. It is mirrored for Arabic:
+ * the dense end has to follow the text, not the viewport.
  *
  * No elevation profile, no climate band, no naming panel: the first two have
  * nothing to describe on a flat 160 km inside one province, and the third
@@ -135,67 +143,81 @@ export default async function DammamToHofufPage({
       />
 
       {/*
-        A quiet hero. Copy first on a sand ground, then the photograph as a
-        wide band under it — no overlay, no scrim, nothing laid over the
-        picture. The restraint is the point after five pages of devices.
+        The photograph is the ground the copy sits on, pulled up under the
+        header. Two scrims: a side-weighted one that is dense behind the words
+        and thin over the open half of the frame, and a short bottom fade so
+        the quote card has something to sit against.
       */}
-      <section className="dune-texture bg-sand" aria-labelledby="route-title">
-        <div className="site-container pt-6">
-          <Breadcrumbs locale={locale} crumbs={crumbs(locale)} />
+      <section
+        className="relative isolate -mt-16 overflow-hidden bg-ink md:-mt-18"
+        aria-labelledby="route-title"
+      >
+        <HeroSentinel />
+
+        <Image
+          src={photo.src}
+          alt={altText(photo, locale)}
+          fill
+          priority
+          sizes="100vw"
+          placeholder="blur"
+          blurDataURL={photo.blurDataURL}
+          className="ken-burns -z-20 object-cover object-center"
+        />
+        <div
+          aria-hidden
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/94 via-ink/78 to-ink/40 rtl:bg-gradient-to-l"
+        />
+        <div
+          aria-hidden
+          className="absolute inset-x-0 bottom-0 -z-10 h-56 bg-gradient-to-t from-ink to-transparent"
+        />
+
+        <div className="site-container pt-24 md:pt-28">
+          <Breadcrumbs locale={locale} crumbs={crumbs(locale)} tone="invert" />
         </div>
 
-        <div className="site-container pt-10 pb-12 lg:pt-14">
-          <p className="text-eyebrow text-palm-deep">
-            {content.hero.eyebrow[locale]}
-          </p>
-          <h1
-            id="route-title"
-            className="text-display mt-5 max-w-4xl text-balance text-ink"
-          >
-            {content.hero.h1[locale]}
-          </h1>
-          <p className="text-lead mt-6 max-w-2xl text-pretty text-muted-foreground">
-            {content.hero.lead[locale]}
-          </p>
-
-          <div className="mt-9 flex flex-wrap items-center gap-3">
-            <Link
-              href={href(locale, "getQuote")}
-              className="group inline-flex h-12 items-center gap-2 rounded-lg bg-palm px-6 text-sm font-semibold text-white transition-colors hover:bg-palm-deep"
+        <div className="site-container pt-8 pb-12 lg:pb-16">
+          <div className="max-w-3xl">
+            <p className="text-eyebrow text-brass">
+              {content.hero.eyebrow[locale]}
+            </p>
+            <h1
+              id="route-title"
+              className="text-display mt-5 text-balance text-white"
             >
-              {content.cta.button[locale]}
-              <ArrowRightIcon
-                aria-hidden
-                className="size-4 transition-transform group-hover:translate-x-0.5 rtl:-scale-x-100"
-              />
-            </Link>
+              {content.hero.h1[locale]}
+            </h1>
+            <p className="text-lead mt-6 max-w-2xl text-pretty text-white/80">
+              {content.hero.lead[locale]}
+            </p>
 
-            {whatsapp ? (
-              <a
-                href={whatsapp}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex h-12 items-center gap-2 rounded-lg bg-[#25D366] px-6 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
+            <div className="mt-9 flex flex-wrap items-center gap-3">
+              <Link
+                href={href(locale, "getQuote")}
+                className="group inline-flex h-12 items-center gap-2 rounded-lg bg-brass px-6 text-sm font-semibold text-ink transition-colors hover:bg-brass-deep"
               >
-                <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
-                {ui.bookOnWhatsapp[locale]}
-              </a>
-            ) : null}
+                {content.cta.button[locale]}
+                <ArrowRightIcon
+                  aria-hidden
+                  className="size-4 transition-transform group-hover:translate-x-0.5 rtl:-scale-x-100"
+                />
+              </Link>
+
+              {whatsapp ? (
+                <a
+                  href={whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex h-12 items-center gap-2 rounded-lg bg-[#25D366] px-6 text-sm font-semibold text-[#0b3d25] transition-colors hover:bg-[#1eb855]"
+                >
+                  <MessageCircleIcon aria-hidden className="size-4 shrink-0" />
+                  {ui.bookOnWhatsapp[locale]}
+                </a>
+              ) : null}
+            </div>
           </div>
         </div>
-
-        <figure className="relative h-[14rem] w-full overflow-hidden sm:h-[18rem] lg:h-[24rem]">
-          <Image
-            src={photo.src}
-            alt={altText(photo, locale)}
-            fill
-            priority
-            sizes="100vw"
-            placeholder="blur"
-            blurDataURL={photo.blurDataURL}
-            className="ken-burns object-cover"
-          />
-        </figure>
 
         <HeroQuote locale={locale} />
       </section>
