@@ -11,8 +11,16 @@ import type { ClusterCta, ClusterFaq, RelatedLink } from "@/lib/content/riyadh/t
  * Hofuf and Al-Mubarraz. The oasis and heritage places are visitor and
  * geographical context only.
  * Not offered: oasis day journeys, tours, guided visits, tickets, admission,
- * special heritage access, Hofuf station transfers, hourly hire, intercity
- * routes (Dammam–Al Ahsa, Riyadh–Al Ahsa) and any cross-border journey.
+ * special heritage access, Hofuf station transfers, hourly hire and any
+ * cross-border journey.
+ *
+ * SUPERSEDED, Dec 2026: that list also carried intercity routes (Dammam–Al
+ * Ahsa, Riyadh–Al Ahsa). The December 2026 partner rate card prices both —
+ * sheet rows 28 and 38 — so the owner's newer document reverses the older
+ * message, and /riyadh-to-hofuf/ exists. Dammam–Hofuf is priced but has no
+ * page yet, so it is not linked from here. The rest of the list stands: a
+ * priced drive to an address is not a tour, and the station is still not a
+ * pickup point.
  *
  * UNESCO facts — UNESCO's own World Heritage dataset (data.unesco.org,
  * whc001, id 1563), read 9 Nov 2026; whc.unesco.org refused automated access:
@@ -219,8 +227,8 @@ export const alAhsa: AlAhsaContent = {
         ar: "أيّهما أفضل للوصول إلى الأحساء، الطائرة أم القطار؟",
       },
       answer: {
-        en: "It depends where you are starting. The airport suits arrivals from outside the region; the railway suits Riyadh and Dammam, and Hofuf has its own station on that line. We meet either, and in both cases the last stretch to your address in Hofuf or Al-Mubarraz is by road — so the journey we quote looks much the same from the station as from the terminal. Tell us which you are taking, the number, and the address.",
-        ar: "يعتمد ذلك على نقطة انطلاقك. فالمطار يناسب القادمين من خارج المنطقة، والسكة الحديدية تناسب الرياض والدمام، وللهفوف محطتها على ذلك الخط. ونستقبل من كليهما، وفي الحالتين تكون المسافة الأخيرة إلى عنوانك في الهفوف أو المبرز برًّا — فتبدو الرحلة التي نسعّرها متشابهة من المحطة ومن الصالة. أخبرنا بأيّهما تسلك ورقمه والعنوان.",
+        en: "It depends where you are starting. The airport suits arrivals from outside the region; the railway suits Riyadh and Dammam, and Hofuf has its own station on that line. We meet either, and in both cases the last stretch to your address in Hofuf or Al-Mubarraz is by road — so the journey we quote looks much the same from the station as from the terminal. From Riyadh there is now a third answer: we drive the whole way, about 325–330 km in three and a half to four hours, which suits a group, real luggage or an hour no train serves. Tell us which you are taking, the number, and the address.",
+        ar: "يعتمد ذلك على نقطة انطلاقك. فالمطار يناسب القادمين من خارج المنطقة، والسكة الحديدية تناسب الرياض والدمام، وللهفوف محطتها على ذلك الخط. ونستقبل من كليهما، وفي الحالتين تكون المسافة الأخيرة إلى عنوانك في الهفوف أو المبرز برًّا — فتبدو الرحلة التي نسعّرها متشابهة من المحطة ومن الصالة. ومن الرياض ثمة جواب ثالث الآن: نقود الطريق كله، نحو 325–330 كم في ثلاث ساعات ونصف إلى أربع، وهو يناسب مجموعة أو أمتعة حقيقية أو ساعة لا يخدمها قطار. أخبرنا بأيّهما تسلك ورقمه والعنوان.",
       },
     },
     {
@@ -254,6 +262,14 @@ export const alAhsa: AlAhsaContent = {
   ],
 
   related: [
+    {
+      routeKey: "riyadhToHofuf",
+      label: { en: "Riyadh to Hofuf", ar: "الرياض إلى الهفوف" },
+      note: {
+        en: "The drive from the capital, 325–330 km in three and a half to four hours — and which of the three places called Al Ahsa you actually mean.",
+        ar: "الرحلة من العاصمة، 325–330 كم في ثلاث ساعات ونصف إلى أربع — وأيُ المواضع الثلاثة المسماة بالأحساء تقصد.",
+      },
+    },
     {
       routeKey: "alAhsaAirport",
       label: { en: "Al Ahsa airport transfers", ar: "النقل من مطار الأحساء" },

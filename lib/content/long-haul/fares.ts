@@ -136,6 +136,19 @@ export const rates = {
     fares: { sedan: 550, midSuv: 700, fullSuv: 1000, van: 750 },
   },
 
+  /**
+   * Sheet row 28 (route 21), ⇄ — same price both ways.
+   *
+   * Two of the four cells are "Ask us", which is the card's ordinary shape
+   * for a route of this length rather than anything particular to Al Ahsa:
+   * the Dammam and Taif rows out of Riyadh are priced the same way.
+   */
+  riyadhHofuf: {
+    distance: { en: "325–330 km", ar: "325–330 كم" },
+    duration: { en: "3.5–4 hours", ar: "3.5–4 ساعات" },
+    fares: { sedan: 600, midSuv: "ask", fullSuv: 1000, van: "ask" },
+  },
+
   /** Sheet row 25, ⇄. */
   riyadhQassim: {
     distance: { en: "345 km", ar: "345 كم" },

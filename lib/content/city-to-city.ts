@@ -153,6 +153,7 @@ export const cityToCity = {
       { cities: ["riyadh", "makkah"], routeKey: "riyadhToMakkah" },
       { cities: ["riyadh", "madinah"], routeKey: "riyadhToMadinah" },
       { cities: ["riyadh", "dammam"], routeKey: "riyadhToDammam" },
+      { cities: ["riyadh", "al-ahsa"], routeKey: "riyadhToHofuf" },
       { cities: ["riyadh", "al-khobar"], routeKey: "riyadhToAlKhobar" },
       { cities: ["riyadh", "buraydah"], routeKey: "riyadhToBuraydah" },
       { cities: ["riyadh", "unaizah"], routeKey: "riyadhToQassim" },
@@ -204,8 +205,8 @@ export const cityToCity = {
   board: {
     heading: { en: "Journeys with a page of their own", ar: "رحلات لها صفحاتها" },
     lead: {
-      en: "Eighteen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
-      ar: "ثماني عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
+      en: "Nineteen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
+      ar: "تسع عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
     },
     groups: [
       {
@@ -220,6 +221,7 @@ export const cityToCity = {
           { to: { en: "Madinah", ar: "المدينة المنورة" }, routeKey: "riyadhToMadinah" },
           { to: { en: "Dammam", ar: "الدمام" }, routeKey: "riyadhToDammam" },
           { to: { en: "Al Khobar", ar: "الخبر" }, routeKey: "riyadhToAlKhobar" },
+          { to: { en: "Hofuf (Al Ahsa)", ar: "الهفوف (الأحساء)" }, routeKey: "riyadhToHofuf" },
           { to: { en: "Buraydah", ar: "بريدة" }, routeKey: "riyadhToBuraydah" },
           { to: { en: "Taif", ar: "الطائف" }, routeKey: "riyadhToTaif" },
           { to: { en: "Hail", ar: "حائل" }, routeKey: "riyadhToHail" },

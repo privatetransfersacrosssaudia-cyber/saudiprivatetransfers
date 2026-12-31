@@ -376,6 +376,14 @@ export const riyadhToDammam: RoutePageContent = {
       },
     },
     {
+      routeKey: "riyadhToHofuf",
+      label: { en: "Riyadh to Hofuf", ar: "الرياض إلى الهفوف" },
+      note: {
+        en: "The shorter road east, into the Al Ahsa oasis rather than to the coast — and cheaper than this one.",
+        ar: "الطريق الأقصر شرقًا، إلى واحة الأحساء لا إلى الساحل — وأرخص من هذا.",
+      },
+    },
+    {
       routeKey: "riyadhToAlKhobar",
       label: { en: "Riyadh to Al Khobar", ar: "الرياض إلى الخبر" },
       note: {

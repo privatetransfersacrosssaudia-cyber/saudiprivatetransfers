@@ -639,6 +639,47 @@ export type Itinerary = {
   footnote: Bilingual<string>;
 };
 
+/**
+ * A destination that is a region rather than a point.
+ *
+ * Built for Riyadh to Hofuf, where the single most useful thing the page can
+ * do is pull three names apart. "Al Ahsa" is the governorate, the oasis and,
+ * in everyday use, the city of Hofuf itself — so it is not an address, and a
+ * driver sent to "Al Ahsa" has been sent to the largest governorate in the
+ * Kingdom by area. The panel renders as containment, not as a row of equal
+ * cards: the region holds the cities, the cities hold the addresses.
+ */
+export type RegionAddress = {
+  heading: Bilingual<string>;
+  lead: Bilingual<string>;
+  /** The outer ring: the governorate or region the names all point at. */
+  region: {
+    name: Bilingual<string>;
+    detail: Bilingual<string>;
+    /** Two or three figures that make the scale concrete. */
+    figures: { value: Bilingual<string>; label: Bilingual<string> }[];
+  };
+  /** The places inside it that are actually addressable. */
+  places: {
+    name: Bilingual<string>;
+    kind: Bilingual<string>;
+    detail: Bilingual<string>;
+    /** The one thing the enquiry needs for this place. */
+    send: Bilingual<string>;
+  }[];
+  /**
+   * Arrival points that are neither the region nor a street address — an
+   * airport, a station. Rendered smaller, because they are not where anybody
+   * is actually going.
+   */
+  points?: {
+    name: Bilingual<string>;
+    detail: Bilingual<string>;
+  }[];
+  source: Bilingual<string>;
+  footnote: Bilingual<string>;
+};
+
 export type RoutePageContent = {
   routeKey: RouteKey;
   imageKey: SiteImageKey;
@@ -688,6 +729,7 @@ export type RoutePageContent = {
   prayerBoard?: PrayerBoard;
   departures?: DepartureSet;
   reversePlan?: ReversePlan;
+  regionAddress?: RegionAddress;
   /**
    * Not a signature element — the two escarpment pages both carry one, in
    * opposite directions, because the climb and the descent are the same fact

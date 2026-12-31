@@ -134,6 +134,11 @@ export const riyadhHub = {
           meta: { en: "~400 km · 3.5–4.5 hrs", ar: "~400 كم · 3.5–4.5 ساعات" },
         },
         {
+          routeKey: "riyadhToHofuf",
+          label: { en: "Riyadh to Hofuf", ar: "الرياض إلى الهفوف" },
+          meta: { en: "325–330 km · 3.5–4 hrs", ar: "325–330 كم · 3.5–4 ساعات" },
+        },
+        {
           routeKey: "riyadhToAlKhobar",
           label: { en: "Riyadh to Al Khobar", ar: "الرياض إلى الخبر" },
           meta: { en: "~420 km · ~4 hrs", ar: "~420 كم · ~4 ساعات" },

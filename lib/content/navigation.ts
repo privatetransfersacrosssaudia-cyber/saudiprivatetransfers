@@ -202,6 +202,11 @@ export function primaryNav(locale: Locale): NavGroup[] {
           description: t({ en: "Out to the Gulf coast", ar: "إلى ساحل الخليج" }, locale),
         },
         {
+          label: t({ en: "Riyadh to Hofuf", ar: "الرياض إلى الهفوف" }, locale),
+          href: href(locale, "riyadhToHofuf"),
+          description: t({ en: "Into the Al Ahsa oasis", ar: "إلى واحة الأحساء" }, locale),
+        },
+        {
           label: t({ en: "Riyadh to Al Khobar", ar: "الرياض إلى الخبر" }, locale),
           href: href(locale, "riyadhToAlKhobar"),
           description: t({ en: "Corniche and causeway", ar: "الكورنيش وجسر الملك فهد" }, locale),
@@ -333,6 +338,10 @@ export function footerNav(
           href: href(locale, "riyadhToDammam"),
         },
         {
+          label: t({ en: "Riyadh to Hofuf", ar: "الرياض إلى الهفوف" }, locale),
+          href: href(locale, "riyadhToHofuf"),
+        },
+        {
           label: t({ en: "Riyadh to Al Khobar", ar: "الرياض إلى الخبر" }, locale),
           href: href(locale, "riyadhToAlKhobar"),
         },
@@ -438,6 +447,10 @@ export function footerNav(
         {
           label: t({ en: "Al Ahsa transfers", ar: "التوصيل في الأحساء" }, locale),
           href: href(locale, "alAhsa"),
+        },
+        {
+          label: t({ en: "Riyadh to Hofuf", ar: "الرياض إلى الهفوف" }, locale),
+          href: href(locale, "riyadhToHofuf"),
         },
       ],
     },
