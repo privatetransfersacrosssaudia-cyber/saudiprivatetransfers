@@ -198,6 +198,9 @@ export const rates = {
    * travellers whatever the destination, so it is published here rather
    * than left for someone to discover on an invoice.
    *
+   * Read by both `/jeddah-to-taif/` and `/taif-to-jeddah/`: a `⇄` row is one
+   * price in both directions, so one record serves both pages.
+   *
    * The card measures this journey at 165–175 km. The Jeddah and Taif hubs
    * both publish a wider 163–201 km range taken from general sources, which
    * is not a contradiction: the card is measuring the route it actually

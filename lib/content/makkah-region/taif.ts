@@ -282,6 +282,14 @@ export const taif: TaifContent = {
       },
     },
     {
+      routeKey: "taifToJeddah",
+      label: { en: "Taif to Jeddah", ar: "الطائف إلى جدة" },
+      note: {
+        en: "Back down to the coast: the same fare, and a calculator that turns the hour you must be at the airport into the hour the car leaves.",
+        ar: "عودةً إلى الساحل: بالأجرة نفسها، وفيها حاسبة تحوّل الساعة التي يجب أن تكون فيها بالمطار إلى ساعة انطلاق السيارة.",
+      },
+    },
+    {
       routeKey: "jeddahToTaif",
       label: { en: "Jeddah to Taif", ar: "جدة إلى الطائف" },
       note: {

@@ -625,8 +625,8 @@ export const jeddahToTaif: RoutePageContent = {
         ar: "ماذا يحدث لحجزنا إن أُغلق الطريق الجبلي؟",
       },
       answer: {
-        en: "It goes up the other way and we tell you before you set off. A private car normally climbs by Al Hada, which is prohibited to trucks and large buses every day of the year and closes to everything in fog and heavy rain — more often than any comparable road in the Kingdom. When it shuts, the journey takes Al Sail instead, which is longer and has no comparable climb, so the arrival time moves. That is weather and vehicle rather than a change of plan, and it is not a reason to re-book. The full comparison of the two roads is on the Makkah to Taif page.",
-        ar: "تصعد من الطريق الآخر، ونخبرك قبل الانطلاق. فالسيارة الخاصة تصعد عادةً بطريق الهدا، وهو ممنوع على الشاحنات والحافلات الكبيرة كل يوم من أيام السنة، ويُغلق أمام الجميع في الضباب والأمطار الغزيرة — أكثر من أي طريق مماثل في المملكة. ومتى أُغلق سلكت الرحلة طريق السيل، وهو أطول وليس فيه صعود مماثل، فيتحرك وقت الوصول. وذاك طقس ومركبة لا تبديل خطة، وليس سببًا لإعادة الحجز. وتفصيل المقارنة بين الطريقين في صفحة «من مكة إلى الطائف».",
+        en: "It goes up the other way and we tell you before you set off. A private car normally climbs by Al Hada, which is prohibited to trucks and large buses every day of the year and closes to everything in fog and heavy rain — it is among the most frequently closed roads in the Kingdom. When it shuts, the journey takes Al Sail instead, which is longer and has no comparable climb, so the arrival time moves. That is weather and vehicle rather than a change of plan, and it is not a reason to re-book. The full comparison of the two roads is on the Makkah to Taif page.",
+        ar: "تصعد من الطريق الآخر، ونخبرك قبل الانطلاق. فالسيارة الخاصة تصعد عادةً بطريق الهدا، وهو ممنوع على الشاحنات والحافلات الكبيرة كل يوم من أيام السنة، ويُغلق أمام الجميع في الضباب والأمطار الغزيرة — وهو من أكثر طرق المملكة إغلاقًا. ومتى أُغلق سلكت الرحلة طريق السيل، وهو أطول وليس فيه صعود مماثل، فيتحرك وقت الوصول. وذاك طقس ومركبة لا تبديل خطة، وليس سببًا لإعادة الحجز. وتفصيل المقارنة بين الطريقين في صفحة «من مكة إلى الطائف».",
       },
     },
     {
@@ -652,6 +652,14 @@ export const jeddahToTaif: RoutePageContent = {
   ],
 
   related: [
+    {
+      routeKey: "taifToJeddah",
+      label: { en: "Taif to Jeddah", ar: "من الطائف إلى جدة" },
+      note: {
+        en: "The way home, at the same price, with a calculator that works the departure hour backwards from the hour you have to be at the airport.",
+        ar: "طريق العودة، بالسعر نفسه، وفيه حاسبة تحسب ساعة الانطلاق رجوعًا من الساعة التي يجب أن تكون فيها بالمطار.",
+      },
+    },
     {
       routeKey: "makkahToTaif",
       label: { en: "Makkah to Taif", ar: "من مكة إلى الطائف" },

@@ -371,6 +371,14 @@ export const jeddahHub: JeddahHubContent = {
       },
     },
     {
+      routeKey: "taifToJeddah",
+      label: { en: "Taif to Jeddah", ar: "الطائف إلى جدة" },
+      note: {
+        en: "Coming the other way, down the escarpment to a flight out of King Abdulaziz, with the departure hour worked backwards.",
+        ar: "قدومًا من الجهة الأخرى، نزولًا عن الحافة إلى رحلة من مطار الملك عبدالعزيز، وساعة الانطلاق محسوبة رجوعًا.",
+      },
+    },
+    {
       routeKey: "jeddahToMadinah",
       label: { en: "Jeddah to Madinah", ar: "من جدة إلى المدينة" },
       note: {

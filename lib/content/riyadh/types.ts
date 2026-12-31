@@ -567,6 +567,47 @@ export type DepartureSet = {
   footnote: Bilingual<string>;
 };
 
+/**
+ * A journey planned backwards from the hour it has to finish.
+ *
+ * Only `/taif-to-jeddah/` carries one, because it is the only page here
+ * whose readers are overwhelmingly working to a deadline rather than from a
+ * pickup. Almost everyone coming down off the escarpment to Jeddah is doing
+ * it to catch something — a flight out of King Abdulaziz, most often — and
+ * the question in their head is not "how long does it take" but "what time
+ * does the car have to leave".
+ *
+ * ## The line this must not cross
+ *
+ * The reader supplies the hour they want to be at the airport. We supply
+ * the drive and nothing else. We do not publish check-in cut-offs, security
+ * queues or how early anyone should be for a given airline: no operator
+ * source has ever been readable for this airport, that is the Jeddah
+ * cluster's standing rule, and a transport company inventing an airline's
+ * advice is the one way this tool could do real harm. `boundary` is where
+ * the copy says so, in the reader's face rather than in a footnote.
+ *
+ * `driveHours` is the upper bound of the published driving range, and
+ * `driveLabel` states it, so the arithmetic is never a black box.
+ */
+export type ReversePlan = {
+  heading: Bilingual<string>;
+  lead: Bilingual<string>;
+  /** Label for the time the reader enters. */
+  arriveLabel: Bilingual<string>;
+  /** Label for the hour the answer gives. */
+  departLabel: Bilingual<string>;
+  /** The drive being subtracted, written out — e.g. "2½ hours". */
+  driveLabel: Bilingual<string>;
+  /** Upper bound of the published driving range, in hours. */
+  driveHours: number;
+  /** Shown when the sum lands before midnight on the previous day. */
+  previousDayLabel: Bilingual<string>;
+  /** Where the copy says what this tool refuses to know. */
+  boundary: Bilingual<string>;
+  footnote: Bilingual<string>;
+};
+
 export type ClimateContrast = {
   heading: Bilingual<string>;
   lead: Bilingual<string>;
@@ -646,6 +687,7 @@ export type RoutePageContent = {
   prayerArrival?: PrayerArrival;
   prayerBoard?: PrayerBoard;
   departures?: DepartureSet;
+  reversePlan?: ReversePlan;
   /**
    * Not a signature element — the two escarpment pages both carry one, in
    * opposite directions, because the climb and the descent are the same fact

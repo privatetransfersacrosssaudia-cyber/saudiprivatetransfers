@@ -162,6 +162,7 @@ export const cityToCity = {
       { cities: ["jeddah", "makkah"], routeKey: "jeddahToMakkah" },
       { cities: ["jeddah", "madinah"], routeKey: "jeddahToMadinah" },
       { cities: ["jeddah", "taif"], routeKey: "jeddahToTaif" },
+      { cities: ["taif", "jeddah"], routeKey: "taifToJeddah" },
       { cities: ["makkah", "madinah"], routeKey: "makkahToMadinah" },
       // A page per direction: the climb and the descent ask different
       // questions, so the picker sends each traveller to the one written
@@ -203,8 +204,8 @@ export const cityToCity = {
   board: {
     heading: { en: "Journeys with a page of their own", ar: "رحلات لها صفحاتها" },
     lead: {
-      en: "Seventeen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
-      ar: "سبع عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
+      en: "Eighteen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
+      ar: "ثماني عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
     },
     groups: [
       {
@@ -261,11 +262,12 @@ export const cityToCity = {
       {
         city: { en: "From Taif", ar: "من الطائف" },
         note: {
-          en: "The same road the other way, and a different set of questions: what time to leave so as to arrive for a particular prayer, and who in the party may enter Makkah at all.",
-          ar: "الطريق نفسه في الاتجاه الآخر، وأسئلة أخرى: متى تنطلق لتصل في وقت صلاة بعينها، ومن في المجموعة يجوز له دخول مكة أصلًا.",
+          en: "Downhill, where the questions are about time rather than distance: what hour to leave so as to arrive for a particular prayer, what hour to leave to catch a flight out of Jeddah, and who in the party may enter Makkah at all.",
+          ar: "نزولًا، حيث تدور الأسئلة على الوقت لا المسافة: في أي ساعة تنطلق لتصل في وقت صلاة بعينها، وفي أي ساعة تنطلق لتلحق رحلة مغادرة من جدة، ومن في المجموعة يجوز له دخول مكة أصلًا.",
         },
         journeys: [
           { to: { en: "Makkah", ar: "مكة المكرمة" }, routeKey: "taifToMakkah" },
+          { to: { en: "Jeddah", ar: "جدة" }, routeKey: "taifToJeddah" },
         ],
       },
       {

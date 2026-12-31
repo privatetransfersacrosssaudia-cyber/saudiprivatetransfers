@@ -45,6 +45,10 @@ export const route = {
   // section of the Taif hub because the question it answers — whether the
   // road past Makkah works for everyone in the car — belongs to the journey.
   jeddahToTaif: "jeddah-to-taif",
+  // The return leg, and not the same page read backwards. Going up, the
+  // journey is planned forwards from a pickup; coming down, almost everyone
+  // is planning backwards from a departure out of Jeddah.
+  taifToJeddah: "taif-to-jeddah",
   makkahToMadinah: "makkah-to-madinah",
   // The Madinah Region's own intercity run. AlUla sits inside the same
   // province, so this is a long drive that never leaves it.
@@ -183,6 +187,7 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   jeddahToMadinah: { priority: 0.8, changeFrequency: "monthly" },
   // A corridor page, ranked with the other intercity routes out of Jeddah.
   jeddahToTaif: { priority: 0.8, changeFrequency: "monthly" },
+  taifToJeddah: { priority: 0.8, changeFrequency: "monthly" },
   // The pilgrimage corridor, and the most requested intercity journey on the
   // site — ranked with the established Jeddah route rather than below it.
   makkahToMadinah: { priority: 0.8, changeFrequency: "monthly" },

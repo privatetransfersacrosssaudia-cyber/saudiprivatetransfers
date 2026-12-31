@@ -541,6 +541,14 @@ export const taifToMakkah: RoutePageContent = {
     },
 
     {
+      routeKey: "taifToJeddah",
+      label: { en: "Taif to Jeddah", ar: "الطائف إلى جدة" },
+      note: {
+        en: "The other way down off the same escarpment, for anyone whose flight out goes from King Abdulaziz rather than ending in Makkah.",
+        ar: "الطريق الآخر نزولًا عن الحافة نفسها، لمن كانت رحلته من مطار الملك عبدالعزيز لا منتهاه مكة.",
+      },
+    },
+    {
       routeKey: "makkahToTaif",
       label: { en: "Makkah to Taif", ar: "مكة المكرمة إلى الطائف" },
       note: {
