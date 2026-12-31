@@ -107,6 +107,7 @@ export const taif: TaifContent = {
       from: { en: "From Jeddah", ar: "من جدة" },
       value: { en: "163–201 km", ar: "163–201 كم" },
       note: { en: "Depending on route and start point.", ar: "بحسب الطريق ونقطة الانطلاق." },
+      link: { routeKey: "jeddahToTaif", label: { en: "Jeddah to Taif", ar: "جدة إلى الطائف" } },
     },
     {
       from: { en: "From Taif airport", ar: "من مطار الطائف" },
@@ -158,8 +159,8 @@ export const taif: TaifContent = {
       },
     ],
     nonMuslim: {
-      en: "The most direct road from Jeddah runs past Makkah, and non-Muslim travellers may not enter the city. If anyone in your party is not Muslim, say so in the enquiry: the journey is planned on a route that avoids Makkah.",
-      ar: "يمر الطريق الأقصر من جدة بمكة المكرمة، ولا يجوز لغير المسلمين دخولها. فإن كان في مجموعتك من ليس مسلمًا فاذكر ذلك في الاستفسار، وتُخطَّط الرحلة على طريق لا يمر بمكة.",
+      en: "The most direct road from Jeddah runs past Makkah, and non-Muslim travellers may not enter the city. If anyone in your party is not Muslim, say so in the enquiry: the journey is planned on a route that avoids Makkah. The journey itself — the four places in Jeddah it can start from, the climb from sea level, and what the altitude does to the air — has a page of its own.",
+      ar: "يمر الطريق الأقصر من جدة بمكة المكرمة، ولا يجوز لغير المسلمين دخولها. فإن كان في مجموعتك من ليس مسلمًا فاذكر ذلك في الاستفسار، وتُخطَّط الرحلة على طريق لا يمر بمكة. وأما الرحلة نفسها — نقاط انطلاقها الأربع في جدة، والصعود من مستوى البحر، وما يصنعه الارتفاع بالهواء — فلها صفحتها.",
     },
   },
 
@@ -278,6 +279,14 @@ export const taif: TaifContent = {
       note: {
         en: "The descent: what time to leave to arrive for a particular prayer, and who may enter the city.",
         ar: "النزول: متى تنطلق لتصل في وقت صلاة بعينها، ومن يجوز له دخول المدينة.",
+      },
+    },
+    {
+      routeKey: "jeddahToTaif",
+      label: { en: "Jeddah to Taif", ar: "جدة إلى الطائف" },
+      note: {
+        en: "Up from the coast: 165–175 km from sea level, where in Jeddah to start, and who may travel the direct road.",
+        ar: "الصعود من الساحل: 165–175 كم من مستوى البحر، ومن أين تنطلق في جدة، ومن يجوز له سلوك الطريق المباشر.",
       },
     },
     {

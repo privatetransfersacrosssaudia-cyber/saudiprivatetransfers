@@ -532,6 +532,15 @@ export const taifToMakkah: RoutePageContent = {
 
   related: [
     {
+      routeKey: "jeddahToTaif",
+      label: { en: "Jeddah to Taif", ar: "من جدة إلى الطائف" },
+      note: {
+        en: "Going up from the coast rather than down to it — and the page to read if your party includes a non-Muslim traveller.",
+        ar: "الصعود من الساحل لا النزول إليه — وهي الصفحة التي تقرؤها إن كان في مجموعتك مسافر غير مسلم.",
+      },
+    },
+
+    {
       routeKey: "makkahToTaif",
       label: { en: "Makkah to Taif", ar: "مكة المكرمة إلى الطائف" },
       note: {

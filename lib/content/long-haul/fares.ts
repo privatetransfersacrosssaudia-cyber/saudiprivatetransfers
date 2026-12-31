@@ -193,6 +193,27 @@ export const rates = {
   },
 
   /**
+   * Sheet row 5, ⇄. The note is not on this row of the card: it is the
+   * card's own rule 6, which applies to any Jeddah Airport pickup of Umrah
+   * travellers whatever the destination, so it is published here rather
+   * than left for someone to discover on an invoice.
+   *
+   * The card measures this journey at 165–175 km. The Jeddah and Taif hubs
+   * both publish a wider 163–201 km range taken from general sources, which
+   * is not a contradiction: the card is measuring the route it actually
+   * drives. Where the two differ, the card wins — it is the price source.
+   */
+  jeddahTaif: {
+    distance: { en: "165–175 km", ar: "165–175 كم" },
+    duration: { en: "2–2½ hours", ar: "ساعتان إلى ساعتين ونصف" },
+    fares: { sedan: 500, midSuv: 600, fullSuv: "ask", van: 500 },
+    note: {
+      en: "The card's standing airport rule applies here: Umrah travellers collected at Jeddah airport add 90 SAR for airport parking. No other traveller is charged it.",
+      ar: "تنطبق هنا قاعدة المطار الثابتة في قائمة الأسعار: استقبال المعتمرين من مطار جدة يضيف 90 ريالًا رسوم مواقف المطار، ولا تُحتسب على غيرهم.",
+    },
+  },
+
+  /**
    * Sheet row 11, ⇄ — the shortest priced route on the card, and the one
    * where the sheet's own note matters: "Same price as from Jeddah". Makkah
    * is not priced independently of Jeddah anywhere on this card, so the two

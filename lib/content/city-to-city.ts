@@ -161,6 +161,7 @@ export const cityToCity = {
       { cities: ["riyadh", "alula"], routeKey: "riyadhToAlUla" },
       { cities: ["jeddah", "makkah"], routeKey: "jeddahToMakkah" },
       { cities: ["jeddah", "madinah"], routeKey: "jeddahToMadinah" },
+      { cities: ["jeddah", "taif"], routeKey: "jeddahToTaif" },
       { cities: ["makkah", "madinah"], routeKey: "makkahToMadinah" },
       // A page per direction: the climb and the descent ask different
       // questions, so the picker sends each traveller to the one written
@@ -202,8 +203,8 @@ export const cityToCity = {
   board: {
     heading: { en: "Journeys with a page of their own", ar: "رحلات لها صفحاتها" },
     lead: {
-      en: "Sixteen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
-      ar: "ست عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
+      en: "Seventeen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
+      ar: "سبع عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
     },
     groups: [
       {
@@ -227,12 +228,13 @@ export const cityToCity = {
       {
         city: { en: "From Jeddah", ar: "من جدة" },
         note: {
-          en: "The doorway for most arrivals into the west: the two short legs almost everyone landing there is making, and the long road back east to the capital.",
-          ar: "بوابة معظم القادمين إلى الغرب: المرحلتان القصيرتان اللتان يقوم بهما كل واصل إليها تقريبًا، والطريق الطويل عائدًا شرقًا إلى العاصمة.",
+          en: "The doorway for most arrivals into the west: the short legs almost everyone landing there is making, the climb from the coast to the highlands, and the long road back east to the capital.",
+          ar: "بوابة معظم القادمين إلى الغرب: المراحل القصيرة التي يقوم بها كل واصل إليها تقريبًا، والصعود من الساحل إلى المرتفعات، والطريق الطويل عائدًا شرقًا إلى العاصمة.",
         },
         journeys: [
           { to: { en: "Makkah", ar: "مكة المكرمة" }, routeKey: "jeddahToMakkah" },
           { to: { en: "Madinah", ar: "المدينة المنورة" }, routeKey: "jeddahToMadinah" },
+          { to: { en: "Taif", ar: "الطائف" }, routeKey: "jeddahToTaif" },
           { to: { en: "Riyadh", ar: "الرياض" }, routeKey: "jeddahToRiyadh" },
         ],
       },

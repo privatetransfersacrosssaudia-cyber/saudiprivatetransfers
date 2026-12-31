@@ -532,6 +532,41 @@ export type PhotoInterlude = {
   support?: Bilingual<string>;
 };
 
+/**
+ * The several places one journey can begin, and what changes between them.
+ *
+ * Only `/jeddah-to-taif/` carries one, and it is the right page for it.
+ * Every other route page on this site starts somewhere singular: a Makkah
+ * hotel, a Taif address, a Riyadh district. Jeddah does not. A reader on
+ * that page has landed at King Abdulaziz, is standing in Al Balad, has just
+ * come off the Haramain train, or has walked off a ship — four genuinely
+ * different first ten minutes, and four different things we need from them
+ * before the journey can be priced.
+ *
+ * `send` is the point of the whole block: one short line naming what the
+ * reader has to give us from that start. A page that lists departure points
+ * without saying what each one needs has described the problem and left the
+ * reader to solve it.
+ */
+export type DepartureSet = {
+  heading: Bilingual<string>;
+  lead: Bilingual<string>;
+  points: {
+    name: Bilingual<string>;
+    detail: Bilingual<string>;
+    /** What we need from the reader for this start, in a few words. */
+    send: Bilingual<string>;
+    /**
+     * Which mark the card carries. A presentation hint in content, as
+     * `surface` and `tone` are elsewhere, because only the copy knows
+     * whether a start is a runway, a door, a platform or a quay.
+     */
+    icon: "flight" | "address" | "rail" | "sea";
+    link?: { routeKey: RouteKey; label: Bilingual<string> };
+  }[];
+  footnote: Bilingual<string>;
+};
+
 export type ClimateContrast = {
   heading: Bilingual<string>;
   lead: Bilingual<string>;
@@ -539,7 +574,14 @@ export type ClimateContrast = {
   ends: {
     name: Bilingual<string>;
     elevation: Bilingual<string>;
-    /** Two labelled day-temperature figures: coolest month, hottest month. */
+    /**
+     * Labelled figures for the same two months in both places, in the same
+     * order in both cards. Usually two — the coolest month by day and the
+     * hottest — but a third is allowed where the temperature is not the
+     * whole story: `/jeddah-to-taif/` carries summer humidity, because the
+     * coast-to-highland difference people actually feel is the air drying
+     * out rather than the four degrees it loses.
+     */
     readings: { season: Bilingual<string>; value: Bilingual<string> }[];
   }[];
   /** The gap itself, stated once as the thing the reader came for. */
@@ -603,6 +645,7 @@ export type RoutePageContent = {
   daylight?: Daylight;
   prayerArrival?: PrayerArrival;
   prayerBoard?: PrayerBoard;
+  departures?: DepartureSet;
   /**
    * Not a signature element — the two escarpment pages both carry one, in
    * opposite directions, because the climb and the descent are the same fact

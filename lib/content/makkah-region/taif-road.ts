@@ -575,6 +575,15 @@ export const makkahToTaif: RoutePageContent = {
 
   related: [
     {
+      routeKey: "jeddahToTaif",
+      label: { en: "Jeddah to Taif", ar: "من جدة إلى الطائف" },
+      note: {
+        en: "The same escarpment approached from the coast instead: 165–175 km from sea level, and four different places in Jeddah to start from.",
+        ar: "الحافة نفسها مقصودة من الساحل بدلًا من ذلك: 165–175 كم من مستوى البحر، وأربع نقاط انطلاق مختلفة في جدة.",
+      },
+    },
+
+    {
       routeKey: "taifToMakkah",
       label: { en: "Taif to Makkah", ar: "الطائف إلى مكة المكرمة" },
       note: {

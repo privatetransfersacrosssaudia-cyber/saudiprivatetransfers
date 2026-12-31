@@ -370,6 +370,10 @@ export function footerNav(
           href: href(locale, "jeddahToMakkah"),
         },
         {
+          label: t({ en: "Jeddah to Taif", ar: "من جدة إلى الطائف" }, locale),
+          href: href(locale, "jeddahToTaif"),
+        },
+        {
           label: t({ en: "Makkah transfers", ar: "التوصيل في مكة المكرمة" }, locale),
           href: href(locale, "makkah"),
         },

@@ -40,6 +40,11 @@ export const route = {
   jeddahStation: "jeddah-haramain-station-transfers",
   jeddahToMakkah: "jeddah-to-makkah",
   jeddahToMadinah: "jeddah-to-madinah",
+  // The third side of the Jeddah–Makkah–Taif triangle, and the only journey
+  // we publish that starts at sea level. It is its own page rather than a
+  // section of the Taif hub because the question it answers — whether the
+  // road past Makkah works for everyone in the car — belongs to the journey.
+  jeddahToTaif: "jeddah-to-taif",
   makkahToMadinah: "makkah-to-madinah",
   // The Madinah Region's own intercity run. AlUla sits inside the same
   // province, so this is a long drive that never leaves it.
@@ -176,6 +181,8 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   jeddahToMakkah: { priority: 0.8, changeFrequency: "monthly" },
   // A corridor page, ranked with the other intercity routes.
   jeddahToMadinah: { priority: 0.8, changeFrequency: "monthly" },
+  // A corridor page, ranked with the other intercity routes out of Jeddah.
+  jeddahToTaif: { priority: 0.8, changeFrequency: "monthly" },
   // The pilgrimage corridor, and the most requested intercity journey on the
   // site — ranked with the established Jeddah route rather than below it.
   makkahToMadinah: { priority: 0.8, changeFrequency: "monthly" },

@@ -152,8 +152,8 @@ export const jeddahHub: JeddahHubContent = {
           en: "A genuine mountain road via Al Hada. Travel sources cite a longer alternative route in fog or rain.",
           ar: "طريق جبلي حقيقي عبر الهدا. وتذكر مصادر السفر مسارًا بديلًا أطول في الضباب أو المطر.",
         },
-        routeKey: "taif",
-        linkLabel: { en: "Taif transfers and the two roads up", ar: "التوصيل إلى الطائف والطريقان إليها" },
+        routeKey: "jeddahToTaif",
+        linkLabel: { en: "Jeddah to Taif: the journey in full", ar: "من جدة إلى الطائف: الرحلة بتمامها" },
       },
       {
         name: { en: "Yanbu", ar: "ينبع" },
@@ -416,6 +416,14 @@ export const jeddahHub: JeddahHubContent = {
       note: {
         en: "Once you are there: hotel access, the Haramain station and journeys on from the holy city.",
         ar: "بعد الوصول: الدخول إلى الفنادق ومحطة قطار الحرمين والسفر من المدينة المقدسة.",
+      },
+    },
+    {
+      routeKey: "jeddahToTaif",
+      label: { en: "Jeddah to Taif", ar: "من جدة إلى الطائف" },
+      note: {
+        en: "Sea level to 1,800 m in two and a half hours, from 500 SAR — and who may travel the direct road.",
+        ar: "من مستوى البحر إلى 1,800 متر في ساعتين ونصف، من 500 ريال — ومن يجوز له سلوك الطريق المباشر.",
       },
     },
     {
