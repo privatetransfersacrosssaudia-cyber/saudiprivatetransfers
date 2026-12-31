@@ -452,6 +452,10 @@ export function footerNav(
           label: t({ en: "Riyadh to Hofuf", ar: "الرياض إلى الهفوف" }, locale),
           href: href(locale, "riyadhToHofuf"),
         },
+        {
+          label: t({ en: "Dammam to Hofuf", ar: "الدمام إلى الهفوف" }, locale),
+          href: href(locale, "dammamToHofuf"),
+        },
       ],
     },
     {

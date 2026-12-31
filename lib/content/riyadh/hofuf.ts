@@ -522,6 +522,14 @@ export const riyadhToHofuf: RoutePageContent = {
       },
     },
     {
+      routeKey: "dammamToHofuf",
+      label: { en: "Dammam to Hofuf", ar: "الدمام إلى الهفوف" },
+      note: {
+        en: "The same oasis from the Gulf instead: 160 km and an hour and three quarters, short enough that the day return is the usual booking.",
+        ar: "الواحة نفسها من الخليج بدلًا من ذلك: 160 كم وساعة وثلاثة أرباع، قصيرة بحيث تكون رحلة اليوم الواحد هي الحجز المعتاد.",
+      },
+    },
+    {
       routeKey: "riyadhToDammam",
       label: { en: "Riyadh to Dammam", ar: "الرياض إلى الدمام" },
       note: {

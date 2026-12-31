@@ -137,6 +137,22 @@ export const rates = {
   },
 
   /**
+   * Sheet row 38 (route 30), ⇄ — same price both ways.
+   *
+   * The odd row on the card, and worth knowing before reading the figure:
+   * the mid-size SUV is the only vehicle with a printed price. Every other
+   * row where the sedan is "Ask us" is a cross-border route — Dubai, Doha,
+   * Bahrain, Kuwait — which makes this the only domestic journey shaped
+   * that way. The card gives no reason and none is invented on the page;
+   * the figure is simply published as what it is, a five-seat SUV price.
+   */
+  dammamHofuf: {
+    distance: { en: "160 km", ar: "160 كم" },
+    duration: { en: "1 hour 45 min", ar: "ساعة و45 دقيقة" },
+    fares: { sedan: "ask", midSuv: 700, fullSuv: "ask", van: "ask" },
+  },
+
+  /**
    * Sheet row 28 (route 21), ⇄ — same price both ways.
    *
    * Two of the four cells are "Ask us", which is the card's ordinary shape

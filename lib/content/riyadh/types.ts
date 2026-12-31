@@ -680,6 +680,47 @@ export type RegionAddress = {
   footnote: Bilingual<string>;
 };
 
+/**
+ * A journey short enough to do and undo in a day.
+ *
+ * Built for Dammam to Hofuf, where an hour and three quarters each way makes
+ * the out-and-back the characteristic shape of the booking rather than an
+ * unusual request. Drawn symmetrically: the two drives are fixed and known,
+ * and the middle — the part the reader is actually going for — is the only
+ * variable, which is why it is the widest panel and the one with no figure
+ * in it.
+ *
+ * The boundary matters as much as the shape. We publish no waiting-time
+ * allowance anywhere on this site, so the component states that the hours in
+ * the middle are quoted rather than assumed, instead of leaving a reader to
+ * infer a free wait from a tidy diagram.
+ */
+export type DayReturn = {
+  heading: Bilingual<string>;
+  lead: Bilingual<string>;
+  /** The two fixed drives. Identical figures, deliberately stated twice. */
+  outbound: {
+    label: Bilingual<string>;
+    distance: Bilingual<string>;
+    duration: Bilingual<string>;
+  };
+  inbound: {
+    label: Bilingual<string>;
+    distance: Bilingual<string>;
+    duration: Bilingual<string>;
+  };
+  /** The variable middle: no figure, on purpose. */
+  middle: {
+    label: Bilingual<string>;
+    detail: Bilingual<string>;
+  };
+  /** What the rate card says about the return direction. */
+  priceNote: Bilingual<string>;
+  /** Where the page stops: no published waiting allowance. */
+  boundary: Bilingual<string>;
+  footnote: Bilingual<string>;
+};
+
 export type RoutePageContent = {
   routeKey: RouteKey;
   imageKey: SiteImageKey;
@@ -730,6 +771,7 @@ export type RoutePageContent = {
   departures?: DepartureSet;
   reversePlan?: ReversePlan;
   regionAddress?: RegionAddress;
+  dayReturn?: DayReturn;
   /**
    * Not a signature element — the two escarpment pages both carry one, in
    * opposite directions, because the climb and the descent are the same fact

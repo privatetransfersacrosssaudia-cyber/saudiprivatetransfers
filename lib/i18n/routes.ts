@@ -78,6 +78,7 @@ export const route = {
   // Cross-border city pairs with their own page, as distinct from the
   // country pages above. Added where the rate card prices the route and a
   // single pair of cities covers most of its demand.
+  dammamToHofuf: "dammam-to-hofuf",
   dammamToBahrain: "dammam-to-bahrain",
   bahrainToDammam: "bahrain-to-dammam",
   dammamToKuwait: "dammam-to-kuwait",
@@ -248,6 +249,10 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   saudiToKuwait: { priority: 0.8, changeFrequency: "weekly" },
   saudiToOman: { priority: 0.8, changeFrequency: "weekly" },
   saudiToJordan: { priority: 0.8, changeFrequency: "weekly" },
+  // Intra-province and short: the only domestic pair the card prices with
+  // both ends inside the Eastern Province, and level with the other
+  // priced runs out of Dammam.
+  dammamToHofuf: { priority: 0.8, changeFrequency: "monthly" },
   dammamToBahrain: { priority: 0.8, changeFrequency: "weekly" },
   bahrainToDammam: { priority: 0.8, changeFrequency: "weekly" },
   dammamToKuwait: { priority: 0.8, changeFrequency: "weekly" },

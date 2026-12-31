@@ -299,6 +299,14 @@ export const dammam: DammamContent = {
 
   related: [
     {
+      routeKey: "dammamToHofuf",
+      label: { en: "Dammam to Hofuf", ar: "من الدمام إلى الهفوف" },
+      note: {
+        en: "Inland to the Al Ahsa oasis: 160 km in about an hour and three quarters, and the only priced journey with both ends inside this province.",
+        ar: "إلى الداخل نحو واحة الأحساء: 160 كم في نحو ساعة وثلاثة أرباع، وهي الرحلة المسعّرة الوحيدة التي طرفاها داخل هذه المنطقة.",
+      },
+    },
+    {
       routeKey: "dammamToBahrain",
       label: { en: "Dammam to Bahrain", ar: "من الدمام إلى البحرين" },
       note: {

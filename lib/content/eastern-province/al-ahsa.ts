@@ -271,6 +271,14 @@ export const alAhsa: AlAhsaContent = {
       },
     },
     {
+      routeKey: "dammamToHofuf",
+      label: { en: "Dammam to Hofuf", ar: "الدمام إلى الهفوف" },
+      note: {
+        en: "An hour and three quarters from the coast, short enough to come down for the day and be home by evening.",
+        ar: "ساعة وثلاثة أرباع من الساحل، قصيرة بما يكفي لأن تنزل ليومك وتعود مساءً.",
+      },
+    },
+    {
       routeKey: "alAhsaAirport",
       label: { en: "Al Ahsa airport transfers", ar: "النقل من مطار الأحساء" },
       note: {

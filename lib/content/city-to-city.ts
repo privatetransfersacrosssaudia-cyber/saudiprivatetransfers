@@ -171,6 +171,7 @@ export const cityToCity = {
       { cities: ["makkah", "taif"], routeKey: "makkahToTaif" },
       { cities: ["taif", "makkah"], routeKey: "taifToMakkah" },
       { cities: ["madinah", "alula"], routeKey: "madinahToAlUla" },
+      { cities: ["dammam", "al-ahsa"], routeKey: "dammamToHofuf" },
       { cities: ["dammam", "bahrain"], routeKey: "dammamToBahrain" },
       { cities: ["bahrain", "dammam"], routeKey: "bahrainToDammam" },
       { cities: ["dammam", "kuwait"], routeKey: "dammamToKuwait" },
@@ -205,8 +206,8 @@ export const cityToCity = {
   board: {
     heading: { en: "Journeys with a page of their own", ar: "رحلات لها صفحاتها" },
     lead: {
-      en: "Nineteen so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
-      ar: "تسع عشرة حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
+      en: "Twenty so far, grouped by where you set off. Each one has the road, the distance and the driving time written out — none of which is repeated here, because that is what those pages are for.",
+      ar: "عشرون حتى الآن، مرتّبة بحسب نقطة الانطلاق. ولكل منها طريقها ومسافتها وزمن قيادتها مكتوبة — ولا يتكرر شيء منها هنا، فلهذا وُجدت تلك الصفحات.",
     },
     groups: [
       {
@@ -280,6 +281,16 @@ export const cityToCity = {
         },
         journeys: [
           { to: { en: "AlUla", ar: "العُلا" }, routeKey: "madinahToAlUla" },
+        ],
+      },
+      {
+        city: { en: "From Dammam", ar: "من الدمام" },
+        note: {
+          en: "The Gulf end of the country, and a journey short enough at an hour and three quarters to go, do what you came for and be home the same day.",
+          ar: "طرف البلاد على الخليج، ورحلة قصيرة في ساعة وثلاثة أرباع بما يكفي لأن تذهب وتقضي حاجتك وتعود في يومك.",
+        },
+        journeys: [
+          { to: { en: "Hofuf (Al Ahsa)", ar: "الهفوف (الأحساء)" }, routeKey: "dammamToHofuf" },
         ],
       },
     ] as DepartureGroup[],
