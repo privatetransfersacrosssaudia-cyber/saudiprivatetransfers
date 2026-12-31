@@ -448,3 +448,22 @@ the nine regional airport pages and all four return legs.
 /en/city-to-city-transfers/
 /ar/city-to-city-transfers/
 ```
+
+## 2026-12-31 — 12 URLs
+
+`www.bing.com` → 200 · `api.indexnow.org` → 200
+
+```
+/en/taif-to-jeddah/
+/ar/taif-to-jeddah/
+/en/jeddah-to-taif/
+/ar/jeddah-to-taif/
+/en/taif-to-makkah/
+/ar/taif-to-makkah/
+/en/taif/
+/ar/taif/
+/en/jeddah/
+/ar/jeddah/
+/en/city-to-city-transfers/
+/ar/city-to-city-transfers/
+```
