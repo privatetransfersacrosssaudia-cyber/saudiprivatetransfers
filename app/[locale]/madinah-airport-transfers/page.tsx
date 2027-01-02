@@ -19,6 +19,7 @@ import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
 import { HeroSentinel } from "@/components/layout/site-header";
+import { DisruptionBand } from "@/components/shared/disruption-band";
 import { madinahAirport as content } from "@/lib/content/madinah-region/airport";
 import { vehicleClasses } from "@/lib/content/vehicles";
 import { href } from "@/lib/i18n/routes";
@@ -565,6 +566,17 @@ export default async function MadinahAirportTransfersPage({
       </section>
 
       {/* ---- FAQ ---------------------------------------------------------- */}
+      {/* ---- If the flight did not happen ---------------------------------
+        The road answer, placed immediately before the questions section
+        because a reader who has scrolled this far on a disrupted day is
+        already looking for it.
+      */}
+      <section className="section-y bg-background">
+        <div className="site-container">
+          <DisruptionBand locale={locale} />
+        </div>
+      </section>
+
       <section className="section-y border-t border-border">
         <div className="site-container">
           <ClusterFaqList

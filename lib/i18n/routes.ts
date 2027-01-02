@@ -61,6 +61,11 @@ export const route = {
   taifToMakkah: "taif-to-makkah",
   umrahTransfers: "umrah-transfers",
   airportTransfers: "airport-transfers",
+  // The road answer to a flight that did not happen. The slug carries
+  // "cancellation" rather than "disruption" because that is the word a
+  // stranded passenger types; the page itself covers delays, airspace
+  // closures and suspended routes alike.
+  flightCancellation: "flight-cancellation-transfers",
   cityToCity: "city-to-city-transfers",
   hotelTransfers: "hotel-transfers",
   ziyaratTransfers: "ziyarat-transfers",
@@ -212,6 +217,10 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   // site, but the airport pages carry the terminal detail and should keep
   // their own standing for a city-specific search.
   airportTransfers: { priority: 0.9, changeFrequency: "monthly" },
+  // Weekly rather than monthly: this is the one page on the site whose
+  // usefulness tracks events outside it, and the only one a crawler has a
+  // reason to revisit often. Level with the airport hub it hangs off.
+  flightCancellation: { priority: 0.9, changeFrequency: "weekly" },
   // The service page above the twelve intercity route pages. Level with the
   // other service pages; the route pages keep their own standing, since a
   // search for one corridor should land on that corridor.

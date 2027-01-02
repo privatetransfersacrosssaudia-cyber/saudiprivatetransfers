@@ -16,6 +16,7 @@ import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { HeroQuote } from "@/components/layout/hero-quote";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
+import { DisruptionBand } from "@/components/shared/disruption-band";
 import { riyadhAirport as content } from "@/lib/content/riyadh/airport";
 import { riyadhHub } from "@/lib/content/riyadh/hub";
 import { href } from "@/lib/i18n/routes";
@@ -454,6 +455,17 @@ export default async function RiyadhAirportTransfersPage({
               </p>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* ---- If the flight did not happen ---------------------------------
+        The road answer, placed immediately before the questions section
+        because a reader who has scrolled this far on a disrupted day is
+        already looking for it.
+      */}
+      <section className="section-y bg-background">
+        <div className="site-container">
+          <DisruptionBand locale={locale} />
         </div>
       </section>
 

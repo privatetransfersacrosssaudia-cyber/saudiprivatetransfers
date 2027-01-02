@@ -332,6 +332,17 @@ export function primaryNav(locale: Locale): NavGroup[] {
           ),
         },
         {
+          label: t({ en: "Flight cancelled?", ar: "أُلغيت رحلتك؟" }, locale),
+          href: href(locale, "flightCancellation"),
+          description: t(
+            {
+              en: "The road answer, by driving hours",
+              ar: "جواب الطريق، بساعات القيادة",
+            },
+            locale
+          ),
+        },
+        {
           label: t({ en: "City-to-city transfers", ar: "النقل بين المدن" }, locale),
           href: href(locale, "cityToCity"),
           description: t(
@@ -756,6 +767,13 @@ export function footerNav(
         {
           label: t({ en: "Airport transfers", ar: "النقل من المطارات" }, locale),
           href: href(locale, "airportTransfers"),
+        },
+        {
+          label: t(
+            { en: "Flight cancelled?", ar: "أُلغيت رحلتك؟" },
+            locale
+          ),
+          href: href(locale, "flightCancellation"),
         },
         {
           label: t({ en: "City-to-city transfers", ar: "النقل بين المدن" }, locale),

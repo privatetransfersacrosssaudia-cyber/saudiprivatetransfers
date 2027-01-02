@@ -296,6 +296,18 @@ export const riyadhToDubai: LongHaulPage = {
   practical: {
     items: [
       {
+        heading: {
+          en: "Breaking the journey overnight",
+          ar: "تقسيم الرحلة بمبيت",
+        },
+        paragraphs: [
+          {
+            en: "Ten hours of driving before the crossing is a long day, and a good number of travellers would rather split it with a night's stop on the way — particularly with children or elderly parents in the car. We arrange that. It is a different journey from the one priced above, so it carries a different quotation: say in your first message that you would like to break it and roughly where, and the legs are planned around that. You book the hotel yourself; we arrange the car and the driving, which keeps the choice and the receipt with you. No overnight figure is published here, because it depends on where you stop — it comes back to you in writing before you agree to anything.",
+            ar: "عشر ساعات قيادة قبل المعبر يومٌ طويل، ويفضّل عدد غير قليل من المسافرين تقسيمها بمبيت في الطريق — ولا سيما مع أطفال أو والدين مسنّين. ونحن نرتّب ذلك. وهي رحلة غير المسعَّرة أعلاه، فلها عرض سعر مختلف: اذكر في رسالتك الأولى أنك تودّ تقسيمها وأين تقريبًا، وتُرتَّب المرحلتان حول ذلك. وتحجز الفندق بنفسك؛ ونحن نرتّب السيارة والقيادة، فيبقى الاختيار والإيصال لك. ولا يُنشر هنا رقمٌ للمبيت لأنه يتوقف على موضع توقفك — بل يصلك مكتوبًا قبل أن توافق على شيء.",
+          },
+        ],
+      },
+      {
         heading: { en: "Documents are yours to arrange", ar: "الوثائق من شأنك ترتيبها" },
         paragraphs: [
           {
@@ -413,6 +425,14 @@ export const riyadhToDubai: LongHaulPage = {
   ],
 
   related: [
+    {
+      routeKey: "flightCancellation",
+      label: { en: "Flight cancelled?", ar: "أُلغيت رحلتك؟" },
+      note: {
+        en: "Every journey we run, laid out by driving hours, and which ones are worth the road.",
+        ar: "كل رحلة نسيّرها مرتّبةً بساعات القيادة، وأيّها يستحق الطريق.",
+      },
+    },
     {
       routeKey: "dubaiToRiyadh",
       label: { en: "Dubai to Riyadh", ar: "من دبي إلى الرياض" },

@@ -11,6 +11,7 @@ import {
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { ClusterFaqList } from "@/components/cluster/cluster-faq";
 import { RelatedLinks } from "@/components/cluster/related-links";
+import { DisruptionBand } from "@/components/shared/disruption-band";
 import { HeroQuote } from "@/components/layout/hero-quote";
 import { HeroSentinel } from "@/components/layout/site-header";
 import {
@@ -218,6 +219,14 @@ export function AirportPageBody({
             />
             {flightNote[locale]}
           </p>
+
+          {/*
+            The road answer to a flight that did not happen. It sits under
+            the arrivals block rather than at the top of the page: a reader
+            whose flight is fine should meet the ordinary service first, and
+            a reader whose flight is not is already scanning for exactly this.
+          */}
+          <DisruptionBand locale={locale} className="mt-10" />
         </div>
       </section>
 
