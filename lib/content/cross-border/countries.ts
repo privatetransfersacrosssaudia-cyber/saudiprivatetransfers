@@ -403,6 +403,22 @@ export const uae: CountryPage = {
   },
   related: [
     {
+      routeKey: "dammamToDubai",
+      label: { en: "Dammam to Dubai", ar: "من الدمام إلى دبي" },
+      note: {
+        en: "The shortest run to the Emirates, out of the Eastern Province through Al Batha.",
+        ar: "أقصر طريق إلى الإمارات، من المنطقة الشرقية عبر البطحاء.",
+      },
+    },
+    {
+      routeKey: "dubaiToDammam",
+      label: { en: "Dubai to Dammam", ar: "من دبي إلى الدمام" },
+      note: {
+        en: "The same road back into the Kingdom, priced inbound in its own right.",
+        ar: "الطريق نفسه عودةً إلى المملكة، مسعَّرًا للقدوم بحد ذاته.",
+      },
+    },
+    {
       routeKey: "riyadhToDubai",
       label: { en: "Riyadh to Dubai", ar: "من الرياض إلى دبي" },
       note: {

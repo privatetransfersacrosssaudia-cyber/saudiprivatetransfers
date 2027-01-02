@@ -434,6 +434,14 @@ export const riyadhToDubai: LongHaulPage = {
       },
     },
     {
+      routeKey: "dammamToDubai",
+      label: { en: "Dammam to Dubai", ar: "الدمام إلى دبي" },
+      note: {
+        en: "Two hours shorter from the Eastern Province, and priced differently each way.",
+        ar: "أقصر بساعتين من المنطقة الشرقية، ومسعَّر باختلاف الاتجاه.",
+      },
+    },
+    {
       routeKey: "dubaiToRiyadh",
       label: { en: "Dubai to Riyadh", ar: "من دبي إلى الرياض" },
       note: {

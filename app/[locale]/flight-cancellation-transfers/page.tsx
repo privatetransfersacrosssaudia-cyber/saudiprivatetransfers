@@ -383,7 +383,16 @@ export default async function FlightCancellationPage({
                     className="lift rounded-2xl bg-card p-6 ring-1 ring-ink/8"
                   >
                     <h3 className="text-base font-semibold text-ink">
-                      {leg.label[locale]}
+                      {leg.routeKey ? (
+                        <Link
+                          href={href(locale, leg.routeKey)}
+                          className="underline decoration-brass/60 underline-offset-4 transition-colors hover:text-palm-deep"
+                        >
+                          {leg.label[locale]}
+                        </Link>
+                      ) : (
+                        leg.label[locale]
+                      )}
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-ink/75">
                       {leg.detail[locale]}

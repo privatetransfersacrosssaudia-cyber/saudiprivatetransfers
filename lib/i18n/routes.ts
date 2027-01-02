@@ -88,6 +88,12 @@ export const route = {
   bahrainToDammam: "bahrain-to-dammam",
   dammamToKuwait: "dammam-to-kuwait",
   dammamToDoha: "dammam-to-doha",
+  // The only pair on the rate card priced differently in each direction,
+  // which is why it is two URLs rather than one page read both ways. The
+  // price IS the direction here, and a single page would have to bury one
+  // of the two figures.
+  dammamToDubai: "dammam-to-dubai",
+  dubaiToDammam: "dubai-to-dammam",
   // The capital's own two Gulf crossings. The Riyadh set already had Doha
   // and Dubai; the rate card prices these two as well, and the Eastern
   // Province pages above answer a different journey — a quarter of the
@@ -269,6 +275,11 @@ const sitemapMeta: Record<RouteKey, { priority: number; changeFrequency: "weekly
   // Level with the Eastern Province crossings they sit beside, and with
   // Riyadh's existing Doha and Dubai pages.
   riyadhToBahrain: { priority: 0.8, changeFrequency: "weekly" },
+  // The Gulf coast road into the Emirates, both ways. Level with the other
+  // cross-border city pairs; the inbound leg matters as much as the outbound
+  // one and is priced separately, so neither is demoted.
+  dammamToDubai: { priority: 0.8, changeFrequency: "weekly" },
+  dubaiToDammam: { priority: 0.8, changeFrequency: "weekly" },
   riyadhToKuwait: { priority: 0.8, changeFrequency: "weekly" },
   // An airport service page, ranked with the other two rather than with the
   // destination hubs it sits under.

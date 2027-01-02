@@ -434,6 +434,14 @@ export const dubaiToRiyadh: LongHaulPage = {
       },
     },
     {
+      routeKey: "dubaiToDammam",
+      label: { en: "Dubai to Dammam", ar: "دبي إلى الدمام" },
+      note: {
+        en: "The shorter way into the Kingdom, two hours less driving before the same crossing.",
+        ar: "الطريق الأقصر إلى المملكة، بساعتي قيادة أقل قبل المعبر نفسه.",
+      },
+    },
+    {
       routeKey: "riyadhToDubai",
       label: { en: "Riyadh to Dubai", ar: "من الرياض إلى دبي" },
       note: {

@@ -331,6 +331,22 @@ export const dammam: DammamContent = {
       },
     },
     {
+      routeKey: "dammamToDubai",
+      label: { en: "Dammam to Dubai", ar: "من الدمام إلى دبي" },
+      note: {
+        en: "South to Al Batha and on into the Emirates: 850–870 km, from 4,000 SAR. The return leg is priced separately and has its own page.",
+        ar: "جنوبًا إلى البطحاء ثم إلى الإمارات: 850–870 كم، من 4000 ريال. ورحلة العودة مسعَّرة على حدة ولها صفحتها.",
+      },
+    },
+    {
+      routeKey: "dubaiToDammam",
+      label: { en: "Dubai to Dammam", ar: "من دبي إلى الدمام" },
+      note: {
+        en: "The same road arriving, at its own figure — 500 SAR above the outbound leg on our card.",
+        ar: "الطريق نفسه قدومًا، برقمه الخاص — أعلى من رحلة الذهاب بخمسمائة ريال في قائمتنا.",
+      },
+    },
+    {
       routeKey: "dammamAirport",
       label: { en: "Dammam airport transfers", ar: "النقل من مطار الدمام" },
       note: {

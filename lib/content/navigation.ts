@@ -674,6 +674,14 @@ export function footerNav(
           label: t({ en: "Dammam to Doha", ar: "من الدمام إلى الدوحة" }, locale),
           href: href(locale, "dammamToDoha"),
         },
+        {
+          label: t({ en: "Dammam to Dubai", ar: "من الدمام إلى دبي" }, locale),
+          href: href(locale, "dammamToDubai"),
+        },
+        {
+          label: t({ en: "Dubai to Dammam", ar: "من دبي إلى الدمام" }, locale),
+          href: href(locale, "dubaiToDammam"),
+        },
       ],
     },
     {
@@ -875,6 +883,18 @@ export function footerNav(
         {
           label: t({ en: "Saudi Arabia to Jordan", ar: "من السعودية إلى الأردن" }, locale),
           href: href(locale, "saudiToJordan"),
+        },
+        // The Gulf road in both directions. It is the one route on the card
+        // priced separately each way, so both URLs belong in the footer: a
+        // reader arriving from the Emirates is not served by the page headed
+        // with the outbound figure.
+        {
+          label: t({ en: "Dammam to Dubai", ar: "من الدمام إلى دبي" }, locale),
+          href: href(locale, "dammamToDubai"),
+        },
+        {
+          label: t({ en: "Dubai to Dammam", ar: "من دبي إلى الدمام" }, locale),
+          href: href(locale, "dubaiToDammam"),
         },
       ],
     },

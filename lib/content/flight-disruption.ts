@@ -317,10 +317,10 @@ export const flightDisruption = {
       border: true,
     },
     {
-      // No page of its own yet. The rate card prices Dubai → Dammam as its
-      // own row at a figure 500 above the outbound leg, so it belongs on
-      // this scale; the link is omitted rather than pointed at a page that
-      // answers a different journey.
+      // The rate card prices Dubai → Dammam as its own row at a figure 500
+      // above the outbound leg, which is why the inbound page exists and is
+      // what this row links to.
+      routeKey: "dubaiToDammam",
       from: { en: "Dubai", ar: "دبي" },
       to: { en: "Dammam", ar: "الدمام" },
       distance: { en: "850–870 km", ar: "850–870 كم" },
@@ -458,6 +458,7 @@ export const flightDisruption = {
     },
     legs: [
       {
+        routeKey: "dubaiToDammam" as RouteKey,
         label: { en: "Dubai to Dammam", ar: "دبي إلى الدمام" },
         detail: {
           en: "The short way in, and the one with its own published figure on our card — not the outbound price read backwards. Seven and a half to eight hours of driving, and then the border.",
@@ -465,6 +466,7 @@ export const flightDisruption = {
         },
       },
       {
+        routeKey: "dubaiToRiyadh" as RouteKey,
         label: { en: "Dubai to Riyadh", ar: "دبي إلى الرياض" },
         detail: {
           en: "Ten to ten and a half hours of driving before the crossing. The longest journey most people will consider in one day, and the one most often broken overnight.",
@@ -472,6 +474,7 @@ export const flightDisruption = {
         },
       },
       {
+        routeKey: "saudiToUae" as RouteKey,
         label: { en: "Abu Dhabi, Sharjah and the rest", ar: "أبوظبي والشارقة وسواهما" },
         detail: {
           en: "Priced on asking. Our card lists Riyadh to Abu Dhabi and the Al Batha border separately, and anywhere else in the Emirates is a question rather than a gap.",
@@ -669,6 +672,14 @@ export const flightDisruption = {
       note: {
         en: "What actually happens at a border, and what an enquiry needs to carry.",
         ar: "ما يجري عند الحدود حقًّا، وما ينبغي أن يحمله الطلب.",
+      },
+    },
+    {
+      routeKey: "dubaiToDammam",
+      label: { en: "Dubai to Dammam", ar: "دبي إلى الدمام" },
+      note: {
+        en: "The short way into the Kingdom, priced inbound in its own right.",
+        ar: "أقصر طريق إلى المملكة، مسعَّرًا للقدوم بحد ذاته.",
       },
     },
     {

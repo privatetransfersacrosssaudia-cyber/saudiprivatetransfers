@@ -590,6 +590,22 @@ export const crossBorder = {
 
   related: [
     {
+      routeKey: "dammamToDubai",
+      label: { en: "Dammam to Dubai", ar: "من الدمام إلى دبي" },
+      note: {
+        en: "The shortest road to the Emirates, through Al Batha — and the one route on our card priced differently each way.",
+        ar: "أقصر طريق إلى الإمارات، عبر البطحاء — وهو المسار الوحيد في قائمتنا المسعَّر باختلاف الاتجاه.",
+      },
+    },
+    {
+      routeKey: "dubaiToDammam",
+      label: { en: "Dubai to Dammam", ar: "من دبي إلى الدمام" },
+      note: {
+        en: "Arriving rather than leaving: the inbound leg priced in its own right.",
+        ar: "قدومًا لا مغادرةً: رحلة الدخول مسعَّرةً بحد ذاتها.",
+      },
+    },
+    {
       routeKey: "saudiToBahrain",
       label: { en: "The King Fahd Causeway", ar: "جسر الملك فهد" },
       note: {
